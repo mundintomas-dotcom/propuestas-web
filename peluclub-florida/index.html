@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peluclub Florida · La pelu de los chicos · Vicente López</title>
+<meta name="description" content="Peluclub Florida, peluquería infantil en Pdte. Hipólito Yrigoyen 1410, Florida, Vicente López. Primer corte de bebés, cortes y peinados para chicos y grandes. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffc62e;--r:#e8413c;--p:#5a2d82;--g:#20b07a;--b:#2b7de9;--ink:#1d1630;--muted:#6a6380;--cream:#fffaf0;--line:#efe6d6;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.04;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5.2vw,58px);margin-bottom:14px}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+.harl{height:14px;background:linear-gradient(135deg,var(--r) 25%,transparent 25%) 0 0/28px 28px,linear-gradient(225deg,var(--y) 25%,transparent 25%) 0 0/28px 28px,linear-gradient(315deg,var(--p) 25%,transparent 25%) 0 0/28px 28px,linear-gradient(45deg,var(--g) 25%,transparent 25%) 0 0/28px 28px;background-color:var(--b)}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--r);z-index:90}
+.demo-bar{background:var(--ink);color:#cfc8e0;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo-bar b{color:#fff}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,250,240,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.logo{display:flex;align-items:baseline;gap:1px;text-decoration:none;font-family:Fredoka;font-weight:700;font-size:28px;letter-spacing:-.02em}
+.logo .pe{color:var(--p)}.logo .cl{color:var(--r)}
+.logo small{font-family:"Nunito Sans";font-weight:700;font-size:11px;color:var(--muted);margin-left:8px;letter-spacing:.08em;text-transform:uppercase}
+.nl{display:flex;gap:24px;font-weight:700;font-size:14.5px;color:var(--muted)}
+.nl a{text-decoration:none}.nl a:hover{color:var(--p)}
+@media(max-width:900px){.nl{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:99px;border:0;font-weight:800;font-size:15.5px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 0 #179c4b}
+.btn-y{background:var(--y);color:var(--ink);box-shadow:0 6px 0 #d9a10e}
+.btn-w{background:#fff;color:var(--ink);box-shadow:0 6px 0 var(--line)}
+.btn-sm{padding:10px 16px;font-size:14px}
+@media(max-width:520px){nav .btn-sm span{display:none}}
+
+.hero{position:relative;padding:44px 0 70px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);padding:7px 14px;border-radius:99px;font-weight:800;font-size:13.5px;margin-bottom:18px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 0 0 rgba(32,176,122,.6);animation:ping 1.8s infinite}
+.dot.off{background:var(--r);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(32,176,122,0)}100%{box-shadow:0 0 0 0 rgba(32,176,122,0)}}
+.hero h1{font-size:clamp(46px,7.4vw,88px);margin-bottom:18px}
+.hero h1 .a{color:var(--r)}.hero h1 .b{color:var(--p)}
+.hero p{font-size:18.5px;color:var(--muted);max-width:30em;margin-bottom:28px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:var(--muted);font-weight:700}
+.proof b{font-family:Fredoka;font-size:26px;color:var(--ink);display:block;line-height:1}
+.collage{position:relative;aspect-ratio:1/1.02;max-width:520px;width:100%;margin:0 auto}
+.ph{position:absolute;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 50px -30px rgba(29,22,48,.5);background:#eee}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph1{left:0;top:4%;width:62%;height:70%;transform:rotate(-4deg);z-index:2}
+.ph2{right:0;top:0;width:46%;height:46%;transform:rotate(5deg)}
+.ph3{right:3%;bottom:0;width:52%;height:48%;transform:rotate(-2deg);z-index:3}
+.sticker{position:absolute;z-index:4;font-family:Fredoka;font-weight:600;border-radius:99px;padding:10px 16px;font-size:15px;box-shadow:0 10px 20px -10px rgba(0,0,0,.35);animation:bob 4s ease-in-out infinite}
+.s1{left:-2%;bottom:14%;background:var(--y);transform:rotate(-6deg)}
+.s2{right:-2%;top:44%;background:var(--p);color:#fff;transform:rotate(5deg);animation-delay:1.2s}
+@keyframes bob{50%{translate:0 -8px}}
+
+section{padding:92px 0;position:relative}
+.kick{display:inline-block;font-family:Fredoka;font-size:15px;font-weight:600;color:#fff;background:var(--p);padding:5px 14px;border-radius:99px;margin-bottom:14px;transform:rotate(-2deg)}
+.sub{font-size:17.5px;color:var(--muted);max-width:36em;margin-bottom:36px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}
+
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+.stp{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px;transition:all .4s;position:relative;cursor:pointer}
+.stp .n{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;font-family:Fredoka;font-size:20px;color:#fff;margin-bottom:14px}
+.stp h3{font-size:21px;margin-bottom:6px}
+.stp p{font-size:14.5px;color:var(--muted)}
+.stp.on{transform:translateY(-6px);border-color:var(--ink);box-shadow:0 8px 0 var(--ink)}
+.bar{height:6px;background:var(--line);border-radius:99px;margin-top:22px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--r);border-radius:99px;transition:width .4s}
+
+.play{background:var(--p);color:#fff;overflow:hidden}
+.play .sub{color:#d9cdec}
+.play .kick{background:var(--y);color:var(--ink)}
+.tv{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center}
+@media(max-width:900px){.tv{grid-template-columns:minmax(0,1fr)}}
+.screen{background:#120b22;border-radius:26px;padding:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.scr{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#000}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.scr .lbl{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);padding:8px 14px;border-radius:99px;font-weight:800;font-size:14px}
+.remote{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rb{display:flex;align-items:center;gap:12px;padding:16px;border-radius:18px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;font-weight:800;font-size:15px;cursor:pointer;text-align:left;transition:all .2s}
+.rb i{font-style:normal;font-size:26px}
+.rb.on{background:var(--y);color:var(--ink);border-color:var(--y);transform:scale(1.03)}
+
+.book{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:#fff;border:2px solid var(--ink);border-radius:30px;overflow:hidden;box-shadow:0 10px 0 var(--ink)}
+@media(max-width:900px){.book{grid-template-columns:minmax(0,1fr)}}
+.bf{padding:30px}
+@media(max-width:600px){.bf{padding:20px}}
+.q{margin-bottom:22px}
+.q>b{display:block;font-family:Fredoka;font-size:19px;font-weight:600;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.op{padding:10px 15px;border-radius:99px;border:2px solid var(--line);background:#fff;font-weight:800;font-size:14px;cursor:pointer;color:var(--ink);transition:all .15s}
+.op:hover{border-color:var(--ink)}
+.op.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.cnt{display:flex;align-items:center;gap:14px}
+.cnt button{width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:22px;font-weight:800;cursor:pointer;color:var(--ink)}
+.cnt span{font-family:Fredoka;font-size:30px;min-width:30px;text-align:center}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.day{flex:0 0 auto;width:64px;padding:9px 0;border-radius:16px;border:2px solid var(--line);background:#fff;text-align:center;cursor:pointer;color:var(--ink)}
+.day small{display:block;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--muted)}
+.day b{font-family:Fredoka;font-size:24px;line-height:1.15}
+.day.on{background:var(--y);border-color:var(--ink)}
+.bs{background:var(--y);padding:30px;display:flex;flex-direction:column;gap:14px}
+@media(max-width:600px){.bs{padding:20px}}
+.bs h3{font-size:28px}
+.ticket{background:#fff;border-radius:20px;padding:18px;border:2px dashed var(--ink);font-size:14.5px}
+.ticket .r{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.ticket .r:last-child{border:0}
+.ticket .r span:first-child{color:var(--muted);font-weight:700}
+.ticket .r span:last-child{font-weight:800;text-align:right}
+.bs small{font-size:13px;color:#5b4a14}
+
+.feel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+@media(max-width:900px){.feel{grid-template-columns:minmax(0,1fr)}}
+.feel .big{border-radius:30px;overflow:hidden;aspect-ratio:4/4.4;border:6px solid #fff;box-shadow:0 30px 50px -30px rgba(29,22,48,.5);transform:rotate(-2deg)}
+.feel .big img{width:100%;height:100%;object-fit:cover}
+.tips{display:grid;gap:12px}
+.tip{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:20px;padding:16px 18px}
+.tip i{font-style:normal;font-size:28px;flex:none}
+.tip b{display:block;font-size:16px}
+.tip span{font-size:14.5px;color:var(--muted)}
+
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:760px}
+@media(max-width:600px){.team{grid-template-columns:minmax(0,1fr)}}
+.tm{background:#fff;border:2px solid var(--line);border-radius:26px;padding:24px;display:flex;gap:18px;align-items:center}
+.tm .av{width:80px;height:80px;border-radius:24px;display:grid;place-items:center;font-family:Fredoka;font-size:34px;color:#fff;flex:none;position:relative;transform:rotate(-4deg)}
+.tm .av:after{content:"Foto";position:absolute;bottom:-8px;font-family:"Nunito Sans";font-size:10px;font-weight:800;background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px;transform:rotate(4deg)}
+.tm h3{font-size:26px}
+.tm small{font-weight:800;color:var(--r);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.tm p{font-size:14.5px;color:var(--muted);margin-top:4px}
+
+.rv{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+@media(max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+.score{font-family:Fredoka;font-size:110px;line-height:.9;color:var(--p)}
+.stars{color:var(--y);font-size:24px;letter-spacing:2px;-webkit-text-stroke:1px #d9a10e}
+.kws{display:grid;gap:9px;margin-top:22px}
+.kw{display:grid;grid-template-columns:90px 1fr 30px;gap:10px;align-items:center;font-weight:800;font-size:14px}
+.kw .t{height:12px;background:#fff;border:2px solid var(--line);border-radius:99px;overflow:hidden}
+.kw .t i{display:block;height:100%;width:0;border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.wall{columns:2;column-gap:14px}
+@media(max-width:600px){.wall{columns:1}}
+.qt{break-inside:avoid;background:#fff;border:2px solid var(--line);border-radius:22px;padding:18px 20px;margin-bottom:14px}
+.qt p{font-size:16px;font-weight:600}
+.qt small{display:block;margin-top:8px;color:var(--muted);font-size:12.5px}
+
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px}
+@media(max-width:900px){.info{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;border:2px solid var(--line);border-radius:26px;padding:26px}
+.status{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;margin-bottom:12px;font-size:14.5px;font-weight:600}
+.status.si{background:#e2f6ec}.status.no{background:#fde9e8}
+.status b{display:block;font-family:Fredoka;font-size:18px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:8px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:800}
+.hours tr.today td{color:var(--p)}
+.map{border-radius:26px;overflow:hidden;border:2px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--ink);color:#bdb5d2;font-size:13px;padding:26px 0 100px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer b{color:#fff}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,126,.8);transition:transform .2s}
+.fab:hover{transform:scale(1.08) rotate(-6deg)}
+.fab svg{width:34px;height:34px;fill:#fff}
+.fab .tip2{position:absolute;right:74px;white-space:nowrap;background:#fff;color:var(--ink);font-size:13.5px;font-weight:800;padding:9px 13px;border-radius:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4);opacity:0;transform:translateX(10px);transition:all .4s;pointer-events:none}
+.fab .tip2.show{opacity:1;transform:none}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px);opacity:0;z-index:96;background:var(--ink);color:#fff;padding:12px 20px;border-radius:14px;font-weight:700;font-size:14px;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:95}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+<div id="progress"></div>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo para Peluclub Florida. Fotos ilustrativas; se reemplazan por fotos reales del local.</div>
+<div class="harl"></div>
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="pe">Pelu</span><span class="cl">club</span><small>Florida</small></a>
+    <div class="nl"><a href="#como">Cómo es</a><a href="#turno">Turnos</a><a href="#equipo">Equipo</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></div>
+    <a href="#turno" class="btn btn-wa btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg><span>Pedir turno</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="chip"><span class="dot" id="hDot"></span><span id="hStatus">Florida, Vicente López</span></span>
+      <h1>La pelu de los <span class="a">chicos</span> <span class="b">(y de los grandes)</span></h1>
+      <p>Cortes con paciencia, dibujitos en la tele, Play para la espera y el autito para los más chiquitos. Desde el primer corte del bebé hasta el de papá.</p>
+      <div class="btns">
+        <a href="#turno" class="btn btn-wa"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir turno</a>
+        <a href="#como" class="btn btn-w">¿Cómo es un corte?</a>
+      </div>
+      <div class="proof">
+        <div><b>4,8 ★</b>446 reseñas</div>
+        <div><b>39</b>reseñas hablan de paciencia</div>
+        <div><b>3 meses</b>el primer corte</div>
+      </div>
+    </div>
+    <div class="collage">
+      <div class="ph ph1"><img src="https://images.unsplash.com/photo-1704072650662-76df3af134a7?w=900&q=75&auto=format&fit=crop" alt="Nene con capa en la peluquería"></div>
+      <div class="ph ph2"><img src="https://images.unsplash.com/photo-1602030028438-4cf153cbae9e?w=600&q=70&auto=format&fit=crop" alt="Nene sonriendo después del corte"></div>
+      <div class="ph ph3"><img src="https://images.unsplash.com/photo-1703792685152-d13e206924d8?w=700&q=70&auto=format&fit=crop" alt="Peluquero cortando el pelo a un nene"></div>
+      <span class="sticker s1">🍬 caramelo de salida</span>
+      <span class="sticker s2">🎮 Play en la espera</span>
+    </div>
+  </div>
+</header>
+<div class="harl"></div>
+
+<section id="como">
+  <div class="wrap">
+    <span class="kick reveal">Cómo es</span>
+    <h2 class="reveal d1">Un corte que no es una tortura</h2>
+    <p class="sub reveal d2">Muchas familias llegan después de malas experiencias. Así es una visita a Peluclub, paso a paso.</p>
+    <div class="steps" id="steps"></div>
+    <div class="bar reveal"><i id="stepBar"></i></div>
+  </div>
+</section>
+
+<section class="play">
+  <div class="wrap tv">
+    <div class="reveal">
+      <div class="screen"><div class="scr" id="scr"><span class="lbl" id="scrLbl"></span></div></div>
+    </div>
+    <div>
+      <span class="kick reveal">La espera</span>
+      <h2 class="reveal d1">Cada uno elige qué hacer</h2>
+      <p class="sub reveal d2">Mientras esperan o mientras les cortan, los chicos eligen: dibujitos, una peli, la Play, juguetes o libros. Probá el control.</p>
+      <div class="remote reveal" id="remote"></div>
+    </div>
+  </div>
+</section>
+
+<section id="turno">
+  <div class="wrap">
+    <span class="kick reveal">Turnos</span>
+    <h2 class="reveal d1">Reservá y no esperás</h2>
+    <p class="sub reveal d2">Atendemos con turno y somos muy pedidos: conviene reservar con tiempo. Armá tu pedido y te confirmamos por WhatsApp.</p>
+    <div class="book reveal">
+      <div class="bf">
+        <div class="q"><b>¿Para quién es el corte?</b><div class="opts" id="who"></div></div>
+        <div class="q"><b>¿Cuántos se cortan?</b><div class="cnt"><button id="minus" aria-label="Menos">−</button><span id="count">1</span><button id="plus" aria-label="Más">+</button><small style="color:var(--muted);font-weight:700">hermanos, primos o papá también</small></div></div>
+        <div class="q"><b>¿Qué día?</b><div class="days" id="days"></div></div>
+        <div class="q"><b>¿A qué hora?</b><div class="opts" id="times"></div></div>
+        <div class="q" style="margin:0"><b>¿Con quién?</b><div class="opts" id="who2"></div></div>
+      </div>
+      <div class="bs">
+        <h3>Tu turno</h3>
+        <div class="ticket" id="ticket"></div>
+        <button class="btn btn-wa" id="send" style="width:100%"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir este turno</button>
+        <small>Te respondemos por WhatsApp para confirmar el horario. Si no podés venir, avisanos así se lo damos a otra familia.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap feel">
+    <div class="big reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1561087385-0ef90642f75a?w=900&q=70&auto=format&fit=crop" alt="Nene pequeño en su corte de pelo"></div>
+    <div>
+      <span class="kick reveal">¿Le tiene miedo a la pelu?</span>
+      <h2 class="reveal d1">Acá se deja cortar</h2>
+      <p class="sub reveal d2">"Es el único lugar donde mi hijo se deja cortar el pelo" es de las frases que más se repiten. Esto es lo que hace la diferencia:</p>
+      <div class="tips" id="tips"></div>
+    </div>
+  </div>
+</section>
+
+<section id="equipo" style="background:#fff">
+  <div class="wrap">
+    <span class="kick reveal">Equipo</span>
+    <h2 class="reveal d1">Los que cortan</h2>
+    <p class="sub reveal d2">Un equipo chico que conoce a cada familia. Las reseñas los describen como "genios" con los más chiquitos.</p>
+    <div class="team">
+      <div class="tm reveal"><div class="av" style="background:var(--r)">B</div><div><small>Dueño</small><h3>Bruno</h3><p>Hace años que corta a los chicos del barrio. Muchos lo eligen desde el primer corte.</p></div></div>
+      <div class="tm reveal d1"><div class="av" style="background:var(--p)">M</div><div><small>Peluquero</small><h3>Martín</h3><p>La misma paciencia y buena onda, para chicos y grandes.</p></div></div>
+    </div>
+  </div>
+</section>
+<div class="harl"></div>
+
+<section id="opiniones">
+  <div class="wrap rv">
+    <div>
+      <span class="kick reveal">Opiniones</span>
+      <div class="score reveal d1">4,8</div>
+      <div class="stars reveal d1">★★★★★</div>
+      <p class="reveal d2" style="color:var(--muted);font-weight:700">446 reseñas en Google</p>
+      <div class="kws reveal" id="kws"></div>
+      <p class="reveal" style="color:var(--muted);font-size:12.5px;margin-top:10px">Palabras más mencionadas en las reseñas</p>
+    </div>
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick reveal">Dónde estamos</span>
+    <h2 class="reveal d1">A metros de Av. Maipú</h2>
+    <div class="info">
+      <div class="card reveal">
+        <div class="status" id="status"></div>
+        <table class="hours" id="hours"></table>
+        <p style="margin-top:16px;font-size:15px">📍 <b>Pdte. Hipólito Yrigoyen 1410</b>, Florida, Vicente López<br>📞 <a href="tel:+541134013004">011 3401-3004</a><br>🚲 Hay bicicletero en la puerta</p>
+        <div class="btns" style="margin-top:18px"><a href="#" data-wa="Hola! Quería pedir un turno." class="btn btn-wa btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</a><a href="https://www.google.com/maps/dir/?api=1&destination=Peluclub+Florida+Hip%C3%B3lito+Yrigoyen+1410" target="_blank" rel="noopener" class="btn btn-y btn-sm">Cómo llegar</a></div>
+      </div>
+      <div class="map reveal d1"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Peluclub%20Florida%2C%20Pdte.%20Hip%C3%B3lito%20Yrigoyen%201410%2C%20Vicente%20L%C3%B3pez&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>Peluclub Florida</b> · Pdte. Hipólito Yrigoyen 1410, Vicente López</span>
+    <span>Fotos ilustrativas de Unsplash · Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola! Quería pedir un turno." href="#" aria-label="WhatsApp"><span class="tip2" id="fabTip">¿Reservamos un turno? ✂️</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+<canvas class="confetti" id="conf"></canvas>
+
+<script>
+  // WhatsApp a confirmar: en Google figura 011 3401-3004 (celular)
+  const WA = "5491134013004";
+  const $ = id => document.getElementById(id);
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  const U = (id,w) => `https://images.unsplash.com/photo-${id}?w=${w||900}&q=70&auto=format&fit=crop`;
+  let tT;
+  function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(tT); tT=setTimeout(()=>x.classList.remove("show"),2600); }
+  const nowBA = () => new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+  const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"], DS=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"], MS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+  const OPEN=[600,1170]; const DAYS_OPEN=[2,3,4,5,6];
+  const hm=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`;
+
+  /* Pasos */
+  const ST=[["1","var(--r)","Llegás con turno","Así casi no esperás. Y si esperás, hay Play, juguetes y libros."],["2","var(--y)","Elige qué mirar","En la tele ponemos el dibujito o la peli que cada chico quiere."],["3","var(--g)","Al autito","Los más chiquitos se cortan sentados en una sillita con forma de auto."],["4","var(--b)","Corte con paciencia","Sin apuro, aunque haya berrinche. Te asesoramos según el pelo y la cara."],["5","var(--p)","Caramelo de salida","Salen contentos, con su caramelo y con ganas de volver."]];
+  $("steps").innerHTML=ST.map((s,i)=>`<div class="stp reveal ${i%3===1?"d1":i%3===2?"d2":""}" data-i="${i}"><div class="n" style="background:${s[1]}">${s[0]}</div><h3>${s[2]}</h3><p>${s[3]}</p></div>`).join("");
+  let si=0, sTimer=null;
+  function setStep(i){ si=i; document.querySelectorAll(".stp").forEach((x,k)=>x.classList.toggle("on",k===i)); $("stepBar").style.width=((i+1)/ST.length*100)+"%"; }
+  $("steps").addEventListener("click",e=>{ const c=e.target.closest(".stp"); if(!c) return; clearInterval(sTimer); setStep(+c.dataset.i); });
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); setStep(0); if(!RM) sTimer=setInterval(()=>setStep((si+1)%ST.length),2600); } }),{threshold:.4}).observe($("steps"));
+
+  /* Control remoto */
+  const CH=[["📺","Dibujitos","1575291786213-f932b9d57c25"],["🎬","Una peli","1654398958192-bbe9da3ece93"],["🎮","La Play","1654398958781-e868227bfb5d"],["🧸","Juguetes y libros","1652081460665-64021208a348"]];
+  $("scr").insertAdjacentHTML("afterbegin",CH.map((c,i)=>`<img loading="lazy" src="${U(c[2],900)}" alt="${c[1]}" style="opacity:${i?0:1}">`).join(""));
+  $("remote").innerHTML=CH.map((c,i)=>`<button class="rb ${i?"":"on"}" data-i="${i}"><i>${c[0]}</i>${c[1]}</button>`).join("");
+  function setCh(i){ document.querySelectorAll("#scr img").forEach((im,k)=>im.style.opacity=k===i?1:0); document.querySelectorAll(".rb").forEach((b,k)=>b.classList.toggle("on",k===i)); $("scrLbl").textContent=CH[i][0]+" "+CH[i][1]; }
+  $("remote").addEventListener("click",e=>{ const b=e.target.closest(".rb"); if(b) setCh(+b.dataset.i); });
+  setCh(0);
+
+  /* Turno */
+  const WHO=["Primer corte del bebé","Nene","Nena","Adolescente","Adulto"], WHO2=["Bruno","Martín","El que esté disponible"];
+  let who=1, who2=2, count=1, dayI=null, time=null;
+  const days=[]; { const d=nowBA(); d.setHours(0,0,0,0); while(days.length<10){ if(DAYS_OPEN.includes(d.getDay())) days.push(new Date(d)); d.setDate(d.getDate()+1); } }
+  const opt=(arr,sel,id)=>{ $(id).innerHTML=arr.map((t,i)=>`<button class="op ${i===sel?"on":""}" data-i="${i}">${t}</button>`).join(""); };
+  function times(){
+    const out=[]; if(dayI===null) return out;
+    const d=days[dayI], n=nowBA(), today=d.toDateString()===new Date(n.getFullYear(),n.getMonth(),n.getDate()).toDateString(), nowM=n.getHours()*60+n.getMinutes();
+    for(let m=OPEN[0]; m<=OPEN[1]-30; m+=30){ if(!today||m>nowM+30) out.push(m); }
+    return out;
+  }
+  function render(){
+    opt(WHO,who,"who"); opt(WHO2,who2,"who2");
+    $("count").textContent=count;
+    $("days").innerHTML=days.map((d,i)=>`<button class="day ${i===dayI?"on":""}" data-i="${i}"><small>${DS[d.getDay()]}</small><b>${d.getDate()}</b><small>${MS[d.getMonth()]}</small></button>`).join("");
+    const T=times();
+    $("times").innerHTML=dayI===null?`<span style="color:var(--muted);font-weight:700;font-size:14px">Elegí un día primero</span>`:(T.length?T.map(m=>`<button class="op ${m===time?"on":""}" data-m="${m}">${hm(m)}</button>`).join(""):`<span style="color:var(--muted);font-weight:700;font-size:14px">Ya no quedan horarios hoy, probá otro día</span>`);
+    const d=dayI!==null?days[dayI]:null;
+    $("ticket").innerHTML=`<div class="r"><span>Para</span><span>${WHO[who]}</span></div><div class="r"><span>Cortes</span><span>${count}</span></div><div class="r"><span>Día</span><span>${d?`${DS[d.getDay()]} ${d.getDate()} ${MS[d.getMonth()]}`:"—"}</span></div><div class="r"><span>Hora</span><span>${time===null?"—":hm(time)}</span></div><div class="r"><span>Con</span><span>${WHO2[who2]}</span></div>`;
+  }
+  $("who").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b){ who=+b.dataset.i; render(); } });
+  $("who2").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b){ who2=+b.dataset.i; render(); } });
+  $("days").addEventListener("click",e=>{ const b=e.target.closest(".day"); if(b){ dayI=+b.dataset.i; time=null; render(); } });
+  $("times").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b){ time=+b.dataset.m; render(); } });
+  $("minus").onclick=()=>{ count=Math.max(1,count-1); render(); };
+  $("plus").onclick=()=>{ count=Math.min(5,count+1); render(); };
+  $("send").onclick=()=>{
+    if(dayI===null||time===null){ toast("Elegí día y hora 📅"); return; }
+    const d=days[dayI];
+    const m=`Hola Peluclub! Quería pedir un turno ✂️\n\n• Para: ${WHO[who].toLowerCase()}${count>1?` (somos ${count})`:""}\n• Día: ${DN[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}\n• Hora: ${hm(time)}\n• Con: ${WHO2[who2]}\n\n¡Gracias!`;
+    confetti(); setTimeout(()=>window.open(waLink(m),"_blank"),RM?0:500);
+  };
+  render();
+
+  /* Confetti */
+  function confetti(){
+    if(RM) return; const c=$("conf"), x=c.getContext("2d"); c.width=innerWidth; c.height=innerHeight;
+    const cols=["#ffc62e","#e8413c","#5a2d82","#20b07a","#2b7de9"];
+    const P=Array.from({length:110},()=>({x:innerWidth/2,y:innerHeight*.6,vx:(Math.random()-.5)*14,vy:-Math.random()*15-5,r:Math.random()*6+4,c:cols[Math.floor(Math.random()*5)],a:Math.random()*6}));
+    let f=0; (function loop(){ x.clearRect(0,0,c.width,c.height); P.forEach(p=>{ p.vy+=.45; p.x+=p.vx; p.y+=p.vy; p.a+=.2; x.save(); x.translate(p.x,p.y); x.rotate(p.a); x.fillStyle=p.c; x.fillRect(-p.r/2,-p.r/2,p.r,p.r*.6); x.restore(); }); if(++f<90) requestAnimationFrame(loop); else x.clearRect(0,0,c.width,c.height); })();
+  }
+
+  /* Tips */
+  const TIPS=[["🧘","Paciencia de sobra","Sin apuro y sin retos, aunque haya llanto o berrinche."],["🚗","La sillita autito","Para los más chiquitos, que se suben felices."],["📺","Su dibujito favorito","El chico elige qué mirar y se queda tranquilo."],["👶","Bebés desde los 3 meses","Primeros cortes con calma, con mamá o papá al lado."],["🎀","Peinados para nenas","Con colitas y brochecitos de colores."]];
+  $("tips").innerHTML=TIPS.map((t,i)=>`<div class="tip reveal ${i%3===1?"d1":i%3===2?"d2":""}"><i>${t[0]}</i><div><b>${t[1]}</b><span>${t[2]}</span></div></div>`).join("");
+
+  /* Reseñas */
+  const KW=[["chicos",48,"var(--r)"],["paciencia",39,"var(--p)"],["niños",38,"var(--g)"],["corte",14,"var(--b)"],["precio",13,"var(--y)"],["onda",12,"var(--r)"],["genio",11,"var(--p)"]];
+  $("kws").innerHTML=KW.map(k=>`<div class="kw"><span>${k[0]}</span><div class="t"><i style="background:${k[2]}" data-w="${Math.round(k[1]/48*100)}"></i></div><span>${k[1]}</span></div>`).join("");
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); document.querySelectorAll(".kw i").forEach((b,i)=>setTimeout(()=>b.style.width=b.dataset.w+"%",i*110)); } }),{threshold:.4}).observe($("kws"));
+  const QT=[["Mi hijo de 3 no se dejaba cortar en ningún lado. Ahora le dice «la peluquería de los juguetes».","Mamá de un nene de 3 años"],["Fuimos por el primer corte de nuestro bebé y fue una experiencia hermosa.","Primer corte"],["Lo llamaría el encantador de niños: entraron alterados y se quedaron re tranquilos.","Papá de dos"],["Llamé y me dieron turno para el mismo día. Mi hijo le tiene miedo a las tijeras y el corte quedó de 10.","Turno en el día"],["Nos cortamos mi hijo y yo. Excelente para los dos.","Chicos y grandes"],["Son muy pedidos: sacá turno con tiempo.","Consejo de una familia"]];
+  $("wall").innerHTML=QT.map((q,i)=>`<div class="qt reveal ${i%2?"d1":""}"><p>“${q[0]}”</p><small>${q[1]} · resumen de reseña de Google</small></div>`).join("");
+
+  /* Horarios */
+  function renderHours(){
+    const n=nowBA(), d=n.getDay(), m=n.getHours()*60+n.getMinutes();
+    $("hours").innerHTML=[2,3,4,5,6,0,1].map(i=>`<tr class="${i===d?"today":""}"><td>${DN[i]}${i===d?" · hoy":""}</td><td>${DAYS_OPEN.includes(i)?`${hm(OPEN[0])} a ${hm(OPEN[1])}`:"Cerrado"}</td></tr>`).join("");
+    const open=DAYS_OPEN.includes(d)&&m>=OPEN[0]&&m<OPEN[1];
+    if(open){ $("status").className="status si"; $("status").innerHTML=`<span class="dot"></span><div><b>Abierto ahora</b>Hasta las ${hm(OPEN[1])} · mejor con turno</div>`; $("hDot").classList.remove("off"); $("hStatus").textContent=`Abierto hasta las ${hm(OPEN[1])}`; }
+    else { let nd=d, k=0; if(!(DAYS_OPEN.includes(d)&&m<OPEN[0])){ do{ nd=(nd+1)%7; k++; }while(!DAYS_OPEN.includes(nd)&&k<8); }
+      const when=nd===d?"hoy":(nd===(d+1)%7?"mañana":`el ${DN[nd].toLowerCase()}`);
+      $("status").className="status no"; $("status").innerHTML=`<span class="dot off"></span><div><b>Ahora cerrado</b>Abrimos ${when} a las ${hm(OPEN[0])}. Reservá por WhatsApp.</div>`; $("hDot").classList.add("off"); $("hStatus").textContent=`Abre ${when} a las ${hm(OPEN[0])}`; }
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* Varios */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  setTimeout(()=>{ $("fabTip").classList.add("show"); setTimeout(()=>$("fabTip").classList.remove("show"),4500); },3500);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+  function onScroll(){ const h=document.documentElement.scrollHeight-innerHeight; $("progress").style.width=(scrollY/h*100)+"%"; }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
