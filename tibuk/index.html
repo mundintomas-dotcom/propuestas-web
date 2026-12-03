@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tibuk Bistró · Cocina de autor con horno de barro en Tigre</title>
+<meta name="description" content="Tibuk Bistró, Sáenz Peña 1400, Tigre. Cocina de autor, horno de barro, risotto de langostinos, strudel de remolacha, ojo de bife y menú ejecutivo al mediodía. Reservas por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--forest:#1e3a2f;--forest2:#2c5242;--clay:#b85c38;--clay2:#d9784f;--gold:#c9a45c;--cream:#f5efe4;--paper:#fbf8f1;--ink:#1b1f1c;--muted:#6f6a60;--wa:#25d366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:Jost,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button{font-family:inherit}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:.95;letter-spacing:-.01em}
+  h2{font-size:clamp(46px,7vw,90px);margin-bottom:14px}
+  em{font-style:italic;color:var(--clay)}
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--clay));z-index:90}
+  .demo-bar{background:#0f2019;color:#cfd8cc;font-size:12.5px;text-align:center;padding:8px 12px}
+  .demo-bar b{color:var(--gold)}
+  nav{position:sticky;top:0;z-index:50;background:rgba(30,58,47,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+  .logo{text-decoration:none;line-height:1}
+  .logo b{font-family:Cormorant;font-weight:600;font-size:30px;letter-spacing:.02em}
+  .logo small{display:block;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:2px;border:0;font-weight:600;font-size:14.5px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .25s,background .25s,box-shadow .25s;white-space:nowrap}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-clay{background:var(--clay);color:#fff;box-shadow:0 14px 28px -16px var(--clay)}
+  .btn-clay:hover{background:var(--clay2)}
+  .btn-line{background:transparent;color:inherit;border:1.5px solid currentColor}
+  .btn-wa{background:var(--wa);color:#073b1c}
+  .btn-sm{padding:10px 16px;font-size:12.5px}
+
+  /* HERO */
+  .hero{background:var(--forest);color:#f1ece2;position:relative;overflow:hidden;padding:56px 0 90px}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 85% 30%,rgba(201,164,92,.18),transparent 60%),radial-gradient(50% 60% at 10% 90%,rgba(184,92,56,.25),transparent 60%)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;position:relative}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+  .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(241,236,226,.3);padding:6px 12px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 1.4s infinite}
+  .dot.off{background:var(--clay2);animation:none}
+  @keyframes pulse{50%{opacity:.35}}
+  .hero h1{font-size:clamp(62px,10vw,140px);margin-bottom:18px}
+  .hero h1 em{color:var(--gold)}
+  .hero .lead{font-size:18.5px;color:#c9d2c6;max-width:30em;margin-bottom:28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .oven-box{position:relative;max-width:480px;margin:0 auto;width:100%;text-align:center}
+  .oven-box svg{width:100%;height:auto;display:block;cursor:pointer;touch-action:manipulation}
+  .gauge{display:flex;align-items:center;gap:12px;margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#c9d2c6}
+  .gauge .bar{flex:1;height:8px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}
+  .gauge .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--clay2),#ff5a2a);transition:width .4s}
+  .gauge b{font-family:Cormorant;font-size:28px;color:#fff;letter-spacing:0;min-width:84px;text-align:right}
+  .oven-hint{font-size:13.5px;color:#aab7a6;margin-top:8px;min-height:1.6em}
+  .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .5s ease-in-out infinite alternate}
+  @keyframes flick{to{transform:scaleY(1.15) scaleX(.9) skewX(4deg)}}
+  .ember{animation:emb 2.2s linear infinite}
+  @keyframes emb{from{transform:translateY(0);opacity:1}to{transform:translateY(-120px);opacity:0}}
+  .dish-out{transform-box:fill-box;transform-origin:center;animation:slide .9s cubic-bezier(.2,.8,.2,1.2) both}
+  @keyframes slide{from{transform:translate(-60px,-20px) scale(.4);opacity:0}}
+
+  .ribbon{background:var(--clay);color:#fff;overflow:hidden;white-space:nowrap}
+  .ribbon .track{display:inline-block;padding:14px 0;animation:marq 30s linear infinite;font-family:Cormorant;font-style:italic;font-size:26px}
+  .ribbon span{margin:0 20px}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  section{padding:100px 0;position:relative}
+  .kicker{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--clay);margin-bottom:14px}
+  .kicker:before{content:"";width:30px;height:1px;background:currentColor}
+  .sub{font-size:17.5px;max-width:36em;color:var(--muted);margin-bottom:36px}
+  .reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}
+
+  /* CENA EN 3 TIEMPOS */
+  .dinner{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+  @media(max-width:900px){.dinner{grid-template-columns:1fr}}
+  .steps{display:flex;gap:6px;margin-bottom:18px}
+  .steps button{flex:1;padding:12px 6px;border:0;border-bottom:2px solid #ddd5c6;background:none;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);cursor:pointer}
+  .steps button.on{border-color:var(--clay);color:var(--ink)}
+  .steps button.done{color:var(--forest2)}
+  .opts{display:grid;gap:10px}
+  .opt{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:16px 18px;background:#fff;border:1.5px solid #ebe3d4;cursor:pointer;text-align:left;transition:border-color .2s,transform .2s;color:var(--ink);animation:rise .4s both}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+  .opt:hover{border-color:var(--gold);transform:translateX(4px)}
+  .opt.on{border-color:var(--clay);background:#fff7f2}
+  .opt b{font-family:Cormorant;font-size:23px;font-weight:600;display:block;line-height:1.1}
+  .opt small{color:var(--muted);font-size:13.5px}
+  .opt .pr{font-weight:600;white-space:nowrap}
+  .table{position:sticky;top:90px;background:radial-gradient(circle at 50% 40%,#f7f1e5,#e6dcc8);border-radius:8px;padding:24px;box-shadow:inset 0 0 0 10px #fff,0 30px 60px -40px rgba(0,0,0,.5)}
+  .table svg{width:100%;height:auto;display:block}
+  .plate-in{animation:plate .7s cubic-bezier(.2,.8,.2,1.3) both}
+  @keyframes plate{from{transform:translateY(-40px) scale(.7);opacity:0}}
+  .bill{margin-top:16px;background:#fff;padding:16px 18px;font-size:14.5px}
+  .bill .ln{display:flex;justify-content:space-between;padding:4px 0;color:var(--muted)}
+  .bill .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #d8cfbf;margin-top:6px;padding-top:10px;font-family:Cormorant;font-size:30px;font-weight:600;color:var(--ink)}
+  .toggle{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13.5px;cursor:pointer;user-select:none}
+  .toggle i{width:40px;height:22px;border-radius:99px;background:#d8cfbf;position:relative;transition:background .2s}
+  .toggle i:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}
+  .toggle.on i{background:var(--forest2)}
+  .toggle.on i:after{left:21px}
+  .pair{margin-top:14px;display:flex;gap:14px;align-items:center;background:var(--forest);color:#f1ece2;padding:14px 16px}
+  .pair svg{width:44px;height:64px;flex:none}
+  .pair b{font-family:Cormorant;font-size:22px;display:block;line-height:1.1}
+  .pair small{color:#aab7a6}
+  #wineFill{transition:y .9s cubic-bezier(.2,.8,.2,1),height .9s cubic-bezier(.2,.8,.2,1)}
+
+  /* MEDIODÍA */
+  .noon{background:var(--cream)}
+  .noon-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}
+  @media(max-width:900px){.noon-grid{grid-template-columns:1fr}}
+  .noon .price{font-family:Cormorant;font-size:clamp(70px,10vw,120px);line-height:.9;color:var(--forest)}
+  .noon ul{list-style:none;display:grid;gap:8px}
+  .noon li{display:flex;gap:12px;align-items:center;background:#fff;padding:14px 16px;font-size:16px;cursor:pointer;transition:transform .2s}
+  .noon li:hover{transform:translateX(6px)}
+  .noon li span{font-size:22px}
+  .noon li.sel{outline:2px solid var(--clay)}
+  .cdown{display:inline-block;margin-top:14px;padding:8px 14px;background:var(--forest);color:#fff;font-size:14px;letter-spacing:.06em}
+
+  /* RESEÑAS: rueda de aromas */
+  .rev-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+  @media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+  .aroma{max-width:460px;margin:0 auto;width:100%}
+  .aroma svg{width:100%;height:auto;display:block}
+  .aroma path.seg{cursor:pointer;transition:transform .3s, opacity .3s;transform-origin:230px 230px}
+  .aroma path.seg:hover{transform:scale(1.04)}
+  .aroma .grow{transform-origin:230px 230px;transform:scale(0);transition:transform 1.2s cubic-bezier(.2,.8,.2,1.2)}
+  .aroma.in .grow{transform:scale(1)}
+  .score{font-family:Cormorant;font-size:clamp(100px,15vw,170px);line-height:.85;color:var(--forest)}
+  .note-card{margin-top:18px;padding:20px 22px;background:#fff;border-left:3px solid var(--gold);font-size:16.5px}
+  .note-card b{color:var(--clay)}
+  .picked{font-family:Cormorant;font-size:28px;color:var(--clay);min-height:1.2em;margin-top:10px}
+
+  .info{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+  @media(max-width:900px){.info{grid-template-columns:1fr}}
+  .hcard{background:#fff;padding:26px;box-shadow:0 30px 60px -45px rgba(0,0,0,.5)}
+  .status{display:flex;gap:12px;align-items:center;padding:14px 16px;margin-bottom:14px;font-weight:500;font-size:14.5px}
+  .status.si{background:#e2efe5}.status.no{background:#f6e3da}
+  .status b{display:block;font-size:16px}
+  .hours{width:100%;border-collapse:collapse;font-size:15px}
+  .hours td{padding:8px 0;border-bottom:1px solid #efe8da}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .hours tr.today td{color:var(--clay)}
+  .map{overflow:hidden;min-height:380px}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:sepia(.25) saturate(.9)}
+  .final{background:var(--forest);color:#f1ece2;text-align:center;padding:120px 0}
+  .final h2{font-size:clamp(56px,10vw,130px)}
+  .final h2 em{color:var(--gold)}
+  footer{font-size:13.5px;padding:24px 0 100px;color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  .fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(37,211,102,.7);transition:transform .2s}
+  .fab:hover{transform:scale(1.08)}
+  .fab svg{width:30px;height:30px;fill:#fff}
+  .toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-30px);opacity:0;z-index:96;background:var(--forest);color:#fff;padding:12px 20px;font-weight:500;font-size:14px;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center;border-left:3px solid var(--gold)}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.aroma .grow{transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo hecha para Tibuk Bistró. Platos y precios tomados de su carta online.</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><b>Tibuk</b><small>Bistró · Tigre</small></a>
+    <a href="#cena" class="btn btn-clay btn-sm">Reservar</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pills"><span class="pill"><span class="dot" id="heroDot"></span><span id="heroStatus">Sáenz Peña 1400</span></span><span class="pill">★ 4,6 · 894 reseñas</span></div>
+      <h1>Cocina de <em>autor</em>, fuego de barro</h1>
+      <p class="lead">Un bistró en Tigre donde el pollo se marina estilo marroquí y entra al horno de barro, el strudel es de remolacha y el risotto viene con langostinos.</p>
+      <div class="btns">
+        <a href="#cena" class="btn btn-clay">Armá tu cena</a>
+        <a href="#mediodia" class="btn btn-line">Menú del mediodía</a>
+      </div>
+    </div>
+    <div class="oven-box">
+      <svg id="oven" viewBox="0 0 460 360" role="img" aria-label="Horno de barro"></svg>
+      <div class="gauge"><span>Temp.</span><div class="bar"><i id="tBar"></i></div><b id="tVal">80°</b></div>
+      <p class="oven-hint" id="oHint">🔥 Tocá el horno para sumar leña</p>
+    </div>
+  </div>
+</header>
+
+<div class="ribbon"><div class="track" id="ribbon"></div></div>
+
+<section id="cena">
+  <div class="wrap">
+    <span class="kicker reveal">Tu mesa</span>
+    <h2 class="reveal d1">Una cena en <em>tres tiempos</em></h2>
+    <p class="sub reveal d2">Elegí entrada, principal y postre de la carta real de Tibuk. Los platos se van sirviendo en la mesa y te sugerimos un vino para acompañar.</p>
+    <div class="dinner">
+      <div class="reveal">
+        <div class="steps" id="steps"></div>
+        <div class="opts" id="opts"></div>
+      </div>
+      <div class="table reveal d1">
+        <svg id="tableSvg" viewBox="0 0 400 300"></svg>
+        <div class="bill" id="bill"></div>
+        <div class="pair" id="pair"></div>
+        <div class="btns" style="margin-top:14px"><button class="btn btn-wa" id="resBtn" style="flex:1">Reservar esta cena</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="noon" id="mediodia">
+  <div class="wrap noon-grid">
+    <div>
+      <span class="kicker reveal">Mediodía</span>
+      <h2 class="reveal d1">Menú <em>ejecutivo</em></h2>
+      <div class="price reveal d2">$24.000</div>
+      <p class="reveal" style="color:var(--muted);margin-top:8px">Plato + postre. Tocá el que te tienta.</p>
+      <span class="cdown reveal" id="cdown"></span>
+    </div>
+    <ul class="reveal d1" id="noonList"></ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rev-grid">
+    <div class="aroma reveal" id="aroma"><svg id="aromaSvg" viewBox="0 0 460 460"></svg></div>
+    <div>
+      <span class="kicker reveal">Notas de cata</span>
+      <div class="score reveal d1">4,6</div>
+      <p class="reveal d2" style="font-size:18px">sobre 894 reseñas en Google. Como en una rueda de aromas, cada porción es una palabra que se repite. Tocalas.</p>
+      <div class="picked" id="picked"></div>
+      <div class="note-card reveal">Lo que más se destaca: una <b>carta con toque original</b>, el <b>ambiente cálido y bien ambientado</b>, porciones con <b>ingredientes frescos</b> y una atención que se nombra una y otra vez.</div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker reveal">Visitanos</span>
+    <h2 class="reveal d1">Sáenz Peña <em>1400</em></h2>
+    <div class="info">
+      <div class="hcard reveal">
+        <div class="status" id="status"></div>
+        <table class="hours" id="hours"></table>
+        <p style="margin-top:16px">📍 <b>Sáenz Peña 1400, Tigre</b><br>📞 <a href="tel:+541150575746">011 5057-5746</a></p>
+        <p style="margin-top:6px;font-size:13.5px;color:var(--muted)">Cubierto $4.200 · 10% off pagando en efectivo (no aplica al mediodía) · Plato compartido +20%</p>
+        <div class="btns" style="margin-top:16px">
+          <a class="btn btn-wa btn-sm" data-wa="Hola Tibuk! Quería hacer una consulta." href="#">WhatsApp</a>
+          <a class="btn btn-line btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Tibuk+cocina+S%C3%A1enz+Pe%C3%B1a+1400+Tigre" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="map reveal d1"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Tibuk%20cocina%2C%20S%C3%A1enz%20Pe%C3%B1a%201400%2C%20Tigre&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">¿Mesa para <em>esta noche?</em></h2>
+    <p class="reveal d1" style="font-size:18px;margin:20px auto 32px;max-width:28em;color:#c9d2c6">El horno ya está prendido. Reservá por WhatsApp y te esperamos en Tigre.</p>
+    <a href="#cena" class="btn btn-clay reveal d2">Armar mi cena →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Tibuk Bistró · Sáenz Peña 1400, Tigre</span>
+    <span>Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola Tibuk! Quería hacer una consulta." href="#" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.9 2 7L3 29l6.6-2.2c2 1.1 4.2 1.7 6.4 1.7 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1.3 1.3-3.8-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9 0-5.8 4.8-10.5 10.7-10.5s10.7 4.7 10.7 10.5S21.9 26.1 16 26.1z"/></svg>
+</a>
+<div class="toast" id="toast"></div>
+
+<script>
+  // Confirmar si el 011 5057-5746 tiene WhatsApp
+  const WA = "5491150575746";
+  const $ = id => document.getElementById(id);
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fmt = n => "$" + Math.round(n).toLocaleString("es-AR");
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  let toastT;
+  function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>x.classList.remove("show"),2400); }
+  const nowBA = () => new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+
+  /* ---------- Horno de barro ---------- */
+  let logs=0, temp=80, out=false;
+  function drawOven(){
+    const f=Math.min(1,logs/6);
+    let flames=""; for(let i=0;i<3+logs;i++){ const x=200+((i*37)%70)-30, h=30+f*60+(i%3)*12; flames+=`<path class="flame" style="animation-delay:${(i%5)*.1}s" d="M${x} 262 q-${10+f*6} -${h*.5} 0 -${h} q${10+f*6} ${h*.5} 0 ${h}z" fill="${["#ffb347","#ff7a2a","#ffd36b"][i%3]}" opacity=".95"/>`; }
+    let embers=""; if(logs>1) for(let i=0;i<logs*2;i++) embers+=`<circle class="ember" style="animation-delay:${i*.25}s" cx="${200+((i*29)%80)-40}" cy="250" r="2.5" fill="#ffcf6b"/>`;
+    let woods=""; for(let i=0;i<Math.min(logs,6);i++) woods+=`<rect x="${172+(i%3)*22}" y="${262-Math.floor(i/3)*8}" width="40" height="9" rx="4" fill="#6b3f22" stroke="#3e2412" stroke-width="2" transform="rotate(${i%2?8:-8} ${192+(i%3)*22} 266)"/>`;
+    $("oven").innerHTML=`
+      <defs><radialGradient id="glowO"><stop offset="0" stop-color="#ffb347" stop-opacity="${.2+f*.6}"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+      <linearGradient id="mud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c97a4c"/><stop offset="1" stop-color="#8f4a2a"/></linearGradient></defs>
+      <ellipse cx="230" cy="340" rx="190" ry="14" fill="rgba(0,0,0,.35)"/>
+      <rect x="60" y="292" width="340" height="48" fill="#5a4636" stroke="#3a2c21" stroke-width="3"/>
+      ${[0,1,2,3,4,5].map(i=>`<rect x="${64+i*56}" y="296" width="52" height="18" fill="#6b5442"/><rect x="${92+i*56-28}" y="318" width="52" height="18" fill="#6b5442"/>`).join("")}
+      <path d="M70 292 Q70 70 230 64 Q390 70 390 292z" fill="url(#mud)" stroke="#6e3519" stroke-width="4"/>
+      <path d="M110 240 Q150 150 230 140" stroke="#e8a172" stroke-width="10" fill="none" opacity=".35" stroke-linecap="round"/>
+      <rect x="214" y="30" width="32" height="44" fill="#8f4a2a" stroke="#6e3519" stroke-width="3"/>
+      ${logs>0?`<g opacity="${.3+f*.5}">${[0,1,2].map(i=>`<circle class="ember" style="animation-delay:${i*.7}s;animation-duration:3s" cx="${230+(i-1)*6}" cy="24" r="${10+i*3}" fill="rgba(200,200,200,.4)"/>`).join("")}</g>`:""}
+      <path d="M150 292 Q150 196 230 192 Q310 196 310 292z" fill="#1b0f08"/>
+      <circle cx="230" cy="250" r="${70+f*40}" fill="url(#glowO)"/>
+      ${woods}${flames}${embers}
+      <path d="M150 292 Q150 196 230 192 Q310 196 310 292" fill="none" stroke="#5c2a12" stroke-width="10"/>
+      <g id="dish"></g>`;
+  }
+  function stoke(){
+    if(out){ out=false; logs=0; temp=80; drawOven(); updT(); $("oHint").textContent="🔥 Tocá el horno para sumar leña"; return; }
+    logs++; temp=Math.min(320,80+logs*42); drawOven(); updT();
+    if(temp<320){ $("oHint").textContent=["Prendiendo…","Agarra temperatura…","Ya calienta","Casi a punto","¡Un leño más!"][Math.min(4,logs-1)]; }
+    else { out=true; $("oHint").textContent="¡A punto! Sale el pollo Tibuk 🍗 (tocá para empezar de nuevo)";
+      $("dish").innerHTML=`<g class="dish-out"><ellipse cx="350" cy="300" rx="60" ry="16" fill="#efe7d8" stroke="#cbbfa8" stroke-width="3"/><ellipse cx="350" cy="294" rx="40" ry="12" fill="#a8582c"/><path d="M330 288 q20 -16 40 0" stroke="#d68a52" stroke-width="6" fill="none"/><circle cx="318" cy="296" r="6" fill="#e88b3a"/><circle cx="384" cy="296" r="6" fill="#e88b3a"/><path d="M340 274 q-4 -14 4 -24 M352 270 q-4 -14 4 -24 M364 274 q-4 -14 4 -24" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/></g>`;
+      toast("🍗 Pollo Tibuk: marinado marroquí, al horno de barro"); }
+  }
+  function updT(){ $("tVal").textContent=temp+"°"; $("tBar").style.width=((temp-80)/240*100)+"%"; }
+  drawOven(); updT();
+  $("oven").addEventListener("click",stoke);
+  if(!RM){ let k=0; const t=setInterval(()=>{ if(k++>=2||logs>2){ clearInterval(t); return; } stoke(); },700); }
+
+  $("ribbon").innerHTML=Array(3).fill(["Strudel de remolacha","✦","Risotto de langostinos","✦","Pollo Tibuk al horno de barro","✦","Ojo de bife con papas rotas","✦","La hora del té","✦"]).flat().map(x=>`<span>${x}</span>`).join("");
+
+  /* ---------- Cena en tres tiempos (carta real) ---------- */
+  const C={
+    entrada:[["Strudel de remolacha","Con queso de cabra",26000,"#9b2d4b"],["Langostinos crocantes","Con alioli",28000,"#e8945a"],["Tiradito de salmón","Maíz frito, pico de gallo, vinagreta de ostras",28000,"#f08a6c"],["Croquetas de morcilla","Con alioli",23000,"#5b2a24"],["Provoleta","Pesto, rúcula y tomates secos",26000,"#f2cf6b"],["Chipirones al ajillo","Con papas y caramelo de lima",32000,"#d9b07a"]],
+    principal:[["Pollo Tibuk","Marinado marroquí, horno de barro, batatas",29000,"#b8662f","b"],["Risotto de langostinos","El que más se nombra",36000,"#f0d6a0","w"],["Ojo de bife","300/350 g con papas rotas",47000,"#7a3a26","t"],["Bondiola braseada","Con calabaza asada y chutney",35000,"#8a4a2c","t"],["Sorrentinos de boniato y calabaza","Crema de patagonzola y peras",33000,"#f2a24a","w"],["Ñoquis de espinaca","Manteca de salvia y almendras",28000,"#5f8a3e","w"],["Pesca de anzuelo","Vegetales asados y alioli",34000,"#e9dcc4","w"],["Carrillera braseada","Puré de papa y salsa verde",36000,"#6b3324","t"]],
+    postre:[["Volcán de chocolate","Con helado de americana",22000,"#3d2418"],["Creme brûlée","Clásica",20000,"#e8b04a"],["Pavlova","Crema cítrica y frutas",17000,"#f5eee0"],["Frutas asadas","Al horno de barro con helado",19000,"#d96a4a"],["Flan de dulce de leche","Con crema",19000,"#c98a3e"],["Apple crumble","Con helado de americana",16000,"#d9a86a"]]
+  };
+  const WINES={t:["Angélica Zapata Malbec","Catena Zapata",56600],w:["Copa Rosé","Familia Gascón",9000],b:["Pequeñas Producciones","Escorihuela Gascón",39300]};
+  const STEPS=[["entrada","Entrada"],["principal","Principal"],["postre","Postre"]];
+  let step=0, pick={entrada:null,principal:null,postre:null}, cash=false;
+  function renderSteps(){
+    $("steps").innerHTML=STEPS.map(([k,n],i)=>`<button class="${i===step?"on":""} ${pick[k]!==null?"done":""}" data-i="${i}">${i+1}. ${n}${pick[k]!==null?" ✓":""}</button>`).join("");
+    const k=STEPS[step][0];
+    $("opts").innerHTML=C[k].map((o,i)=>`<button class="opt ${pick[k]===i?"on":""}" data-i="${i}" style="animation-delay:${i*.04}s"><span><b>${o[0]}</b><small>${o[1]}</small></span><span class="pr">${fmt(o[2])}</span></button>`).join("");
+  }
+  function plateSVG(x,y,color,label,anim){
+    return `<g class="${anim?"plate-in":""}" style="transform-box:fill-box;transform-origin:center"><circle cx="${x}" cy="${y}" r="52" fill="#fff" stroke="#e3d9c6" stroke-width="3"/><circle cx="${x}" cy="${y}" r="38" fill="none" stroke="#efe7d8" stroke-width="2"/><ellipse cx="${x}" cy="${y}" rx="24" ry="18" fill="${color}"/><ellipse cx="${x-6}" cy="${y-5}" rx="8" ry="5" fill="#fff" opacity=".35"/><text x="${x}" y="${y+72}" text-anchor="middle" font-family="Jost,sans-serif" font-size="11" fill="#6f6a60">${label}</text></g>`;
+  }
+  let lastAnim=null;
+  function renderTable(){
+    let s=`<rect x="10" y="10" width="380" height="280" rx="6" fill="#fffaf0" stroke="#e6dcc8" stroke-width="2"/>
+      <path d="M10 60 H390 M10 240 H390" stroke="#c9a45c" stroke-width="1" opacity=".5"/>
+      <g stroke="#b9ad98" stroke-width="4" stroke-linecap="round"><path d="M38 110 v80"/><path d="M362 110 v80"/></g>
+      <path d="M352 110 v24 M362 110 v24 M372 110 v24 M352 134 q10 10 20 0" stroke="#b9ad98" stroke-width="3" fill="none"/>
+      <g transform="translate(330 40)"><path d="M0 0 h18 q2 18 -9 24 q-11 -6 -9 -24z" fill="rgba(255,255,255,.7)" stroke="#c9bfae" stroke-width="2"/><path d="M9 24 v14 M2 38 h14" stroke="#c9bfae" stroke-width="2"/></g>`;
+    const pos=[[95,140],[200,150],[305,140]];
+    STEPS.forEach(([k],i)=>{ if(pick[k]===null){ s+=`<circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="52" fill="none" stroke="#d8cfbf" stroke-width="2" stroke-dasharray="6 6"/><text x="${pos[i][0]}" y="${pos[i][1]+5}" text-anchor="middle" font-family="Jost,sans-serif" font-size="12" fill="#a89f8f">${STEPS[i][1]}</text>`; }
+      else { const o=C[k][pick[k]]; s+=plateSVG(pos[i][0],pos[i][1],o[3],o[0].length>22?o[0].slice(0,21)+"…":o[0],lastAnim===k); } });
+    $("tableSvg").innerHTML=s; lastAnim=null;
+    const sum=STEPS.reduce((a,[k])=>a+(pick[k]!==null?C[k][pick[k]][2]:0),0), cub=4200, sub=sum+cub, disc=cash?Math.round(sub*.1):0;
+    $("bill").innerHTML=STEPS.filter(([k])=>pick[k]!==null).map(([k])=>`<div class="ln"><span>${C[k][pick[k]][0]}</span><span>${fmt(C[k][pick[k]][2])}</span></div>`).join("")+`<div class="ln"><span>Cubierto</span><span>${fmt(cub)}</span></div>${cash?`<div class="ln" style="color:var(--forest2)"><span>10% efectivo</span><span>−${fmt(disc)}</span></div>`:""}<div class="tot"><span>Por persona</span><span>${fmt(sub-disc)}</span></div><div class="toggle ${cash?"on":""}" id="cashT"><i></i>Pago en efectivo (10% off)</div>`;
+    $("cashT").onclick=()=>{ cash=!cash; renderTable(); };
+    const p=pick.principal!==null?C.principal[pick.principal]:null, w=p?WINES[p[4]]:null;
+    $("pair").innerHTML=`<svg viewBox="0 0 44 64"><path d="M8 4 h28 q2 24 -14 30 q-16 -6 -14 -30z" fill="rgba(255,255,255,.12)" stroke="#c9a45c" stroke-width="2"/><clipPath id="gl"><path d="M8 4 h28 q2 24 -14 30 q-16 -6 -14 -30z"/></clipPath><rect id="wineFill" clip-path="url(#gl)" x="0" y="${w?12:40}" width="44" height="${w?30:0}" fill="${w&&p[4]==="w"?"#f2b4a6":"#7a1424"}"/><path d="M22 34 v20 M12 58 h20" stroke="#c9a45c" stroke-width="2"/></svg><div>${w?`<small>Maridaje sugerido</small><b>${w[0]}</b><small>${w[1]} · ${w[2]<20000?"copa ":"botella "}${fmt(w[2])}</small>`:`<small>Elegí un principal y te sugerimos un vino de su carta</small>`}</div>`;
+  }
+  $("steps").addEventListener("click",e=>{ const b=e.target.closest("button"); if(b){ step=+b.dataset.i; renderSteps(); } });
+  $("opts").addEventListener("click",e=>{ const b=e.target.closest(".opt"); if(!b) return; const k=STEPS[step][0]; pick[k]=+b.dataset.i; lastAnim=k; renderTable(); if(step<2){ step++; } renderSteps(); if(STEPS.every(([k])=>pick[k]!==null)) toast("🍷 Mesa servida. ¿Reservamos?"); });
+  $("resBtn").onclick=()=>{
+    const lines=STEPS.filter(([k])=>pick[k]!==null).map(([k,n])=>`• ${n}: ${C[k][pick[k]][0]}`);
+    const msg=`Hola Tibuk! Quiero reservar una mesa 🙌\n\n📅 Día: \n🕘 Hora: \n👥 Personas: \n\n${lines.length?"Ya tengo ganas de:\n"+lines.join("\n"):""}`;
+    toast("Te llevamos a WhatsApp"); setTimeout(()=>window.open(waLink(msg),"_blank"),600);
+  };
+  renderSteps(); renderTable();
+
+  /* ---------- Mediodía ---------- */
+  const NOON=[["🐟","Pesca del día con vegetales asados"],["🥗","Ensalada Valentino"],["🍗","Milanesa de pollo con puré o ensalada"],["🥬","Ñoquis de espinaca con crema de salvia"],["🍝","Tallarines caseros pepperoni e gamberoni"]];
+  $("noonList").innerHTML=NOON.map((n,i)=>`<li data-i="${i}"><span>${n[0]}</span>${n[1]}</li>`).join("");
+  $("noonList").addEventListener("click",e=>{ const li=e.target.closest("li"); if(!li) return; document.querySelectorAll("#noonList li").forEach(x=>x.classList.toggle("sel",x===li)); toast(`${NOON[li.dataset.i][0]} + apple crumble o panqueques · $24.000`); });
+  function cdown(){ const n=nowBA(), m=n.getHours()*60+n.getMinutes(), d=n.getDay();
+    if(d===0){ $("cdown").textContent="Los domingos, carta completa"; return; }
+    if(m<720){ const l=720-m; $("cdown").textContent=`⏳ El menú arranca en ${Math.floor(l/60)} h ${l%60} min`; }
+    else if(m<960){ $("cdown").textContent="🟢 Se está sirviendo ahora"; } else $("cdown").textContent="Mañana desde las 12"; }
+  cdown(); setInterval(cdown,60000);
+
+  /* ---------- Rueda de aromas ---------- */
+  const WORDS=[["carta",46,"#1e3a2f"],["ambientación",28,"#2c5242"],["risotto",26,"#c9a45c"],["Tigre",19,"#8aa07e"],["autor",18,"#b85c38"],["langostinos",16,"#e8945a"],["ñoquis",13,"#5f8a3e"],["strudel",12,"#9b2d4b"],["mollejas",12,"#7a3a26"],["remolacha",10,"#c0436a"]];
+  (function(){ const cx=230, cy=230, n=WORDS.length, max=46; let s=`<circle cx="${cx}" cy="${cy}" r="214" fill="#f5efe4"/>`;
+    [60,110,160,210].forEach(r=>s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#e3d9c6"/>`);
+    s+=`<g class="grow">`;
+    WORDS.forEach((w,i)=>{ const a0=i/n*6.283-1.5708+.02, a1=(i+1)/n*6.283-1.5708-.02, r=50+w[1]/max*160;
+      s+=`<path class="seg" data-i="${i}" d="M${cx} ${cy} L${cx+Math.cos(a0)*r} ${cy+Math.sin(a0)*r} A${r} ${r} 0 0 1 ${cx+Math.cos(a1)*r} ${cy+Math.sin(a1)*r}z" fill="${w[2]}" opacity=".92"/>`;
+      const am=(a0+a1)/2, lr=r+18, lx=cx+Math.cos(am)*Math.min(lr,200), ly=cy+Math.sin(am)*Math.min(lr,200);
+      s+=`<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="central" font-family="Jost,sans-serif" font-size="12" font-weight="600" fill="#1b1f1c" style="pointer-events:none">${w[0]}</text>`; });
+    s+=`</g><circle cx="${cx}" cy="${cy}" r="40" fill="#fbf8f1" stroke="#c9a45c" stroke-width="2"/><text x="${cx}" y="${cy+8}" text-anchor="middle" font-family="Cormorant,serif" font-size="26" font-weight="600" fill="#1e3a2f">Tibuk</text>`;
+    $("aromaSvg").innerHTML=s; })();
+  $("aromaSvg").addEventListener("click",e=>{ const p=e.target.closest(".seg"); if(!p) return; const w=WORDS[p.dataset.i]; $("picked").textContent=`"${w[0]}" · en ${w[1]} reseñas`; document.querySelectorAll(".seg").forEach(x=>x.style.opacity=x===p?1:.35); });
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ $("aroma").classList.add("in"); o.disconnect(); } }),{threshold:.3}).observe($("aroma"));
+
+  /* ---------- Horarios ---------- */
+  // Maps: lun 10-23, mié a sáb 9-23:30, dom 9:30-18. Martes figura cerrado por el feriado del 8/12: se asume igual que miércoles (confirmar).
+  const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+  const HRS={0:[570,1080],1:[600,1380],2:[540,1410],3:[540,1410],4:[540,1410],5:[540,1410],6:[540,1410]};
+  const hm=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`;
+  function renderHours(){
+    const n=nowBA(), d=n.getDay(), m=n.getHours()*60+n.getMinutes();
+    $("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?"today":""}"><td>${DN[i]}${i===d?" · hoy":""}</td><td>${hm(HRS[i][0])} – ${hm(HRS[i][1])}</td></tr>`).join("");
+    const h=HRS[d];
+    if(m>=h[0]&&m<h[1]){ $("status").className="status si"; $("status").innerHTML=`<span style="font-size:22px">🔥</span><div><b>Abierto · horno prendido</b>Hasta las ${hm(h[1])}</div>`; $("heroDot").classList.remove("off"); $("heroStatus").textContent="Abierto ahora"; }
+    else { const nd=m<h[0]?d:(d+1)%7; $("status").className="status no"; $("status").innerHTML=`<span style="font-size:22px">🌙</span><div><b>Ahora cerrado</b>Abrimos ${nd===d?"hoy":DN[nd].toLowerCase()} a las ${hm(HRS[nd][0])}</div>`; $("heroDot").classList.add("off"); $("heroStatus").textContent="Cerrado ahora"; }
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* ---------- Varios ---------- */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+  function onScroll(){ const h=document.documentElement.scrollHeight-innerHeight; $("progress").style.width=(scrollY/h*100)+"%"; }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
