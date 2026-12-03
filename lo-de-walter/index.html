@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parrillita Lo De Walter · Parrilla al paso en Martínez</title>
+<meta name="description" content="Parrillita Lo De Walter, Martínez. Sándwich de bondiola, vacío, chori y mila completa al paso. Menú del día. Lunes a sábado de 8 a 23. Pedí por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--coal:#161311;--coal2:#24201c;--ember:#ff6b1a;--ember2:#ffa53d;--chimi:#3f8f3a;--kraft:#e9d8b8;--kraft2:#d8c19a;--cream:#fff7ea;--ink:#1a1512;--muted:#76685a;--wa:#25d366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:Barlow,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button{font-family:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  .anton,h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+  h2{font-size:clamp(46px,8vw,96px);margin-bottom:14px}
+  .e{color:var(--ember)} .g{color:var(--chimi)}
+
+  #progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--ember2),var(--ember));z-index:90}
+  .demo-bar{background:#000;color:#cdbfae;font-size:12.5px;text-align:center;padding:8px 12px}
+  .demo-bar b{color:var(--ember2)}
+  nav{position:sticky;top:0;z-index:50;background:var(--coal);color:#fff;border-bottom:4px solid var(--ember)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+  .logo{text-decoration:none;line-height:.9}
+  .logo b{font-family:Anton;font-weight:400;font-size:25px;text-transform:uppercase;display:block}
+  .logo small{font-size:10.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ember2)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:10px;border:0;font-weight:800;font-size:15.5px;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:transform .2s cubic-bezier(.2,.8,.2,1.6);white-space:nowrap}
+  .btn:hover{transform:translateY(-3px) rotate(-1deg)}
+  .btn:active{transform:scale(.94)}
+  .btn-e{background:var(--ember);color:#fff;box-shadow:0 6px 0 #b8430b}
+  .btn-k{background:var(--kraft);color:var(--ink);box-shadow:0 6px 0 var(--kraft2)}
+  .btn-wa{background:var(--wa);color:#073b1c;box-shadow:0 6px 0 #179a4a}
+  .btn-sm{padding:10px 16px;font-size:13.5px}
+
+  /* HERO */
+  .hero{background:var(--coal);color:#fff;position:relative;overflow:hidden;padding:40px 0 70px}
+  .hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:radial-gradient(60% 80% at 50% 100%,rgba(255,107,26,.35),transparent 70%)}
+  #sparks{position:absolute;inset:0;pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;position:relative}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:6px 13px;font-weight:700;font-size:13px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:pulse 1.4s infinite}
+  .dot.off{background:var(--ember);animation:none}
+  @keyframes pulse{50%{opacity:.35}}
+  .hero h1{font-size:clamp(64px,12vw,150px)}
+  .hero h1 .big{display:block;color:var(--ember);font-size:1.18em;text-shadow:0 0 40px rgba(255,107,26,.5)}
+  .hero .lead{font-size:18px;color:#d9ccbd;max-width:30em;margin:16px 0 24px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+  /* SÁNDWICH */
+  .sand-box{position:relative;background:var(--kraft);border-radius:22px;padding:16px;color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+  .sand-box:before{content:"";position:absolute;inset:8px;border:2px dashed rgba(0,0,0,.15);border-radius:16px;pointer-events:none}
+  .sand-box svg{width:100%;height:auto;display:block;touch-action:none;cursor:crosshair}
+  .sb-row{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px;position:relative}
+  .sb-row .lab{width:100%;text-align:center;font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .chip{padding:8px 13px;border-radius:99px;border:2px solid var(--ink);background:#fff;font-weight:800;font-size:13.5px;cursor:pointer;color:var(--ink);transition:transform .15s}
+  .chip:hover{transform:translateY(-2px)}
+  .chip.on{background:var(--ink);color:#fff}
+  .sauce.on{background:var(--chimi);border-color:var(--chimi)}
+  .sb-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;position:relative}
+  .sb-foot .pr{font-family:Anton;font-size:30px}
+  .layer{transform-box:fill-box;transform-origin:center;animation:dropin .45s cubic-bezier(.2,.8,.2,1.5) both}
+  @keyframes dropin{from{transform:translateY(-80px);opacity:0}}
+  .bottle{transition:transform .2s}
+
+  .stripe{background:var(--ember);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.5deg);margin:-10px -20px 0;position:relative;z-index:2}
+  .stripe .track{display:inline-block;padding:14px 0;animation:marq 24s linear infinite;font-family:Anton;font-size:26px;text-transform:uppercase}
+  .stripe span{margin:0 16px}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  section{padding:96px 0;position:relative}
+  .kicker{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);margin-bottom:12px}
+  .sub{font-size:17.5px;max-width:34em;color:var(--muted);margin-bottom:34px}
+  .reveal{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}
+  .card{background:#fff;border-radius:24px;box-shadow:0 30px 60px -42px rgba(0,0,0,.6)}
+
+  /* RINDE */
+  .rinde{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;padding:30px}
+  @media(max-width:900px){.rinde{grid-template-columns:1fr;padding:20px}}
+  .money{font-family:Anton;font-size:clamp(60px,10vw,100px);line-height:1;color:var(--chimi)}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:99px;background:linear-gradient(90deg,#9fd69a,var(--chimi));outline:none;margin:12px 0}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:50%;background:#fff;border:5px solid var(--ink);cursor:grab}
+  input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:#fff;border:5px solid var(--ink);cursor:grab}
+  .tray{min-height:170px;background:var(--kraft);border-radius:18px;padding:16px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;position:relative}
+  .tray .it{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:12px;padding:8px 11px;font-weight:700;font-size:14px;animation:dropin .35s cubic-bezier(.2,.8,.2,1.5) both}
+  .tray .it span{font-size:20px}
+  .tray .left{position:absolute;right:14px;bottom:10px;font-size:13px;color:var(--muted);font-weight:700}
+
+  /* MOSTRADOR */
+  .counter{background:var(--coal);color:#fff;border-radius:40px;margin:0 12px}
+  @media(max-width:900px){.counter{margin:0;border-radius:0}}
+  .counter .sub{color:#bdb0a1}
+  .cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}
+  @media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+  .board{background:#000;border:6px solid #3a332d;border-radius:16px;padding:18px;font-family:Anton;text-transform:uppercase;box-shadow:inset 0 0 30px rgba(255,107,26,.15)}
+  .board .hd{display:flex;justify-content:space-between;color:#8b7f72;font-size:16px;letter-spacing:.08em;border-bottom:1px solid #2a2420;padding-bottom:8px;margin-bottom:10px}
+  .board .row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:26px;color:#ffb36b;border-bottom:1px dashed #2a2420}
+  .board .row.mine{color:#4ade80;animation:blink 1s steps(2) infinite}
+  @keyframes blink{50%{opacity:.4}}
+  .board .row small{font-family:Barlow;font-size:13px;font-weight:700;color:#8b7f72;text-transform:none}
+  .menu-list{display:grid;gap:8px}
+  .mrow{display:flex;align-items:center;gap:12px;background:var(--coal2);border-radius:14px;padding:12px 14px}
+  .mrow .ic{font-size:28px}
+  .mrow b{display:block;font-size:16.5px}
+  .mrow small{color:#a99b8b;font-size:13px}
+  .mrow .pr{margin-left:auto;font-weight:800;white-space:nowrap}
+  .q{display:flex;align-items:center;gap:6px}
+  .q button{width:30px;height:30px;border-radius:8px;border:0;background:#3a332d;color:#fff;font-weight:900;cursor:pointer;font-size:16px}
+  .q b{min-width:18px;text-align:center}
+  .ticket{margin-top:16px;background:var(--kraft);color:var(--ink);border-radius:14px;padding:16px 18px;position:relative}
+  .ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:20px;height:20px;border-radius:50%;background:var(--coal);transform:translateY(-50%)}
+  .ticket:before{left:-10px}.ticket:after{right:-10px}
+  .ticket .n{font-family:Anton;font-size:46px;line-height:1}
+  .ticket .t{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+
+  /* MENÚ DEL DÍA */
+  .week{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  @media(max-width:760px){.week{grid-template-columns:repeat(3,1fr)}}
+  .day{background:#fff;border-radius:18px;padding:14px 10px;text-align:center;cursor:pointer;border:3px solid transparent;transition:transform .2s,border-color .2s;box-shadow:0 14px 26px -22px rgba(0,0,0,.6)}
+  .day:hover{transform:translateY(-4px)}
+  .day.on{border-color:var(--ember)}
+  .day.today{background:var(--ink);color:#fff}
+  .day b{font-family:Anton;font-size:24px;display:block}
+  .day .ic{font-size:34px;display:block;margin:6px 0}
+  .day small{font-size:12.5px;font-weight:600;line-height:1.2;display:block;min-height:2.4em}
+  .dnote{margin-top:12px;font-size:13px;color:var(--muted)}
+
+  /* TABLERO RESEÑAS */
+  .score{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:760px){.score{grid-template-columns:repeat(4,1fr)}}
+  .tile{background:var(--coal);color:#fff;border-radius:16px;padding:16px;text-align:center}
+  .flip{display:flex;justify-content:center;gap:4px;margin-bottom:8px}
+  .flip span{display:inline-block;width:44px;height:62px;background:#2b2520;border-radius:8px;font-family:Anton;font-size:44px;line-height:62px;color:var(--ember2);position:relative;box-shadow:inset 0 -2px 0 rgba(0,0,0,.5)}
+  .flip span:after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:#000}
+  .flip span.go{animation:flipd .35s}
+  @keyframes flipd{50%{transform:rotateX(90deg)}}
+  .tile b{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+  .quote{margin-top:20px;padding:20px 22px;font-size:17px}
+  .quote b{color:var(--ember)}
+
+  .info{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+  @media(max-width:900px){.info{grid-template-columns:1fr}}
+  .status{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:14px;margin-bottom:14px;font-weight:700;font-size:14.5px}
+  .status.si{background:#dcfce7}.status.no{background:#ffe4d4}
+  .status b{display:block;font-size:16px}
+  .hours{width:100%;border-collapse:collapse;font-size:15px}
+  .hours td{padding:8px 0;border-bottom:1px solid #f0e3cf}
+  .hours td:last-child{text-align:right;font-weight:800}
+  .hours tr.today td{color:var(--ember)}
+  .map{border-radius:24px;overflow:hidden;min-height:380px}
+  .map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+  .final{text-align:center;background:var(--coal);color:#fff;padding:110px 0}
+  .final h2{font-size:clamp(56px,11vw,140px)}
+  footer{font-size:13.5px;padding:24px 0 100px;color:var(--muted)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  .fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(37,211,102,.7);transition:transform .2s}
+  .fab:hover{transform:scale(1.08)}
+  .fab svg{width:30px;height:30px;fill:#fff}
+  .toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-30px);opacity:0;z-index:96;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;font-size:14px;transition:all .3s;pointer-events:none;max-width:90vw;text-align:center;border-bottom:3px solid var(--ember)}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo hecha para Parrillita Lo De Walter. Precios de muestra.</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><b>Lo de Walter</b><small>Parrillita al paso · Martínez</small></a>
+    <a href="#pedir" class="btn btn-e btn-sm">Pedir</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <canvas id="sparks"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tags">
+        <span class="tag"><span class="dot" id="heroDot"></span><span id="heroStatus">Martínez</span></span>
+        <span class="tag">⭐ 4,8 · 683 reseñas</span>
+      </div>
+      <h1>El sándwich de<span class="big">bondiola</span></h1>
+      <p class="lead">Parrilla al paso en Martínez: bondiola, vacío, chori y mila completa, abundantes y a buen precio. Si dudás, te dan a probar.</p>
+      <div class="btns">
+        <a href="#pedir" class="btn btn-e">Pedir para retirar</a>
+        <a href="#rinde" class="btn btn-k">¿Cuánto me rinde?</a>
+      </div>
+    </div>
+    <div class="sand-box">
+      <svg id="sand" viewBox="0 0 400 300" role="img" aria-label="Armá tu sándwich"></svg>
+      <div class="sb-row"><span class="lab">1 · La carne</span><span id="meats"></span></div>
+      <div class="sb-row"><span class="lab">2 · Salsa: elegila y pasá el dedo por el sándwich</span><span id="sauces"></span></div>
+      <div class="sb-foot"><span class="pr" id="sPr"></span><button class="btn btn-e btn-sm" id="sAdd">Lo quiero</button></div>
+    </div>
+  </div>
+</header>
+
+<div class="stripe"><div class="track" id="stripe"></div></div>
+
+<section id="rinde">
+  <div class="wrap">
+    <span class="kicker reveal">Rinde</span>
+    <h2 class="reveal d1">¿Cuánto <span class="g">te rinde?</span></h2>
+    <p class="sub reveal d2">En las reseñas dicen que es económico y abundante. Mové la barra y fijate qué te llevás con tu plata.</p>
+    <div class="card rinde reveal">
+      <div>
+        <div class="money" id="money">$15.000</div>
+        <input type="range" id="budget" min="4000" max="40000" step="1000" value="15000" aria-label="Presupuesto">
+        <p style="color:var(--muted);font-weight:600">Arrastrá para cambiar el presupuesto</p>
+      </div>
+      <div class="tray" id="tray"></div>
+    </div>
+  </div>
+</section>
+
+<section class="counter" id="pedir">
+  <div class="wrap" style="padding-top:10px;padding-bottom:10px">
+    <span class="kicker reveal">El mostrador</span>
+    <h2 class="reveal d1">Pedí y <span class="e">retirá</span></h2>
+    <p class="sub reveal d2">Armá el pedido, mandalo por WhatsApp y te damos un número. Cuando aparece en verde en la pantalla, pasás a buscarlo.</p>
+    <div class="cgrid">
+      <div class="menu-list reveal" id="mlist"></div>
+      <div class="reveal d1">
+        <div class="board"><div class="hd"><span>Pedidos</span><span>Estado</span></div><div id="boardRows"></div></div>
+        <div class="ticket" id="ticket"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kicker reveal">Menú del día</span>
+    <h2 class="reveal d1">Todos los días, <span class="e">algo distinto</span></h2>
+    <p class="sub reveal d2">Además de la parrilla, cada día hay un plato casero. Tocá un día para ver qué toca.</p>
+    <div class="week reveal" id="week"></div>
+    <p class="dnote">El de pata y muslo con arroz amarillo lo mencionan en Google; el resto de la semana es de ejemplo.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker reveal">El tablero</span>
+    <h2 class="reveal d1">4,8 ★ con <span class="e">683 reseñas</span></h2>
+    <p class="sub reveal d2">Las palabras que más se repiten en Google, como en la cancha.</p>
+    <div class="score reveal" id="score"></div>
+    <div class="card quote reveal">💬 Lo que más se repite: <b>sándwiches abundantes</b>, <b>buena atención</b> (te dejan probar si dudás), <b>precio-calidad</b> y que es <b>ideal para comer al paso</b> en zona norte.</div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker reveal">Dónde</span>
+    <h2 class="reveal d1">En <span class="e">Martínez</span></h2>
+    <div class="info">
+      <div class="card reveal" style="padding:24px">
+        <div class="status" id="status"></div>
+        <table class="hours" id="hours"></table>
+        <p style="margin-top:16px">📍 <b>Martínez</b> (GF49+6X)<br>📞 <a href="tel:+541130455306">011 3045-5306</a></p>
+        <p style="margin-top:4px;font-size:14px;color:var(--muted)">Al paso · Para llevar · Delivery</p>
+        <div class="btns" style="margin-top:16px">
+          <a class="btn btn-wa btn-sm" data-wa="Hola Walter! Quería hacer un pedido." href="#">WhatsApp</a>
+          <a class="btn btn-k btn-sm" href="https://www.google.com/maps/search/?api=1&query=Parrillita+Lo+De+Walter+Mart%C3%ADnez" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="map reveal d1"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Parrillita%20Lo%20De%20Walter%2C%20Mart%C3%ADnez&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">¿Sale un <span class="e">bondiola?</span></h2>
+    <p class="reveal d1" style="font-size:18px;margin:20px auto 30px;max-width:28em;color:#d9ccbd">De lunes a sábado, de 8 a 23. Pasá, pedí y comé al paso.</p>
+    <a href="#pedir" class="btn btn-e reveal d2">Hacer mi pedido →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Parrillita Lo De Walter · Martínez</span>
+    <span>Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola Walter! Quería hacer un pedido." href="#" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.9 2 7L3 29l6.6-2.2c2 1.1 4.2 1.7 6.4 1.7 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1.3 1.3-3.8-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9 0-5.8 4.8-10.5 10.7-10.5s10.7 4.7 10.7 10.5S21.9 26.1 16 26.1z"/></svg>
+</a>
+<div class="toast" id="toast"></div>
+
+<script>
+  // Confirmar si el 011 3045-5306 tiene WhatsApp
+  const WA = "5491130455306";
+  const $ = id => document.getElementById(id);
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fmt = n => "$" + n.toLocaleString("es-AR");
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  let toastT;
+  function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>x.classList.remove("show"),2300); }
+  const nowBA = () => new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+  const NS="http://www.w3.org/2000/svg";
+
+  /* ---------- Chispas de la parrilla ---------- */
+  (function(){ const cv=$("sparks"), c=cv.getContext("2d"); let W,H; const ps=[];
+    function size(){ W=cv.width=cv.offsetWidth; H=cv.height=cv.offsetHeight; } size(); addEventListener("resize",size);
+    if(RM) return;
+    (function loop(){ if(ps.length<60&&Math.random()<.5) ps.push({x:Math.random()*W,y:H+5,vx:(Math.random()-.5)*.6,vy:-(1+Math.random()*2.2),l:1,r:1+Math.random()*2});
+      c.clearRect(0,0,W,H); ps.forEach((p,i)=>{ p.x+=p.vx+Math.sin(p.y/30)*.3; p.y+=p.vy; p.l-=.006; c.fillStyle=`rgba(255,${120+Math.random()*80|0},40,${Math.max(0,p.l)})`; c.beginPath(); c.arc(p.x,p.y,p.r,0,6.283); c.fill(); if(p.l<=0||p.y<-10) ps.splice(i,1); });
+      requestAnimationFrame(loop); })();
+  })();
+
+  /* ---------- Sándwich + salsas con el dedo ---------- */
+  const MEATS=[{k:"bondiola",n:"Bondiola",p:7500,c:"#a8562b",c2:"#c97a44"},{k:"vacio",n:"Vacío",p:8500,c:"#8a3f22",c2:"#b25a32"},{k:"chori",n:"Chori",p:5500,c:"#9c2f1f",c2:"#c4472c"},{k:"mila",n:"Mila completa",p:8900,c:"#c98a3e",c2:"#e0a95a"}];
+  const SAUCES=[{k:"chimi",n:"Chimichurri",c:"#3f8f3a",dot:"#9c2f1f"},{k:"criolla",n:"Criolla",c:"#e8553a",dot:"#f7e07a"},{k:"mayo",n:"Mayo",c:"#fff3c4",dot:null},{k:"barbacoa",n:"Barbacoa",c:"#5a1f12",dot:null}];
+  let meat=0, sauce=0, strokes=[], usedSauces=new Set();
+  function drawSand(anim){
+    const M=MEATS[meat]; let meatSvg="";
+    if(M.k==="chori") meatSvg=`<rect x="70" y="138" width="260" height="40" rx="20" fill="${M.c}"/><path d="M90 150 q20 -6 40 0 M170 150 q20 -6 40 0 M250 150 q20 -6 40 0" stroke="${M.c2}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+    else if(M.k==="mila") meatSvg=`<path d="M56 160 q10 -26 144 -26 q134 0 144 26 q-10 22 -144 22 q-134 0 -144 -22z" fill="${M.c}"/>${[...Array(26)].map((_,i)=>`<circle cx="${70+i*10}" cy="${150+(i%3)*6}" r="2" fill="${M.c2}"/>`).join("")}<rect x="66" y="128" width="268" height="10" rx="5" fill="#d93a2f"/><ellipse cx="200" cy="124" rx="40" ry="10" fill="#fff"/><circle cx="200" cy="122" r="8" fill="#f4b400"/><path d="M70 136 q130 -14 260 0" stroke="#8fc46a" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+    else meatSvg=[0,1,2].map(i=>`<path d="M${60+i*90} ${170-i%2*4} q30 -${30+i*4} 100 -6 q-10 24 -100 6z" fill="${i%2?M.c2:M.c}" stroke="#5a2a12" stroke-width="2"/><path d="M${80+i*90} ${160} l40 -8 M${86+i*90} ${168} l44 -9" stroke="#3a1a0c" stroke-width="3" opacity=".6"/>`).join("");
+    const g=document.createElementNS(NS,"g");
+    $("sand").innerHTML=`<defs><linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b166"/><stop offset="1" stop-color="#c78338"/></linearGradient><clipPath id="clipTop"><rect x="0" y="0" width="400" height="118"/></clipPath></defs>
+      <ellipse cx="200" cy="268" rx="170" ry="14" fill="rgba(0,0,0,.18)"/>
+      <path d="M40 220 q0 40 160 40 q160 0 160 -40 z" fill="url(#bun)"/><rect x="40" y="196" width="320" height="26" rx="12" fill="#f3d8a6"/>
+      <g class="${anim?"layer":""}">${meatSvg}</g>
+      <g id="sauceG"></g>
+      <g id="topBun" style="transition:transform .5s cubic-bezier(.2,.8,.2,1.2);transform:translate(0,-34px)"><path d="M44 110 q4 -84 156 -84 q152 0 156 84 q-10 12 -156 12 q-146 0 -156 -12z" fill="url(#bun)"/>${[...Array(14)].map((_,i)=>`<ellipse cx="${90+(i*41)%230}" cy="${50+(i*17)%50}" rx="3.5" ry="2" fill="#fff4dc" transform="rotate(${i*30} ${90+(i*41)%230} ${50+(i*17)%50})"/>`).join("")}</g>
+      <g class="bottle" id="bottle" opacity="0"><rect x="-10" y="-70" width="20" height="56" rx="6" fill="${SAUCES[sauce].c}" stroke="#1a1512" stroke-width="2"/><path d="M-4 -14 l4 14 l4 -14z" fill="#1a1512"/></g>`;
+    renderSauce();
+    $("sPr").textContent=fmt(M.p);
+  }
+  function renderSauce(){ const g=$("sauceG"); if(!g) return; g.innerHTML=strokes.map(s=>`<path d="${s.d}" stroke="${s.c}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${s.dot?s.pts.filter((_,i)=>i%3===0).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="2" fill="${s.dot}"/>`).join(""):""}`).join(""); }
+  $("meats").innerHTML=MEATS.map((m,i)=>`<button class="chip ${i===meat?"on":""}" data-i="${i}">${m.n}</button>`).join(" ");
+  $("sauces").innerHTML=SAUCES.map((s,i)=>`<button class="chip sauce ${i===sauce?"on":""}" data-i="${i}" style="${i===sauce?"":""}">${s.n}</button>`).join(" ");
+  $("meats").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; meat=+b.dataset.i; strokes=[]; usedSauces.clear(); document.querySelectorAll("#meats .chip").forEach(x=>x.classList.toggle("on",x===b)); drawSand(true); });
+  $("sauces").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; sauce=+b.dataset.i; document.querySelectorAll("#sauces .chip").forEach(x=>x.classList.toggle("on",x===b)); const bt=$("bottle"); if(bt) bt.querySelector("rect").setAttribute("fill",SAUCES[sauce].c); toast("Ahora pasá el dedo por el sándwich 👆"); });
+  let drawing=null;
+  function svgPt(e){ const r=$("sand").getBoundingClientRect(); return [(e.clientX-r.left)/r.width*400,(e.clientY-r.top)/r.height*300]; }
+  $("sand").addEventListener("pointerdown",e=>{ const p=svgPt(e); $("topBun").style.transform="translate(0,-110px)"; drawing={c:SAUCES[sauce].c,dot:SAUCES[sauce].dot,pts:[p],d:`M${p[0].toFixed(0)} ${Math.min(176,Math.max(130,p[1])).toFixed(0)}`}; strokes.push(drawing); usedSauces.add(sauce); $("sand").setPointerCapture(e.pointerId); moveBottle(p); });
+  $("sand").addEventListener("pointermove",e=>{ if(!drawing) return; const p=svgPt(e); const y=Math.min(176,Math.max(130,p[1])); drawing.pts.push([p[0],y]); drawing.d+=` L${p[0].toFixed(0)} ${y.toFixed(0)}`; renderSauce(); moveBottle([p[0],y]); });
+  function endDraw(){ if(!drawing) return; drawing=null; $("bottle").setAttribute("opacity",0); setTimeout(()=>{ $("topBun").style.transform="translate(0,0)"; },500); }
+  addEventListener("pointerup",endDraw);
+  function moveBottle(p){ const b=$("bottle"); b.setAttribute("opacity",1); b.setAttribute("transform",`translate(${p[0]} ${p[1]-6}) rotate(10)`); }
+  function autoSqueeze(){ if(RM) return; $("topBun").style.transform="translate(0,-110px)"; const pts=[]; for(let x=70;x<=330;x+=6) pts.push([x,152+Math.sin(x/14)*14]); const s={c:SAUCES[0].c,dot:SAUCES[0].dot,pts:[],d:""}; strokes.push(s); usedSauces.add(0); let i=0;
+    (function step(){ if(i>=pts.length){ $("bottle").setAttribute("opacity",0); setTimeout(()=>$("topBun").style.transform="translate(0,0)",400); return; } const p=pts[i++]; s.pts.push(p); s.d+=(s.d?" L":"M")+p[0]+" "+p[1].toFixed(0); renderSauce(); moveBottle(p); setTimeout(step,22); })(); }
+  drawSand(true); setTimeout(autoSqueeze,900);
+  $("sAdd").onclick=()=>{ const sa=[...usedSauces].map(i=>SAUCES[i].n.toLowerCase()); addItem(`Sándwich de ${MEATS[meat].n.toLowerCase()}${sa.length?" con "+sa.join(" y "):""}`, MEATS[meat].p); toast("🥪 Al pedido"); $("pedir").scrollIntoView({behavior:RM?"auto":"smooth"}); };
+
+  $("stripe").innerHTML=Array(3).fill(["Bondiola","🔥","Vacío","🔥","Chori","🔥","Mila completa","🔥","Papas fritas","🔥","Al paso","🔥"]).flat().map(x=>`<span>${x}</span>`).join("");
+
+  /* ---------- Carta / mostrador ---------- */
+  const MENU=[["🥪","Sándwich de bondiola","El que más piden",7500],["🥩","Sándwich de vacío","Con chimi o criolla",8500],["🌭","Choripán","Clásico",5500],["🍖","Sándwich de mila completa","Lechuga, tomate, huevo y jamón",8900],["🥩","Chuletas de cerdo con ensalada","Al plato",11900],["🍟","Papas fritas","Porción",4500],["🥟","Empanada","Carne cortada a cuchillo",1800],["🍺","Cerveza","Lata 473 ml",3500],["🥤","Gaseosa","500 ml",2500]];
+  const order={};
+  function addItem(n,p){ order[n]=order[n]||{p,q:0}; order[n].q++; renderOrder(); }
+  function renderMenu(){
+    $("mlist").innerHTML=MENU.map((m,i)=>{ const q=order[m[1]]?order[m[1]].q:0; return `<div class="mrow"><span class="ic">${m[0]}</span><div><b>${m[1]}</b><small>${m[2]}</small></div><span class="pr">${fmt(m[3])}</span><div class="q"><button data-i="${i}" data-d="-1">−</button><b>${q}</b><button data-i="${i}" data-d="1">+</button></div></div>`; }).join("");
+  }
+  $("mlist").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; const m=MENU[b.dataset.i]; if(+b.dataset.d>0) addItem(m[1],m[3]); else if(order[m[1]]){ order[m[1]].q--; if(order[m[1]].q<=0) delete order[m[1]]; renderOrder(); } });
+  let myNum=null, myReady=0;
+  const others=[[42,"Listo"],[43,"En la parrilla"],[44,"En la parrilla"]];
+  function renderBoard(){
+    const rows=others.map(o=>`<div class="row"><span>N° ${o[0]}</span><small>${o[1]}</small></div>`);
+    if(myNum){ const left=Math.max(0,Math.ceil((myReady-Date.now())/1000)); rows.push(`<div class="row ${left===0?"mine":""}" style="${left?"color:#fff":""}"><span>N° ${myNum} · VOS</span><small>${left?`Listo en ${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`:"¡Listo! Pasá a retirar"}</small></div>`); }
+    $("boardRows").innerHTML=rows.join("");
+  }
+  function renderOrder(){
+    renderMenu();
+    const items=Object.entries(order), tot=items.reduce((s,[,v])=>s+v.p*v.q,0), n=items.reduce((s,[,v])=>s+v.q,0);
+    $("ticket").innerHTML=n?`<div class="t"><div><small style="font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Tu pedido · ${n} ${n>1?"cosas":"cosa"}</small><div class="n">${fmt(tot)}</div></div><button class="btn btn-wa" id="send">Pedir por WhatsApp</button></div><p style="font-size:13.5px;margin-top:8px;color:#5a4d40">${items.map(([k,v])=>`${v.q}× ${k}`).join(" · ")}</p>`:`<p style="font-weight:700">Sumá algo con el + y tu número aparece en la pantalla.</p>`;
+    if(n) $("send").onclick=sendOrder;
+  }
+  function sendOrder(){
+    const items=Object.entries(order), tot=items.reduce((s,[,v])=>s+v.p*v.q,0);
+    myNum=45+((Math.random()*4)|0); myReady=Date.now()+(RM?0:90000);
+    others[0][1]="Retirado"; others[1][1]="Listo"; renderBoard();
+    const msg=`Hola Walter! Quiero pedir para retirar:\n\n`+items.map(([k,v])=>`• ${v.q}x ${k}`).join("\n")+`\n\nTotal aprox.: ${fmt(tot)}\n¿En cuánto lo paso a buscar?`;
+    toast(`🎟️ Tu número es el ${myNum}`); setTimeout(()=>window.open(waLink(msg),"_blank"),800);
+  }
+  setInterval(renderBoard,1000); renderBoard(); renderOrder();
+
+  /* ---------- ¿Cuánto rinde? ---------- */
+  const R=[["🥪","Bondiola",7500],["🌭","Chori",5500],["🍟","Papas",4500],["🍺","Birra",3500],["🥩","Vacío",8500],["🥟","Empanada",1800],["🥤","Gaseosa",2500]];
+  function renderTray(){
+    const b=+$("budget").value; $("money").textContent=fmt(b);
+    let left=b; const got=[];
+    const order=[0,2,3,1,4,5,6,0,1,5,3,2,5];
+    for(const i of order){ if(R[i][2]<=left){ got.push(R[i]); left-=R[i][2]; } }
+    while(left>=1800){ got.push(R[5]); left-=1800; }
+    $("tray").innerHTML=got.map((g,i)=>`<span class="it" style="animation-delay:${i*.04}s"><span>${g[0]}</span>${g[1]}</span>`).join("")+`<span class="left">Te sobran ${fmt(left)}</span>`;
+  }
+  $("budget").addEventListener("input",renderTray); renderTray();
+
+  /* ---------- Menú del día ---------- */
+  const DS=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
+  const WEEK={1:["🍗","Pata y muslo con arroz amarillo"],2:["🍝","Tallarines con tuco"],3:["🥘","Guiso de lentejas"],4:["🥩","Milanesa con puré"],5:["🐟","Filet de merluza con ensalada"],6:["🍖","Matambre a la pizza"]};
+  let wd=nowBA().getDay(); if(wd===0) wd=1;
+  function renderWeek(){ const td=nowBA().getDay();
+    $("week").innerHTML=[1,2,3,4,5,6].map(d=>`<div class="day ${d===wd?"on":""} ${d===td?"today":""}" data-d="${d}"><b>${DS[d]}${d===td?" · hoy":""}</b><span class="ic">${WEEK[d][0]}</span><small>${WEEK[d][1]}</small></div>`).join(""); }
+  $("week").addEventListener("click",e=>{ const d=e.target.closest(".day"); if(!d) return; wd=+d.dataset.d; renderWeek(); toast(`${WEEK[wd][0]} ${WEEK[wd][1]}`); });
+  renderWeek();
+
+  /* ---------- Tablero ---------- */
+  const WORDS=[["Bondiola",60],["Sándwich",48],["Vacío",23],["Empanadas",6]];
+  $("score").innerHTML=WORDS.map((w,i)=>`<div class="tile"><div class="flip" data-v="${String(w[1]).padStart(2,"0")}"><span>0</span><span>0</span></div><b>${w[0]}</b></div>`).join("");
+  function runFlip(){
+    document.querySelectorAll(".flip").forEach((f,fi)=>{ const target=f.dataset.v.split(""); const spans=f.querySelectorAll("span");
+      spans.forEach((s,si)=>{ let n=0, tg=+target[si]; const steps=tg+10; const iv=setInterval(()=>{ n++; s.textContent=n%10; s.classList.remove("go"); void s.offsetWidth; s.classList.add("go"); if(n>=steps){ clearInterval(iv); s.textContent=tg; } },70+fi*10); }); });
+  }
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); if(RM){ document.querySelectorAll(".flip").forEach(f=>{ const t=f.dataset.v.split(""); f.querySelectorAll("span").forEach((s,i)=>s.textContent=t[i]); }); } else runFlip(); } }),{threshold:.4}).observe($("score"));
+
+  /* ---------- Horarios ---------- */
+  const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+  function renderHours(){
+    const n=nowBA(), d=n.getDay(), m=n.getHours()*60+n.getMinutes();
+    $("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?"today":""}"><td>${DN[i]}${i===d?" · hoy":""}</td><td>${i===0?"Cerrado":"8:00 – 23:00"}</td></tr>`).join("");
+    const open=d!==0&&m>=480&&m<1380;
+    if(open){ const l=1380-m; $("status").className="status si"; $("status").innerHTML=`<span style="font-size:22px">🔥</span><div><b>Abierto · parrilla prendida</b>Cierra a las 23:00 · en ${Math.floor(l/60)} h ${l%60} min</div>`; $("heroDot").classList.remove("off"); $("heroStatus").textContent="Abierto ahora · Martínez"; }
+    else { const nd=(d===6&&m>=1380)||d===0?"el lunes":(m<480?"hoy":"mañana"); $("status").className="status no"; $("status").innerHTML=`<span style="font-size:22px">🌙</span><div><b>Ahora cerrado</b>Abrimos ${nd} a las 8:00</div>`; $("heroDot").classList.add("off"); $("heroStatus").textContent=`Abre ${nd} a las 8`; }
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* ---------- Varios ---------- */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+  function onScroll(){ const h=document.documentElement.scrollHeight-innerHeight; $("progress").style.width=(scrollY/h*100)+"%"; }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
