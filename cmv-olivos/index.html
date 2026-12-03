@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Centro Médico Veterinario Olivos · Dra. Sonia Link · Turnos por WhatsApp</title>
+<meta name="description" content="Centro Médico Veterinario Olivos, Dr. Jonas Salk 3765. Clínica médica, cardiología, traumatología, fisioterapia y nutrición para perros, gatos y conejos. Atención con turno de lunes a sábado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--teal:#0f4c4a;--teal2:#16706b;--mint:#e3f1ec;--sage:#b9d3c7;--coral:#e8775a;--cream:#faf7f2;--ink:#14221f;--muted:#5d6b67;--line:#e3e9e6;--wa:#25d366;--wa2:#128c7e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button,input,select{font-family:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.015em}
+  h2{font-size:clamp(36px,5.4vw,62px);margin-bottom:14px}
+  h2 em,h1 em{font-style:italic;color:var(--teal2)}
+  .wa-ico{width:20px;height:20px;fill:currentColor;flex:none}
+
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--teal2);z-index:90}
+  .demo-bar{background:var(--ink);color:#c9d6d2;font-size:12.5px;text-align:center;padding:8px 12px}
+  .demo-bar b{color:#fff}
+  nav{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .mono{width:42px;height:42px;border-radius:12px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:Newsreader;font-size:17px;letter-spacing:.04em}
+  .brand b{display:block;font-size:15.5px;line-height:1.15}
+  .brand small{display:block;font-size:12px;color:var(--muted)}
+  .nav-links{display:flex;gap:24px;font-size:14.5px;font-weight:500}
+  .nav-links a{text-decoration:none;color:var(--muted)}
+  .nav-links a:hover{color:var(--teal)}
+  @media(max-width:900px){.nav-links{display:none}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:12px;border:0;font-weight:600;font-size:15.5px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 24px -14px rgba(18,140,126,.9)}
+  .btn-wa:hover{background:#1ebe5b}
+  .btn-teal{background:var(--teal);color:#fff}
+  .btn-line{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .btn-sm{padding:10px 16px;font-size:14px;border-radius:10px}
+  @media(max-width:520px){nav .btn-sm span{display:none}}
+
+  /* HERO */
+  .hero{position:relative;min-height:640px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero .bg{position:absolute;inset:0;background:#0b2e2c url("https://images.unsplash.com/photo-1654895716780-b4664497420d?w=1800&q=75&auto=format&fit=crop") center 30%/cover no-repeat;transform:scale(1.06);animation:kb 18s ease-out forwards}
+  @keyframes kb{to{transform:scale(1)}}
+  .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,46,44,.15) 0%,rgba(11,46,44,.55) 45%,rgba(11,46,44,.92) 100%)}
+  .hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:56px;width:100%}
+  .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:end}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{min-height:720px}}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 12px;border-radius:99px;margin-bottom:18px;backdrop-filter:blur(6px)}
+  .hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:16px}
+  .hero h1 em{color:#bfe5d8}
+  .hero p.lead{font-size:18.5px;color:#dbe9e4;max-width:34em;margin-bottom:26px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .glass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:20px;padding:20px 22px}
+  .glass .row{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:14.5px}
+  .glass .row:last-child{border:0}
+  .glass .big{font-family:Newsreader;font-size:40px;line-height:1}
+  .stars{color:#ffd27a;letter-spacing:2px}
+  .dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:ping 1.8s infinite;flex:none}
+  .dot.off{background:#f59e8b;animation:none}
+  @keyframes ping{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+  /* AVISO */
+  .notice{background:#fff;border-bottom:1px solid var(--line)}
+  .notice .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  @media(max-width:800px){.notice .wrap{grid-template-columns:1fr}}
+  .nt{display:flex;gap:14px;align-items:flex-start;padding:22px 20px}
+  .nt+.nt{border-left:1px solid var(--line)}
+  @media(max-width:800px){.nt+.nt{border-left:0;border-top:1px solid var(--line)}}
+  .nt .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none}
+  .nt .ic svg{width:22px;height:22px}
+  .nt b{display:block;font-size:15.5px;margin-bottom:2px}
+  .nt p{font-size:14px;color:var(--muted)}
+
+  section{padding:96px 0;position:relative}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:12px}
+  .sub{font-size:17px;max-width:36em;color:var(--muted);margin-bottom:38px}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}
+
+  /* TURNO */
+  .booking{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(15,76,74,.55);border:1px solid var(--line)}
+  @media(max-width:900px){.booking{grid-template-columns:minmax(0,1fr)}}
+  .bk-form,.bk-side{min-width:0}
+  .bk-form{padding:34px}
+  @media(max-width:600px){.bk-form{padding:22px}}
+  .step{margin-bottom:26px}
+  .step-h{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:12px}
+  .step-h i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-size:13px}
+  .pets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  @media(max-width:520px){.pets{grid-template-columns:repeat(2,1fr)}}
+  .pet{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1;cursor:pointer;border:3px solid transparent;transition:border-color .2s,transform .2s;background:#ddd}
+  .pet img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .pet:hover img{transform:scale(1.06)}
+  .pet span{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-weight:600;font-size:14px}
+  .pet.on{border-color:var(--teal2);transform:translateY(-3px)}
+  .pet.on:after{content:"✓";position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:var(--teal2);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:500;font-size:14px;cursor:pointer;color:var(--ink);transition:all .15s}
+  .chip:hover{border-color:var(--teal2)}
+  .chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+  .days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+  .day{flex:0 0 auto;width:66px;padding:10px 0;border-radius:12px;border:1.5px solid var(--line);background:#fff;text-align:center;cursor:pointer;color:var(--ink)}
+  .day small{display:block;font-size:11px;font-weight:600;text-transform:uppercase;color:var(--muted)}
+  .day b{font-family:Newsreader;font-weight:500;font-size:26px;line-height:1.15}
+  .day.on{background:var(--teal);border-color:var(--teal);color:#fff}
+  .day.on small{color:#bfe5d8}
+  .day:disabled{opacity:.35;cursor:not-allowed}
+  .inp{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid var(--line);font-size:15px;outline:none;background:#fff}
+  .inp:focus{border-color:var(--teal2)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .bk-side{background:var(--teal);color:#fff;padding:34px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  @media(max-width:600px){.bk-side{padding:22px}}
+  .bk-side:before{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06)}
+  .summary{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:18px;margin:16px 0 20px;font-size:14.5px}
+  .summary .r{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+  .summary .r:last-child{border:0}
+  .summary .r span:first-child{color:#a9cdc3}
+  .summary .r span:last-child{text-align:right;font-weight:600}
+  .wa-preview{background:#e5ddd5;border-radius:14px;padding:12px;margin-bottom:18px;color:#111;font-size:13.5px;line-height:1.45}
+  .wa-preview .bub{background:#dcf8c6;border-radius:10px 10px 2px 10px;padding:9px 11px;margin-left:auto;max-width:92%;white-space:pre-line;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+  .wa-preview .meta{text-align:right;font-size:11px;color:#667;margin-top:3px}
+  .urgent{margin-top:auto;font-size:13.5px;color:#cfe5de;display:flex;gap:10px;align-items:flex-start}
+  .alert{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff3ef;border:1px solid #f6c7b9;color:#7a2e1b;font-size:14px}
+  .alert.show{display:block;animation:fade .4s}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}}
+
+  /* SERVICIOS */
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.svc{grid-template-columns:1fr}}
+  .sv{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s;cursor:pointer}
+  .sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -36px rgba(15,76,74,.6)}
+  .sv .ph{aspect-ratio:16/10;overflow:hidden;background:#cfdcd8}
+  .sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+  .sv:hover .ph img{transform:scale(1.07)}
+  .sv .bd{padding:18px 20px 20px}
+  .sv h3{font-size:25px;margin-bottom:6px}
+  .sv p{font-size:14.5px;color:var(--muted)}
+  .sv .more{max-height:0;overflow:hidden;transition:max-height .45s ease;font-size:14px;color:var(--ink)}
+  .sv.open .more{max-height:220px}
+  .sv .more ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+  .sv .more li{display:flex;gap:8px}
+  .sv .more li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal2);margin-top:9px;flex:none}
+  .sv .tog{margin-top:10px;font-size:13.5px;font-weight:600;color:var(--teal2)}
+
+  /* EQUIPO */
+  .team-sec{background:var(--mint)}
+  .team{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
+  @media(max-width:900px){.team{grid-template-columns:1fr}}
+  .tm{background:#fff;border-radius:22px;padding:26px;border:1px solid var(--line);position:relative}
+  .tm.lead{background:var(--teal);color:#fff;border:0}
+  .tm .av{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-family:Newsreader;font-size:32px;margin-bottom:16px;position:relative}
+  .tm .av:after{content:"Foto del equipo";position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);font-family:"Plus Jakarta Sans";font-size:10px;font-weight:600;background:#fff;color:var(--muted);padding:2px 7px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+  .tm h3{font-size:28px;margin-bottom:2px}
+  .tm .role{font-size:13.5px;font-weight:600;color:var(--coral);margin-bottom:12px}
+  .tm.lead .role{color:#ffc9b8}
+  .tm p{font-size:14.5px;color:var(--muted)}
+  .tm.lead p{color:#cfe5de}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+  .tags span{font-size:12px;font-weight:600;padding:5px 10px;border-radius:99px;background:var(--mint);color:var(--teal)}
+  .tm.lead .tags span{background:rgba(255,255,255,.12);color:#fff}
+  .years{display:flex;align-items:baseline;gap:8px;margin-top:18px}
+  .years b{font-family:Newsreader;font-size:56px;line-height:1}
+
+  /* RESEÑAS */
+  .rev-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+  @media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+  .score{font-family:Newsreader;font-size:120px;line-height:.85;color:var(--teal)}
+  .bars{margin-top:20px;display:grid;gap:8px}
+  .bar{display:grid;grid-template-columns:18px 1fr 40px;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
+  .bar .tr{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+  .bar .tr i{display:block;height:100%;width:0;background:var(--teal2);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+  .quotes{display:grid;gap:14px}
+  .q{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+  .q p{font-family:Newsreader;font-size:21px;line-height:1.35}
+  .q small{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+  .kw{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .kw span{font-size:13px;padding:7px 12px;border-radius:99px;background:#fff;border:1px solid var(--line)}
+  .kw b{color:var(--teal2)}
+
+  /* CHECKLIST */
+  .prep{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+  @media(max-width:900px){.prep{grid-template-columns:1fr}}
+  .prep .photo{border-radius:26px;overflow:hidden;aspect-ratio:4/3.4;background:#cfdcd8}
+  .prep .photo img{width:100%;height:100%;object-fit:cover}
+  .check{display:grid;gap:10px}
+  .ck{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:background .2s,border-color .2s}
+  .ck .box{width:24px;height:24px;border-radius:7px;border:2px solid var(--sage);flex:none;display:grid;place-items:center;transition:all .2s;margin-top:1px}
+  .ck.on{background:var(--mint);border-color:var(--sage)}
+  .ck.on .box{background:var(--teal2);border-color:var(--teal2)}
+  .ck.on .box:after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+  .ck b{display:block;font-size:15px}
+  .ck small{color:var(--muted);font-size:13.5px}
+  .prog{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 16px}
+  .prog i{display:block;height:100%;width:0;background:var(--teal2);transition:width .4s}
+
+  /* CONTACTO */
+  .info{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+  @media(max-width:900px){.info{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+  .status{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:14px;margin-bottom:14px;font-size:14.5px}
+  .status.si{background:#e3f4ea}.status.no{background:#fbece7}
+  .status b{display:block;font-size:15.5px}
+  .hours{width:100%;border-collapse:collapse;font-size:14.5px}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;font-weight:600}
+  .hours tr.today td{color:var(--teal2)}
+  .map{border-radius:24px;overflow:hidden;min-height:400px;border:1px solid var(--line)}
+  .map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+
+  .final{position:relative;color:#fff;padding:120px 0;text-align:center;overflow:hidden}
+  .final .bg{position:absolute;inset:0;background:#0b2e2c url("https://images.unsplash.com/photo-1588950538967-ca7f8599c669?w=1600&q=70&auto=format&fit=crop") center 35%/cover}
+  .final:after{content:"";position:absolute;inset:0;background:rgba(11,46,44,.78)}
+  .final .wrap{position:relative;z-index:2}
+  .final h2{font-size:clamp(42px,7vw,78px)}
+  footer{font-size:13px;padding:26px 0 100px;color:var(--muted);border-top:1px solid var(--line)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+  .fab{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,126,.8);transition:transform .2s}
+  .fab:hover{transform:scale(1.07)}
+  .fab svg{width:34px;height:34px;fill:#fff}
+  .fab .tip{position:absolute;right:74px;white-space:nowrap;background:#fff;color:var(--ink);font-size:13.5px;font-weight:600;padding:9px 13px;border-radius:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4);opacity:0;transform:translateX(10px);transition:all .4s;pointer-events:none}
+  .fab .tip.show{opacity:1;transform:none}
+  .toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px);opacity:0;z-index:96;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-weight:500;font-size:14px;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+<div id="progress"></div>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo para Centro Médico Veterinario Olivos. Fotos ilustrativas; se reemplazan por fotos reales del centro.</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="brand"><span class="mono">CMV</span><span><b>Centro Médico Veterinario</b><small>Olivos · desde hace más de 25 años</small></span></a>
+    <div class="nav-links"><a href="#turno">Turnos</a><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
+    <a href="#turno" class="btn btn-wa btn-sm"><svg class="wa-ico" viewBox="0 0 24 24"><use href="#wa"/></svg><span>Pedir turno</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="bg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot" id="heroDot"></span><span id="heroStatus">Dr. Jonas Salk 3765 · Olivos</span></span>
+      <h1>Medicina veterinaria <em>con tiempo</em> para cada paciente</h1>
+      <p class="lead">Clínica médica dirigida por la Dra. Sonia Link, con cardiología, traumatología, fisioterapia y nutrición. Perros, gatos y conejos, siempre con turno.</p>
+      <div class="btns">
+        <a href="#turno" class="btn btn-wa"><svg class="wa-ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+        <a href="#servicios" class="btn btn-line">Ver servicios</a>
+      </div>
+    </div>
+    <div class="glass">
+      <div class="row"><span class="big">4,7</span><div><span class="stars">★★★★★</span><br><span style="font-size:13px;color:#cfe5de">493 reseñas en Google</span></div></div>
+      <div class="row">🗓️ <span>Lunes a sábado, mañana y tarde</span></div>
+      <div class="row">🐾 <span>Perros, gatos y conejos</span></div>
+      <div class="row">🏳️‍🌈 <span>Espacio amigable LGBTQ+</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="notice">
+  <div class="wrap">
+    <div class="nt"><span class="ic" style="background:var(--mint);color:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2.5 2.5L16 13"/></svg></span><div><b>Atendemos solo con turno</b><p>Así nadie espera de más y cada consulta tiene el tiempo que necesita. Pedilo por WhatsApp en un minuto.</p></div></div>
+    <div class="nt"><span class="ic" style="background:#fdeee9;color:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5v.5"/></svg></span><div><b>No somos guardia de urgencias</b><p>Si tu mascota está grave (no respira bien, convulsiona, sangra o fue atropellada), andá directo a una guardia 24 h.</p></div></div>
+  </div>
+</div>
+
+<section id="turno">
+  <div class="wrap">
+    <span class="kicker reveal">Turnos</span>
+    <h2 class="reveal d1">Pedí tu turno <em>en tres pasos</em></h2>
+    <p class="sub reveal d2">Completá los datos y te armamos el mensaje para el WhatsApp del centro. El equipo te confirma el horario exacto.</p>
+    <div class="booking reveal">
+      <div class="bk-form">
+        <div class="step">
+          <div class="step-h"><i>1</i>¿Quién viene a la consulta?</div>
+          <div class="pets" id="pets"></div>
+        </div>
+        <div class="step">
+          <div class="step-h"><i>2</i>Motivo de la consulta</div>
+          <div class="chips" id="reasons"></div>
+          <div class="alert" id="urgAlert"><b>Esto puede ser una urgencia.</b> Te recomendamos ir ya a una guardia veterinaria 24 h. Si después necesitás seguimiento, te damos turno con gusto.</div>
+        </div>
+        <div class="step">
+          <div class="step-h"><i>3</i>Día y franja</div>
+          <div class="days" id="days"></div>
+          <div class="chips" id="slots" style="margin-top:10px"></div>
+        </div>
+        <div class="two">
+          <input class="inp" id="petName" placeholder="Nombre de tu mascota">
+          <input class="inp" id="ownerName" placeholder="Tu nombre">
+        </div>
+      </div>
+      <div class="bk-side">
+        <b style="font-family:Newsreader;font-weight:400;font-size:30px;line-height:1.1">Tu pedido de turno</b>
+        <div class="summary" id="summary"></div>
+        <div class="wa-preview"><div class="bub" id="waText"></div><div class="meta">ahora ✓✓</div></div>
+        <button class="btn btn-wa" id="sendTurn" style="width:100%"><svg class="wa-ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Enviar pedido por WhatsApp</button>
+        <p class="urgent">ℹ️ <span>Los turnos se confirman por WhatsApp. Si no podés venir, avisanos así se lo damos a otro paciente.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" style="padding-top:20px">
+  <div class="wrap">
+    <span class="kicker reveal">Servicios</span>
+    <h2 class="reveal d1">Todo en <em>un solo lugar</em></h2>
+    <p class="sub reveal d2">Clínica general y especialidades para seguir a tu mascota de cerca, con su historia clínica completa. Tocá cada servicio para ver más.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="team-sec" id="equipo">
+  <div class="wrap">
+    <span class="kicker reveal">Equipo</span>
+    <h2 class="reveal d1">Las doctoras que <em>te van a atender</em></h2>
+    <p class="sub reveal d2">Un equipo chico, que conoce a cada paciente por su nombre. Las reseñas destacan la paciencia para explicar diagnósticos y tratamientos.</p>
+    <div class="team">
+      <div class="tm lead reveal">
+        <div class="av" style="background:rgba(255,255,255,.12)">SL</div>
+        <h3>Dra. Sonia Link</h3>
+        <div class="role">Directora · Clínica médica</div>
+        <p>Dirige el centro y atiende en la zona hace décadas. Familias que la eligen desde hace 20 y 30 años la describen como cálida, directa y muy certera en el diagnóstico.</p>
+        <div class="years"><b>+25</b><span style="color:#cfe5de">años cuidando mascotas en zona norte</span></div>
+      </div>
+      <div class="tm reveal d1">
+        <div class="av" style="background:var(--mint);color:var(--teal)">B</div>
+        <h3>Dra. Belén</h3>
+        <div class="role">Clínica médica</div>
+        <p>Atiende junto a Sonia. En las reseñas destacan su mano para revisar incluso a los gatos más difíciles.</p>
+        <div class="tags"><span>Perros</span><span>Gatos</span><span>Seguimiento</span></div>
+      </div>
+      <div class="tm reveal d2">
+        <div class="av" style="background:#fdeee9;color:var(--coral)">A</div>
+        <h3>Dra. Adriana</h3>
+        <div class="role">Clínica médica</div>
+        <p>Parte del equipo de siempre. Los pacientes de muchos años la nombran por la dedicación con los casos delicados.</p>
+        <div class="tags"><span>Casos complejos</span><span>Tratamientos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap rev-grid">
+    <div>
+      <span class="kicker reveal">Reseñas</span>
+      <div class="score reveal d1">4,7</div>
+      <div class="stars reveal d1" style="color:#f0b53e;font-size:22px">★★★★★</div>
+      <p class="reveal d2" style="color:var(--muted)">493 reseñas en Google</p>
+      <div class="bars reveal" id="bars"></div>
+      <p class="reveal" style="font-size:12.5px;color:var(--muted);margin-top:8px">Temas más mencionados en las reseñas de Google</p>
+    </div>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap prep">
+    <div class="photo reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1725409796872-8b41e8eca929?w=1000&q=70&auto=format&fit=crop" alt="Gatito revisado en la consulta veterinaria"></div>
+    <div class="reveal d1">
+      <span class="kicker">Antes de venir</span>
+      <h2>Qué traer <em>a la consulta</em></h2>
+      <p style="color:var(--muted);margin-bottom:6px">Marcá lo que ya tenés listo.</p>
+      <div class="prog"><i id="prog"></i></div>
+      <div class="check" id="check"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker reveal">Contacto</span>
+    <h2 class="reveal d1">Dr. Jonas Salk <em>3765</em>, Olivos</h2>
+    <div class="info">
+      <div class="card reveal">
+        <div class="status" id="status"></div>
+        <table class="hours" id="hours"></table>
+        <p style="margin-top:16px;font-size:14.5px">📍 <b>Dr. Jonas Salk 3765, Olivos</b><br>📞 <a href="tel:+541149456269">011 4945-6269</a></p>
+        <div class="btns" style="margin-top:16px">
+          <a class="btn btn-wa btn-sm" data-wa="Hola! Quería pedir un turno." href="#"><svg class="wa-ico" viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</a>
+          <a class="btn btn-line btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Centro+M%C3%A9dico+Veterinario+Olivos+Dr.+Jonas+Salk+3765" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div class="map reveal d1"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Centro%20M%C3%A9dico%20Veterinario%20Olivos%2C%20Dr.%20Jonas%20Salk%203765%2C%20Olivos&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="bg"></div>
+  <div class="wrap">
+    <h2 class="reveal">Tu mascota, <em style="color:#bfe5d8">en buenas manos</em></h2>
+    <p class="reveal d1" style="font-size:18px;margin:18px auto 30px;max-width:30em;color:#d3e6e0">Pedí tu turno por WhatsApp y te esperamos en Olivos, de lunes a sábado.</p>
+    <a href="#turno" class="btn btn-wa reveal d2"><svg class="wa-ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir turno</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Centro Médico Veterinario Olivos · Dr. Jonas Salk 3765, Olivos</span>
+    <span>Fotos ilustrativas de Unsplash · Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola! Quería pedir un turno." href="#" aria-label="WhatsApp"><span class="tip" id="fabTip">¿Pedimos un turno? 🐾</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+  // Confirmar el WhatsApp de turnos (las reseñas dicen que se gestionan por WhatsApp; en Google figura 011 4945-6269)
+  const WA = "5491149456269";
+  const $ = id => document.getElementById(id);
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  const U = (id,w) => `https://images.unsplash.com/photo-${id}?w=${w||900}&q=70&auto=format&fit=crop`;
+  let toastT;
+  function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>x.classList.remove("show"),2600); }
+  const nowBA = () => new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+  const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"], DS=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"], MS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+  // Horarios de Google Maps (minutos desde las 0 h)
+  const HRS={0:null,1:[[630,840],[900,1140]],2:[[630,840],[990,1140]],3:[[630,840],[900,1140]],4:[[630,840],[990,1140]],5:[[630,900],[990,1140]],6:[[630,840],[990,1140]]};
+  const hm=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`;
+
+  /* ---------- Turno ---------- */
+  const PETS=[["Perro","1770836037793-95bdbf190f71"],["Gato","1733783506192-653df6185a7d"],["Conejo","1535241749838-299277b6305f"],["Otro","1629990941644-45c40aac3d68"]];
+  const REASONS=[["Control y vacunas",0],["Consulta clínica",0],["Cardiología",0],["Traumatología",0],["Fisioterapia",0],["Nutrición",0],["Control post-quirúrgico",0],["Vómitos o diarrea",0],["No respira bien / convulsiona",1],["Accidente o sangrado",1]];
+  let pet=0, reason=1, dayI=null, slot=null;
+  const days=[]; { const d=nowBA(); d.setHours(0,0,0,0); d.setDate(d.getDate()+1); while(days.length<10){ if(HRS[d.getDay()]) days.push(new Date(d)); d.setDate(d.getDate()+1); } }
+  $("pets").innerHTML=PETS.map((p,i)=>`<div class="pet ${i===pet?"on":""}" data-i="${i}"><img loading="lazy" src="${U(p[1],400)}" alt="${p[0]}"><span>${p[0]}</span></div>`).join("");
+  $("pets").addEventListener("click",e=>{ const p=e.target.closest(".pet"); if(!p) return; pet=+p.dataset.i; document.querySelectorAll(".pet").forEach(x=>x.classList.toggle("on",x===p)); renderSum(); });
+  function renderReasons(){ $("reasons").innerHTML=REASONS.map((r,i)=>`<button class="chip ${i===reason?"on":""}" data-i="${i}" ${r[1]?'style="border-color:#f6c7b9"':""}>${r[0]}</button>`).join(""); }
+  $("reasons").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; reason=+b.dataset.i; renderReasons(); $("urgAlert").classList.toggle("show",!!REASONS[reason][1]); renderSum(); });
+  function renderDays(){
+    $("days").innerHTML=days.map((d,i)=>`<button class="day ${i===dayI?"on":""}" data-i="${i}"><small>${DS[d.getDay()]}</small><b>${d.getDate()}</b><small>${MS[d.getMonth()]}</small></button>`).join("");
+    if(dayI===null){ $("slots").innerHTML=`<span style="font-size:13.5px;color:var(--muted)">Elegí un día para ver las franjas.</span>`; return; }
+    const h=HRS[days[dayI].getDay()];
+    const opts=[["Mañana",`${hm(h[0][0])} a ${hm(h[0][1])}`],["Tarde",`${hm(h[1][0])} a ${hm(h[1][1])}`]];
+    $("slots").innerHTML=opts.map((o,i)=>`<button class="chip ${slot===i?"on":""}" data-i="${i}">${o[0]} · ${o[1]}</button>`).join("");
+  }
+  $("days").addEventListener("click",e=>{ const b=e.target.closest(".day"); if(!b) return; dayI=+b.dataset.i; slot=null; renderDays(); renderSum(); });
+  $("slots").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; slot=+b.dataset.i; renderDays(); renderSum(); });
+  function msg(){
+    const pn=$("petName").value.trim(), on=$("ownerName").value.trim();
+    const d=dayI!==null?days[dayI]:null, h=d?HRS[d.getDay()]:null;
+    const when=d?`${DN[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}${slot!==null?` por la ${slot?"tarde":"mañana"} (${hm(h[slot][0])} a ${hm(h[slot][1])})`:""}`:"(a coordinar)";
+    return `Hola! ${on?`Soy ${on}. `:""}Quería pedir un turno 🐾\n\n• Paciente: ${pn||"mi mascota"} (${PETS[pet][0].toLowerCase()})\n• Motivo: ${REASONS[reason][0]}\n• Preferencia: ${when}\n\n¡Gracias!`;
+  }
+  function renderSum(){
+    const d=dayI!==null?days[dayI]:null;
+    $("summary").innerHTML=`<div class="r"><span>Paciente</span><span>${$("petName").value.trim()||"—"} · ${PETS[pet][0]}</span></div><div class="r"><span>Motivo</span><span>${REASONS[reason][0]}</span></div><div class="r"><span>Día</span><span>${d?`${DS[d.getDay()]} ${d.getDate()} ${MS[d.getMonth()]}`:"Elegí un día"}</span></div><div class="r"><span>Franja</span><span>${slot===null?"—":slot?"Tarde":"Mañana"}</span></div>`;
+    $("waText").textContent=msg();
+  }
+  ["petName","ownerName"].forEach(id=>$(id).addEventListener("input",renderSum));
+  $("sendTurn").onclick=()=>{
+    if(REASONS[reason][1]){ toast("Si es una urgencia, andá a una guardia 24 h 🙏"); $("urgAlert").scrollIntoView({behavior:RM?"auto":"smooth",block:"center"}); return; }
+    if(dayI===null||slot===null){ toast("Elegí día y franja 📅"); return; }
+    window.open(waLink(msg()),"_blank");
+  };
+  renderReasons(); renderDays(); renderSum();
+
+  /* ---------- Servicios ---------- */
+  const SVC=[
+    ["Clínica médica","1725409796872-8b41e8eca929","Consultas de rutina, diagnóstico y seguimiento con historia clínica completa.",["Controles y plan de vacunas","Análisis de sangre","Tratamientos y sueroterapia"]],
+    ["Cardiología","1770836037289-e00e5f351d11","Evaluación cardiológica para pacientes mayores, razas predispuestas o prequirúrgicos.",["Auscultación y evaluación","Control de pacientes cardíacos","Seguimiento de medicación"]],
+    ["Traumatología","1770836037275-38b44e4b101f","Problemas de huesos, articulaciones y movilidad: renguera, dolor, lesiones.",["Evaluación de renguera","Plan de tratamiento","Derivación a estudios por imagen"]],
+    ["Fisioterapia","1770836037793-95bdbf190f71","Rehabilitación para recuperar movilidad después de una lesión o una cirugía.",["Rehabilitación post-quirúrgica","Pacientes gerontes","Ejercicios guiados"]],
+    ["Nutrición","1588950538967-ca7f8599c669","Planes de alimentación según edad, peso y patologías de cada paciente.",["Sobrepeso y obesidad","Dietas para enfermedades crónicas","Cachorros y gerontes"]],
+    ["Viajes y mudanzas","1596272875729-ed2ff7d6d9c5","Asesoramiento para viajar con tu mascota y ayudarla a adaptarse a su nuevo hogar.",["Certificados y requisitos","Preparación para el viaje","Adaptación al cambio"]]
+  ];
+  $("svc").innerHTML=SVC.map((s,i)=>`<div class="sv reveal ${i%3===1?"d1":i%3===2?"d2":""}" data-i="${i}"><div class="ph"><img loading="lazy" src="${U(s[1],700)}" alt="${s[0]}"></div><div class="bd"><h3>${s[0]}</h3><p>${s[2]}</p><div class="more"><ul>${s[3].map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="tog">Ver más +</div></div></div>`).join("");
+  $("svc").addEventListener("click",e=>{ const c=e.target.closest(".sv"); if(!c) return; c.classList.toggle("open"); c.querySelector(".tog").textContent=c.classList.contains("open")?"Ver menos −":"Ver más +"; });
+
+  /* ---------- Reseñas ---------- */
+  const KWB=[["Paciencia",7],["Turnos",6],["Precios",5],["Trabajo",5],["Perros",4],["Cardiología",3]];
+  $("bars").innerHTML=KWB.map(d=>`<div class="bar" style="grid-template-columns:92px 1fr 22px"><span>${d[0]}</span><div class="tr"><i data-w="${Math.round(d[1]/7*100)}"></i></div><span>${d[1]}</span></div>`).join("");
+    const Q=[["Te explican el diagnóstico y el tratamiento con claridad y mucha paciencia.","Lo que más se repite en las reseñas"],["Familias que llevan a sus mascotas desde hace 20 o 30 años con la Dra. Sonia Link.","Clientes de toda la vida"],["Se toman el tiempo necesario en cada turno, y los honorarios son accesibles.","Atención y precio"]];
+  $("quotes").innerHTML=Q.map((q,i)=>`<div class="q reveal ${i?"d"+i:""}"><p>“${q[0]}”</p><small>${q[1]} · resumen de reseñas de Google</small></div>`).join("");
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); document.querySelectorAll("#bars i").forEach((b,i)=>setTimeout(()=>b.style.width=b.dataset.w+"%",i*120)); } }),{threshold:.4}).observe($("bars"));
+
+  /* ---------- Checklist ---------- */
+  const CK=[["Libreta sanitaria","Con las vacunas y desparasitaciones al día"],["Estudios previos","Análisis, ecografías o radiografías que tengas"],["Medicación actual","Nombre y dosis de lo que esté tomando"],["Transportadora para gatos y conejos","Viajan más tranquilos y seguros"],["Correa y collar para perros","La sala de espera es compartida"],["Ayuno si hay análisis","Consultalo al pedir el turno"]];
+  const done=new Set();
+  function renderCk(){ $("check").innerHTML=CK.map((c,i)=>`<div class="ck ${done.has(i)?"on":""}" data-i="${i}"><span class="box"></span><div><b>${c[0]}</b><small>${c[1]}</small></div></div>`).join(""); $("prog").style.width=(done.size/CK.length*100)+"%"; }
+  $("check").addEventListener("click",e=>{ const c=e.target.closest(".ck"); if(!c) return; const i=+c.dataset.i; done.has(i)?done.delete(i):done.add(i); renderCk(); if(done.size===CK.length) toast("¡Todo listo para la consulta! 🐾"); });
+  renderCk();
+
+  /* ---------- Horarios ---------- */
+  function renderHours(){
+    const n=nowBA(), d=n.getDay(), m=n.getHours()*60+n.getMinutes();
+    $("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?"today":""}"><td>${DN[i]}${i===d?" · hoy":""}</td><td>${HRS[i]?HRS[i].map(s=>`${hm(s[0])}–${hm(s[1])}`).join(" · "):"Cerrado"}</td></tr>`).join("");
+    const h=HRS[d], cur=h&&h.find(s=>m>=s[0]&&m<s[1]);
+    if(cur){ $("status").className="status si"; $("status").innerHTML=`<span class="dot"></span><div><b>Atendiendo ahora</b>Hasta las ${hm(cur[1])} · solo con turno</div>`; $("heroDot").classList.remove("off"); $("heroStatus").textContent="Atendiendo ahora · con turno"; }
+    else { let nd=d, nx=h&&h.find(s=>m<s[0]); let k=0; while(!nx&&k<8){ nd=(nd+1)%7; k++; if(HRS[nd]) nx=HRS[nd][0]; }
+      const when=nd===d?"hoy":(nd===(d+1)%7?"mañana":`el ${DN[nd].toLowerCase()}`);
+      $("status").className="status no"; $("status").innerHTML=`<span class="dot off"></span><div><b>Ahora cerrado</b>Volvemos ${when} a las ${hm(nx[0])}. Podés pedir turno por WhatsApp.</div>`; $("heroDot").classList.add("off"); $("heroStatus").textContent=`Abre ${when} a las ${hm(nx[0])}`; }
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* ---------- Varios ---------- */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  setTimeout(()=>{ $("fabTip").classList.add("show"); setTimeout(()=>$("fabTip").classList.remove("show"),4500); },3500);
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+  function onScroll(){ const h=document.documentElement.scrollHeight-innerHeight; $("progress").style.width=(scrollY/h*100)+"%"; }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
