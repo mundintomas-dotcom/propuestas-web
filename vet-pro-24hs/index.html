@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VET PRO · Centro Veterinario 24 hs en Martínez · Guardia, internación y cirugía</title>
+<meta name="description" content="VET PRO Centro Veterinario 24 hs. Guardia veterinaria las 24 horas, los 365 días, en Av. Santa Fe 2674, Martínez. Urgencias, internación, cirugía, ecografía y cardiología.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1a2c;--navy2:#13283f;--red:#e5484d;--red2:#c93338;--sky:#4cc2ff;--ice:#eef4f9;--ink:#0f1c2b;--muted:#5b6b7c;--line:#e2e9f0;--wa:#25d366;--amber:#f5a524;--ok:#2fb67c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.025em}
+h2{font-size:clamp(32px,4.8vw,54px);margin-bottom:14px}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:90}
+.demo-bar{background:#000;color:#b8c4d0;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo-bar b{color:#fff}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,26,44,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mk{width:40px;height:40px;border-radius:11px;background:var(--red);display:grid;place-items:center}
+.logo .mk svg{width:22px;height:22px}
+.logo b{font-family:Sora;font-size:19px;letter-spacing:-.02em;display:block;line-height:1}
+.logo small{font-size:11.5px;color:#9fb3c8;letter-spacing:.06em;text-transform:uppercase}
+.nl{display:flex;gap:24px;font-size:14.5px;color:#c4d2df}
+.nl a{text-decoration:none}
+.nl a:hover{color:#fff}
+@media(max-width:920px){.nl{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:12px;border:0;font-weight:600;font-size:15.5px;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -14px rgba(229,72,77,.9)}
+.btn-red:hover{background:var(--red2)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn-line{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn-sm{padding:10px 14px;font-size:14px;border-radius:10px}
+@media(max-width:520px){nav .btn-sm span{display:none}}
+.pulse{width:10px;height:10px;border-radius:50%;background:#3ee08f;box-shadow:0 0 0 0 rgba(62,224,143,.7);animation:ping 1.6s infinite;flex:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(62,224,143,0)}100%{box-shadow:0 0 0 0 rgba(62,224,143,0)}}
+
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:var(--navy) url("https://images.unsplash.com/photo-1700665537604-412e89a285c3?w=1800&q=70&auto=format&fit=crop") center 35%/cover;opacity:.55;transform:scale(1.05);animation:kb 16s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,26,44,.97) 0%,rgba(11,26,44,.82) 48%,rgba(11,26,44,.35) 100%)}
+@media(max-width:800px){.hero:after{background:linear-gradient(180deg,rgba(11,26,44,.55) 0%,rgba(11,26,44,.93) 55%)}}
+.hero .wrap{position:relative;z-index:2;padding-top:88px;padding-bottom:70px}
+.live{display:inline-flex;align-items:center;gap:10px;background:rgba(62,224,143,.12);border:1px solid rgba(62,224,143,.35);color:#c9f7df;padding:8px 14px;border-radius:99px;font-size:14px;font-weight:500;margin-bottom:22px}
+.live b{font-family:Sora;color:#fff;font-variant-numeric:tabular-nums}
+.hero h1{font-size:clamp(42px,7vw,86px);max-width:11.5em;margin-bottom:18px}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:18.5px;color:#c4d2df;max-width:33em;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border-radius:18px;overflow:hidden;margin-top:46px;max-width:760px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+.stats div{background:rgba(11,26,44,.75);padding:16px 18px;backdrop-filter:blur(8px)}
+.stats b{font-family:Sora;font-size:28px;display:block;line-height:1.1}
+.stats span{font-size:13px;color:#9fb3c8}
+
+section{padding:96px 0}
+.kick{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.sub{font-size:17px;color:var(--muted);max-width:36em;margin-bottom:36px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}
+
+.triage{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px;align-items:start}
+@media(max-width:900px){.triage{grid-template-columns:minmax(0,1fr)}}
+.signs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.signs{grid-template-columns:1fr}}
+.sg{display:flex;gap:12px;align-items:center;text-align:left;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;font-weight:500;color:var(--ink);transition:all .18s}
+.sg:hover{border-color:#b9c8d6}
+.sg i{font-style:normal;font-size:22px;width:28px;text-align:center;flex:none}
+.sg.on{border-color:var(--navy);background:var(--ice);box-shadow:inset 0 0 0 1px var(--navy)}
+.verdict{position:sticky;top:90px;border-radius:22px;padding:26px;color:#fff;background:var(--navy2);transition:background .4s}
+.verdict.r{background:var(--red)}
+.verdict.a{background:#b7791f}
+.verdict.g{background:#1f7a55}
+.verdict .lvl{font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.verdict h3{font-size:30px;margin:8px 0 10px}
+.verdict p{font-size:15px;opacity:.92;margin-bottom:18px}
+.verdict .btn{width:100%;margin-bottom:10px}
+.verdict .btn-white{background:#fff;color:var(--ink)}
+.verdict small{display:block;font-size:12.5px;opacity:.75;margin-top:6px}
+
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:1000px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}.sv .ph{aspect-ratio:16/9}}
+.sv{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.sv:hover{transform:translateY(-5px);box-shadow:0 26px 50px -34px rgba(11,26,44,.55)}
+.sv .ph{aspect-ratio:4/3;overflow:hidden;background:#d5dee7;position:relative}
+.sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sv:hover .ph img{transform:scale(1.06)}
+.sv .tag{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:11.5px;font-weight:600;padding:4px 9px;border-radius:99px}
+.sv .bd{padding:16px 18px 18px}
+.sv h3{font-size:19px;margin-bottom:6px}
+.sv p{font-size:14px;color:var(--muted)}
+
+.dark{background:var(--navy);color:#fff}
+.dark .sub{color:#9fb3c8}
+.inter{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+@media(max-width:900px){.inter{grid-template-columns:minmax(0,1fr)}}
+.phone{width:min(340px,100%);margin:0 auto;background:#000;border-radius:44px;padding:12px;box-shadow:0 50px 90px -40px rgba(0,0,0,.8)}
+.scr{background:#efe7dd;border-radius:34px;overflow:hidden;height:560px;display:flex;flex-direction:column}
+.wa-top{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:14px 14px 12px}
+.wa-top .av{width:36px;height:36px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-family:Sora;font-size:12px;font-weight:700}
+.wa-top b{font-size:15px;display:block;line-height:1.2}
+.wa-top small{font-size:12px;opacity:.8}
+.chat{flex:1;padding:14px 12px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden;font-size:14px;color:#111}
+.msg{max-width:84%;padding:8px 10px 6px;border-radius:10px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.12);opacity:0;transform:translateY(10px) scale(.98);transition:all .45s}
+.msg.me{align-self:flex-end;background:#dcf8c6}
+.msg.show{opacity:1;transform:none}
+.msg .t{display:block;text-align:right;font-size:10.5px;color:#7a8a8a;margin-top:2px}
+.msg.ph{padding:4px}
+.msg.ph img{border-radius:8px;width:200px;height:130px;object-fit:cover}
+.typing{align-self:flex-start;background:#fff;border-radius:10px;padding:10px 12px;display:none;gap:4px}
+.typing.show{display:flex}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9aa;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{50%{transform:translateY(-4px);opacity:.5}}
+.feat{display:grid;gap:14px;margin-top:24px}
+.feat>div{display:flex;gap:14px;align-items:flex-start}
+.feat .n{width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-family:Sora;font-size:14px;flex:none;color:var(--sky)}
+.feat b{display:block}
+.feat span{color:#9fb3c8;font-size:14.5px}
+
+.stories{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.st{flex:0 0 min(340px,84%);scroll-snap-align:start;background:var(--ice);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.st .pet{font-family:Sora;font-size:24px;margin-bottom:4px}
+.st .case{font-size:12.5px;font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+.st p{font-size:15px;color:#2b3b4c;flex:1}
+.st small{display:block;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.rate{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-bottom:28px}
+.rate .big{font-family:Sora;font-size:64px;line-height:1}
+.stars{color:#f5a524;letter-spacing:2px;font-size:18px}
+.kw{display:flex;flex-wrap:wrap;gap:8px}
+.kw span{font-size:13px;padding:7px 12px;border-radius:99px;background:#fff;border:1px solid var(--line)}
+.kw b{color:var(--red)}
+
+.team{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media(max-width:1000px){.team{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.team{grid-template-columns:1fr 1fr}}
+.tm{border:1px solid var(--line);border-radius:20px;padding:20px;text-align:center;background:#fff}
+.tm .av{width:74px;height:74px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-family:Sora;font-size:24px;color:#fff;background:var(--navy2);position:relative}
+.tm .av:after{content:"Foto";position:absolute;bottom:-5px;font-family:Inter;font-size:10px;font-weight:600;background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 7px}
+.tm b{font-family:Sora;font-size:16px;display:block}
+.tm span{font-size:13px;color:var(--muted)}
+
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.plan{grid-template-columns:minmax(0,1fr)}}
+.pl{border-radius:22px;padding:26px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:10px}
+.pl.hot{background:var(--red);color:#fff;border:0}
+.pl .ic{font-size:30px}
+.pl h3{font-size:22px}
+.pl p{font-size:14.5px;color:var(--muted);flex:1}
+.pl.hot p{color:#ffe1e2}
+.pl .btn{align-self:flex-start}
+
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px}
+@media(max-width:900px){.info{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);border-radius:22px;padding:26px;background:#fff}
+.card .row{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card .row:last-of-type{border:0}
+.card .row i{font-style:normal;width:24px;flex:none}
+.open24{display:flex;align-items:center;gap:12px;background:#e7f8ef;border-radius:14px;padding:14px 16px;margin-bottom:8px;font-size:14.5px}
+.open24 b{display:block;font-size:15.5px}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--navy);color:#9fb3c8;font-size:13px;padding:28px 0 110px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer b{color:#fff}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,126,.8);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:33px;height:33px;fill:#fff}
+.sos{position:fixed;left:18px;bottom:24px;z-index:60;display:none;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;padding:13px 18px;border-radius:99px;box-shadow:0 12px 26px -10px rgba(229,72,77,.9)}
+.sos.show{display:inline-flex;animation:pop .35s}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-30px);opacity:0;z-index:96;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-size:14px;font-weight:500;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal,.msg{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></symbol></svg>
+<div id="progress"></div>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo para VET PRO Centro Veterinario 24 hs. Fotos ilustrativas; se reemplazan por fotos reales del centro.</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="mk"><svg viewBox="0 0 24 24" fill="#fff"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span><span><b>VET PRO</b><small>Centro Veterinario 24 hs</small></span></a>
+    <div class="nl"><a href="#urgencia">Urgencias</a><a href="#servicios">Servicios</a><a href="#internacion">Internación</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
+    <a href="tel:+541140555325" class="btn btn-red btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg><span>Guardia 24 h</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="bg"></div>
+  <div class="wrap">
+    <span class="live"><span class="pulse"></span>Son las <b id="clock">--:--</b> y estamos atendiendo</span>
+    <h1>Guardia veterinaria <span>las 24 horas</span>, todos los días.</h1>
+    <p>Urgencias, internación, cirugía y diagnóstico en Martínez. De día, de noche, domingos y feriados: siempre hay un equipo listo para recibir a tu mascota.</p>
+    <div class="btns">
+      <a href="tel:+541140555325" class="btn btn-red"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg>Llamar a la guardia</a>
+      <a href="#" data-wa="Hola! Necesito hacer una consulta." class="btn btn-wa"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</a>
+      <a href="#urgencia" class="btn btn-ghost">¿Es una urgencia?</a>
+    </div>
+    <div class="stats">
+      <div><b>24/7</b><span>365 días al año</span></div>
+      <div><b>4,5 ★</b><span>479 reseñas en Google</span></div>
+      <div><b id="clock2">Abierto</b><span>Av. Santa Fe 2674</span></div>
+      <div><b>5</b><span>personas por turno de guardia</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="urgencia">
+  <div class="wrap">
+    <span class="kick reveal">Urgencias</span>
+    <h2 class="reveal d1">¿Tengo que ir ya?</h2>
+    <p class="sub reveal d2">Marcá lo que le pasa a tu mascota y te decimos qué hacer. Es orientativo: ante la duda, llamá a la guardia y te asesoramos.</p>
+    <div class="triage">
+      <div class="signs reveal" id="signs"></div>
+      <div class="verdict reveal d1" id="verdict"></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" style="background:var(--ice)">
+  <div class="wrap">
+    <span class="kick reveal">Servicios</span>
+    <h2 class="reveal d1">Un hospital veterinario completo</h2>
+    <p class="sub reveal d2">Todo lo necesario para resolver una urgencia en el momento, sin derivaciones: quirófano, imágenes, laboratorio e internación.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="dark" id="internacion">
+  <div class="wrap inter">
+    <div>
+      <span class="kick reveal">Internación</span>
+      <h2 class="reveal d1">Sabés cómo pasó la noche</h2>
+      <p class="sub reveal d2">Es lo que más valoran las familias en las reseñas: mientras tu mascota está internada, te mandamos novedades por WhatsApp, con fotos.</p>
+      <div class="feat reveal">
+        <div><span class="n">01</span><div><b>Parte médico diario</b><span>Cómo evoluciona, qué comió y cómo sigue el tratamiento.</span></div></div>
+        <div><span class="n">02</span><div><b>Cuidado las 24 horas</b><span>Siempre hay veterinarios en la clínica, también de noche.</span></div></div>
+        <div><span class="n">03</span><div><b>Ficha clínica por mail</b><span>Te la enviamos para que la vea tu veterinario de cabecera.</span></div></div>
+      </div>
+    </div>
+    <div class="reveal d1">
+      <div class="phone">
+        <div class="scr">
+          <div class="wa-top"><span class="av">VP</span><div><b>VET PRO 24 hs</b><small id="waStatus">en línea</small></div></div>
+          <div class="chat" id="chat"><div class="typing" id="typing"><i></i><i></i><i></i></div></div>
+        </div>
+      </div>
+      <p style="text-align:center;font-size:12.5px;color:#7f94aa;margin-top:12px">Ejemplo ilustrativo de un parte de internación</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kick reveal">Historias reales</span>
+    <h2 class="reveal d1">Pacientes que volvieron a casa</h2>
+    <div class="rate reveal d2">
+      <div><span class="big">4,5</span></div>
+      <div><div class="stars">★★★★★</div><span style="color:var(--muted);font-size:14px">479 reseñas en Google</span></div>
+      <div class="kw" id="kw"></div>
+    </div>
+    <div class="stories reveal" id="stories"></div>
+  </div>
+</section>
+
+<section id="equipo" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick reveal">Equipo</span>
+    <h2 class="reveal d1">Los que están del otro lado</h2>
+    <p class="sub reveal d2">Veterinarios de guardia, especialistas, anestesista y cirujanos, y un equipo de recepción que las reseñas nombran una y otra vez.</p>
+    <div class="team" id="team"></div>
+  </div>
+</section>
+
+<section style="background:var(--ice)">
+  <div class="wrap">
+    <span class="kick reveal">Cómo te atendemos</span>
+    <h2 class="reveal d1">Urgencia o turno, vos elegís</h2>
+    <div class="plan">
+      <div class="pl hot reveal"><span class="ic">🚑</span><h3>Urgencia</h3><p>Vení directo, sin turno, a cualquier hora. Si podés, llamá en camino así te esperamos preparados.</p><a href="tel:+541140555325" class="btn btn-white" style="background:#fff;color:var(--ink)"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg>011 4055-5325</a></div>
+      <div class="pl reveal d1"><span class="ic">📅</span><h3>Consulta con turno</h3><p>Controles, vacunas, estudios y especialistas. Reservá online en el día y horario que te quede cómodo.</p><a href="https://agendapro.com/site/ar/veterinariavetpro/597964" target="_blank" rel="noopener" class="btn btn-line">Reservar en línea</a></div>
+      <div class="pl reveal d2"><span class="ic">💬</span><h3>Consultas y seguimiento</h3><p>Dudas sobre un tratamiento o novedades de un paciente internado: escribinos por WhatsApp.</p><a href="#" data-wa="Hola! Quería hacer una consulta sobre un tratamiento." class="btn btn-wa"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Escribir</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <span class="kick reveal">Contacto</span>
+    <h2 class="reveal d1">Av. Santa Fe 2674, Martínez</h2>
+    <div class="info">
+      <div class="card reveal">
+        <div class="open24"><span class="pulse"></span><div><b>Abierto ahora</b><span id="openTxt">Atendemos las 24 horas, todos los días</span></div></div>
+        <div class="row"><i>📍</i><span>Av. Santa Fe 2674, planta baja, Martínez (B1640)</span></div>
+        <div class="row"><i>📞</i><a href="tel:+541140555325">011 4055-5325</a></div>
+        <div class="row"><i>🕐</i><span>Las 24 horas, los 365 días, incluidos feriados</span></div>
+        <div class="row"><i>💳</i><span>Aceptamos tarjetas y distintos medios de pago</span></div>
+        <div class="btns" style="margin-top:16px"><a href="https://www.google.com/maps/dir/?api=1&destination=VET+PRO+Centro+Veterinario+24hs+Av.+Santa+Fe+2674+Mart%C3%ADnez" target="_blank" rel="noopener" class="btn btn-red btn-sm">Cómo llegar</a><a href="#" data-wa="Hola! Necesito hacer una consulta." class="btn btn-wa btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</a></div>
+      </div>
+      <div class="map reveal d1"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=VET%20PRO%20Centro%20Veterinario%2024hs%2C%20Av.%20Santa%20Fe%202674%2C%20Mart%C3%ADnez&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>VET PRO</b> Centro Veterinario 24 hs · Av. Santa Fe 2674, Martínez</span>
+    <span>Fotos ilustrativas de Unsplash · Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="sos" id="sos" href="tel:+541140555325"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg>Guardia 24 h</a>
+<a class="fab" data-wa="Hola! Necesito hacer una consulta." href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+  // Confirmar si el 011 4055-5325 tiene WhatsApp
+  const WA = "5491140555325";
+  const $ = id => document.getElementById(id);
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const waLink = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  const U = (id,w) => `https://images.unsplash.com/photo-${id}?w=${w||800}&q=70&auto=format&fit=crop`;
+  let tT;
+  function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(tT); tT=setTimeout(()=>x.classList.remove("show"),2600); }
+  const nowBA = () => new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+  const DN=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+
+  /* Reloj en vivo */
+  function tick(){
+    const n=nowBA(), hh=String(n.getHours()).padStart(2,"0"), mm=String(n.getMinutes()).padStart(2,"0"), h=n.getHours();
+    $("clock").textContent=`${hh}:${mm}`;
+    const night=h<7||h>=22;
+    $("clock2").textContent=night?"De noche":(n.getDay()===0?"Domingo":"Abierto");
+    $("openTxt").textContent=`Hoy ${DN[n.getDay()]}, ${hh}:${mm} · ${night?"guardia nocturna activa":"atendemos las 24 horas"}`;
+  }
+  tick(); setInterval(tick,20000);
+
+  /* Triage */
+  const SIGNS=[["🫁","Le cuesta respirar",3],["⚡","Convulsiones o desmayo",3],["🩸","Sangrado que no para",3],["🚗","Lo atropellaron o lo mordió otro perro",3],["🍫","Comió chocolate, veneno o medicamentos",3],["🚽","Hace fuerza y no orina (sobre todo gatos)",3],["🎈","Panza hinchada y arcadas sin vomitar",3],["🦴","Renguea o no apoya una pata",2],["🤢","Vómitos o diarrea repetidos",2],["😿","Está decaído o no quiere comer",2],["👁️","Ojo rojo, hinchado o lastimado",2],["🩺","Control, vacunas o chequeo",1]];
+  const on=new Set();
+  $("signs").innerHTML=SIGNS.map((s,i)=>`<button class="sg" data-i="${i}"><i>${s[0]}</i>${s[1]}</button>`).join("");
+  $("signs").addEventListener("click",e=>{ const b=e.target.closest(".sg"); if(!b) return; const i=+b.dataset.i; on.has(i)?on.delete(i):on.add(i); b.classList.toggle("on"); renderV(); });
+  function renderV(){
+    const lvl=on.size?Math.max(...[...on].map(i=>SIGNS[i][2])):0, v=$("verdict");
+    const T={
+      0:["","Elegí uno o más síntomas","Según lo que marques, te orientamos sobre si conviene venir ya o pedir un turno.",`<a href="tel:+541140555325" class="btn btn-white" style="background:#fff;color:var(--ink)">Llamar a la guardia</a>`],
+      3:["r","Vení ya a la guardia","Puede ser una urgencia. No esperes: vení directo a Av. Santa Fe 2674. Si podés, llamá en camino así te esperamos preparados.",`<a href="tel:+541140555325" class="btn btn-white" style="background:#fff;color:var(--red)">Llamar mientras voy</a><a href="https://www.google.com/maps/dir/?api=1&destination=VET+PRO+Centro+Veterinario+24hs+Av.+Santa+Fe+2674+Mart%C3%ADnez" target="_blank" rel="noopener" class="btn btn-ghost">Abrir cómo llegar</a>`],
+      2:["a","Conviene que lo vean hoy","No parece crítico, pero es mejor revisarlo hoy. Podés venir a la guardia a cualquier hora o escribirnos para contarnos cómo está.",`<a href="tel:+541140555325" class="btn btn-white" style="background:#fff;color:var(--ink)">Llamar a la guardia</a><a href="#" class="btn btn-wa" id="vWa">Contarles por WhatsApp</a>`],
+      1:["g","Pedí un turno","Para controles y vacunas reservá online o escribinos y coordinamos el horario.",`<a href="https://agendapro.com/site/ar/veterinariavetpro/597964" target="_blank" rel="noopener" class="btn btn-white" style="background:#fff;color:var(--ink)">Reservar en línea</a>`]
+    }[lvl];
+    v.className="verdict reveal in "+T[0];
+    v.innerHTML=`<div class="lvl">${lvl===3?"Urgencia":lvl===2?"Prioridad media":lvl===1?"Sin urgencia":"Orientación"}</div><h3>${T[1]}</h3><p>${T[2]}</p>${T[3]}<small>Esta guía es orientativa y no reemplaza la consulta veterinaria.</small>`;
+    const w=$("vWa"); if(w){ w.href=waLink("Hola! Mi mascota tiene: "+[...on].map(i=>SIGNS[i][1].toLowerCase()).join(", ")+". ¿La llevo hoy?"); w.target="_blank"; }
+    $("sos").classList.toggle("show",lvl===3);
+  }
+  renderV();
+
+  /* Servicios */
+  const SVC=[["Guardia 24 h","1770836037289-e00e5f351d11","Atención inmediata sin turno, de día, de noche y feriados.","24/7"],["Internación","1765604551468-2b012465ba59","Cuidado permanente y parte diario por WhatsApp para la familia."],["Cirugía y anestesia","1779447854379-0fd2c6086ea7","Quirófano propio, anestesista y cirujanos para cirugías de urgencia."],["Ecografía e imágenes","1770836037183-e0b4471fe2c0","Ecografías de urgencia para llegar rápido al diagnóstico."],["Cardiología","1733783506192-653df6185a7d","Estudios cardiológicos y prequirúrgicos con especialista."],["Laboratorio","1770836037275-38b44e4b101f","Análisis de sangre y orina con resultados en el momento."],["Partos y neonatos","1588950538967-ca7f8599c669","Acompañamiento antes, durante y después del parto."],["Despedida y cremación","1543164888-462c8603cbd9","Acompañamiento respetuoso en los últimos momentos, con servicio de cremación."]];
+  $("svc").innerHTML=SVC.map((s,i)=>`<div class="sv reveal ${i%4===1?"d1":i%4>=2?"d2":""}"><div class="ph"><img loading="lazy" src="${U(s[1],600)}" alt="${s[0]}">${s[3]?`<span class="tag">${s[3]}</span>`:""}</div><div class="bd"><h3>${s[0]}</h3><p>${s[2]}</p></div></div>`).join("");
+
+  /* Chat de internación */
+  const CHAT=[[0,"Hola! ¿Cómo pasó la noche Logan? 🙏","07:42"],[1,"Buen día! Pasó una noche tranquila 😊 Durmió bien y ya no tiene fiebre.","07:58"],[2,"1765604551468-2b012465ba59","07:58"],[1,"Esta mañana comió un poquito de alimento blando y caminó con nosotros por el pasillo.","07:59"],[1,"Si sigue así, a la tarde te avisamos para el alta 🐾","08:00"],[0,"Gracias!! No saben lo que significa para nosotros ❤️","08:01"]];
+  let chatDone=false;
+  function playChat(){
+    if(chatDone) return; chatDone=true;
+    const c=$("chat"), ty=$("typing");
+    CHAT.forEach((m,i)=>{
+      const d=document.createElement("div");
+      d.className="msg"+(m[0]===0?" me":"")+(m[0]===2?" ph":"");
+      d.innerHTML=m[0]===2?`<img src="${U(m[1],420)}" alt="Paciente internado descansando">`:`${m[1]}<span class="t">${m[2]}${m[0]===0?" ✓✓":""}</span>`;
+      c.insertBefore(d,ty);
+      const at=RM?0:600+i*1500;
+      if(m[0]!==0&&!RM) setTimeout(()=>{ ty.classList.add("show"); $("waStatus").textContent="escribiendo…"; },at-700);
+      setTimeout(()=>{ ty.classList.remove("show"); $("waStatus").textContent="en línea"; d.classList.add("show"); },at);
+    });
+  }
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); playChat(); } }),{threshold:.35}).observe($("chat"));
+
+  /* Historias (resumen de reseñas de Google) */
+  const ST=[["Frida","Internación · 5 días","Estuvo perdida 40 días. Llegó con síntomas neurológicos y riesgo de vida; después de cinco días internada volvió a casa con su familia."],["Dixie","Guardia de domingo","Una caniche toy mordida por otro perro un domingo a la tarde. La recibieron enseguida, la suturaron y la acompañaron en todas las curaciones."],["Paquita","Cirugía","Se tragó un hilo y tuvo una obstrucción intestinal. Dos cirugías y mucho seguimiento después, salió adelante."],["Logan","Cirugía de urgencia","Su familia destaca que pudieron acompañarlo hasta el quirófano, que les explicaron la operación y que les mandaban fotos mientras estaba internado."],["Lupe","17 años","Internaciones y una cirugía a los 17 años. Su familia destaca la paciencia para explicar todo aun en los momentos de angustia."]];
+  $("stories").innerHTML=ST.map(s=>`<div class="st"><div class="pet">${s[0]}</div><div class="case">${s[1]}</div><p>${s[2]}</p><small>Resumen de una reseña de Google</small></div>`).join("");
+  $("kw").innerHTML=[["domingo",17],["recepcionista",15],["internado",10],["urgencia",10]].map(k=>`<span>${k[0]} <b>${k[1]}</b></span>`).join("");
+
+  /* Equipo (nombres mencionados en las reseñas) */
+  const TM=[["Dr. Lucas","Médico veterinario"],["Dra. Paloma","Clínica y urgencias"],["Dra. Julieta","Clínica y urgencias"],["Dra. Victoria","Cardiología"],["Dra. Lucía","Guardia de domingos"]];
+  $("team").innerHTML=TM.map((t,i)=>`<div class="tm reveal ${i%3===1?"d1":i%3===2?"d2":""}"><div class="av" style="${i%2?"background:var(--red)":""}">${t[0].split(" ")[1][0]}</div><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+
+  /* Varios */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+  function onScroll(){ const h=document.documentElement.scrollHeight-innerHeight; $("progress").style.width=(scrollY/h*100)+"%"; }
+  addEventListener("scroll",onScroll,{passive:true}); onScroll();
+</script>
+</body>
+</html>
