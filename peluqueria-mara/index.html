@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peluquería Mara · Corte, color y peinados en Florida, Vicente López</title>
+<meta name="description" content="Peluquería Mara, Gral. José de San Martín 3010, Florida. Cortes, color, mechas, reflejos, tratamientos sin formol, peinados de fiesta y novias, y uñas. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1d9aa0;--teal2:#127379;--mist:#e4f3f3;--ink:#1c1d1f;--sand:#f7f3ee;--muted:#6b6f73;--line:#e7e2db;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:hidden}
+body{font-family:Jost,system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font-family:inherit;font-size:16px}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(40px,5.6vw,66px);margin-bottom:12px}
+h2 em,h1 em{font-style:italic;color:var(--teal)}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+.kick{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--teal2);margin-bottom:10px}
+.sub{color:var(--muted);font-size:17px;max-width:36em;margin-bottom:34px}
+section{padding:96px 0;position:relative}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:99px;border:0;font-weight:500;font-size:15.5px;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-teal{background:var(--teal);color:#fff}
+.btn-line{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn-sm{padding:10px 16px;font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ccf87;box-shadow:0 0 0 0 rgba(60,207,135,.6);animation:ping 1.8s infinite;flex:none}
+.dot.off{background:#f08c7a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(60,207,135,0)}100%{box-shadow:0 0 0 0 rgba(60,207,135,0)}}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-30px);opacity:0;z-index:200;background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;font-size:14px;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+
+<style>
+.demo-bar{background:var(--ink);color:#c9cdd1;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo-bar b{color:#fff}
+nav{position:sticky;top:0;z-index:60;background:rgba(247,243,238,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.logo b{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-size:34px;color:var(--teal2);line-height:1}
+.logo small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.nl a{text-decoration:none}.nl a:hover{color:var(--teal2)}
+@media(max-width:900px){.nl{display:none}}
+@media(max-width:460px){.logo small{display:none}}
+</style>
+<div class="demo-bar"><b>Demo de propuesta</b> · Página de ejemplo para Peluquería Mara. Fotos ilustrativas; se reemplazan por fotos reales del salón.</div>
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><b>Mara</b><small>Peluquería · Florida</small></a>
+    <div class="nl"><a href="#servicios">Servicios</a><a href="#turno">Turnos</a><a href="#novias">Novias y fiestas</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></div>
+    <a href="#turno" class="btn btn-wa btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Turno</a>
+  </div>
+</nav>
+
+<style>
+.hero{padding:56px 0 80px;overflow:hidden}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr);gap:34px}}
+.live{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:99px;font-size:14px;margin-bottom:22px}
+.hero h1{font-size:clamp(52px,7.4vw,96px);margin-bottom:18px}
+.hero p{font-size:18.5px;color:var(--muted);max-width:30em;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:"Cormorant Garamond";font-size:36px;font-weight:600;line-height:1;color:var(--teal2)}
+.facts span{font-size:13.5px;color:var(--muted)}
+.arch{position:relative;max-width:500px;width:100%;margin:0 auto}
+.arch .im{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/5.2;background:#d9e6e6}
+.arch .im img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.arch:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid var(--teal);border-radius:999px 999px 26px 26px;z-index:-1}
+.badge{position:absolute;left:-14px;bottom:36px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 24px 40px -24px rgba(0,0,0,.35);display:flex;gap:12px;align-items:center}
+.badge b{font-family:"Cormorant Garamond";font-size:34px;font-weight:600;line-height:1}
+.badge small{display:block;font-size:12.5px;color:var(--muted)}
+.stars{color:#e3a93b;letter-spacing:1px}
+@media(max-width:520px){.badge{left:8px}}
+</style>
+<header class="hero">
+  <div class="wrap hg">
+    <div>
+      <span class="live"><span class="dot" id="hDot"></span><span id="hStatus">Florida, Vicente López</span></span>
+      <h1>Salís feliz, <em>y con el pelo</em> que querías</h1>
+      <p>Corte, color, mechas, tratamientos y peinados con Mara y su equipo. Te escuchamos, te asesoramos y cuidamos tu pelo como si fuera el nuestro.</p>
+      <div class="btns">
+        <a href="#turno" class="btn btn-wa"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir turno</a>
+        <a href="#servicios" class="btn btn-line">Ver servicios</a>
+      </div>
+      <div class="facts"><div><b>4,8</b><span>301 reseñas en Google</span></div><div><b>+10</b><span>años de clientas fieles</span></div><div><b>0%</b><span>formol en tratamientos</span></div></div>
+    </div>
+    <div class="arch">
+      <div class="im"><img src="https://images.unsplash.com/photo-1562259920-47afc3030ba2?w=1000&q=75&auto=format&fit=crop" alt="Clienta feliz con su pelo recién peinado"></div>
+      <div class="badge"><div><b>4,8</b></div><div><span class="stars">★★★★★</span><small>"La mejor de Florida"</small></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.svc-sec{background:#fff}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
+.sv{border-radius:22px;overflow:hidden;background:var(--sand);display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -36px rgba(18,115,121,.6)}
+.sv .ph{aspect-ratio:4/3;overflow:hidden;background:#d9e6e6}
+.sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sv:hover .ph img{transform:scale(1.06)}
+.sv .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.sv h3{font-size:30px;margin-bottom:6px}
+.sv p{font-size:15px;color:var(--muted);margin-bottom:12px}
+.sv ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.sv li{font-size:13px;background:#fff;border:1px solid var(--line);padding:4px 10px;border-radius:99px}
+.sv button{margin-top:auto;align-self:flex-start;background:none;border:0;color:var(--teal2);font-weight:600;cursor:pointer;padding:0;font-size:15px}
+</style>
+<section class="svc-sec" id="servicios">
+  <div class="wrap">
+    <span class="kick reveal">Servicios</span>
+    <h2 class="reveal">Todo para <em>tu pelo</em>, en un solo lugar</h2>
+    <p class="sub reveal">Para mujeres, hombres y chicos. Usamos productos que cuidan tu pelo y te explicamos cómo seguir los cuidados en casa.</p>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<style>
+.tg{background:var(--teal2);color:#fff}
+.tg .sub{color:#cfe8e9}
+.tg h2 em{color:#9be3e5}
+.tg .kick{color:#9be3e5}
+.book{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px;align-items:start}
+@media(max-width:900px){.book{grid-template-columns:minmax(0,1fr)}}
+.bf{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:28px}
+@media(max-width:600px){.bf{padding:18px}}
+.q{margin-bottom:22px}
+.q>b{display:block;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#bfe2e3;margin-bottom:10px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.op{padding:10px 15px;border-radius:99px;border:1.5px solid rgba(255,255,255,.25);background:transparent;color:#fff;font-size:14.5px;cursor:pointer;transition:all .15s}
+.op.on{background:#fff;color:var(--teal2);border-color:#fff;font-weight:600}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.day{flex:none;width:62px;padding:9px 0;border-radius:16px;border:1.5px solid rgba(255,255,255,.25);background:transparent;color:#fff;text-align:center;cursor:pointer}
+.day small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#bfe2e3}
+.day b{font-family:"Cormorant Garamond";font-size:28px;font-weight:600;line-height:1.1}
+.day.on{background:#fff;color:var(--teal2)}
+.day.on small{color:var(--teal)}
+.inp{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;outline:none}
+.inp::placeholder{color:#a9d3d5}
+.inp:focus{border-color:#fff}
+.card{background:var(--sand);color:var(--ink);border-radius:24px;padding:26px;position:sticky;top:90px}
+.card h3{font-size:34px}
+.sum{margin:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:15px}
+.sum span{color:var(--muted)}
+.sum b{font-weight:600;text-align:right}
+.card .btn{width:100%}
+.card small{display:block;color:var(--muted);font-size:13px;margin-top:10px}
+.tip{display:flex;gap:10px;align-items:flex-start;background:var(--mist);border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:14px;color:var(--teal2)}
+</style>
+<section class="tg" id="turno">
+  <div class="wrap">
+    <span class="kick reveal">Turnos</span>
+    <h2 class="reveal">Armá tu turno <em>en un minuto</em></h2>
+    <p class="sub reveal">Elegí qué te querés hacer, con quién y cuándo. Te confirmamos el horario por WhatsApp. ¿Es urgente? Escribinos igual: siempre tratamos de hacerte un lugar.</p>
+    <div class="book">
+      <div class="bf reveal">
+        <div class="q"><b>¿Qué te querés hacer?</b><div class="opts" id="serv"></div></div>
+        <div class="q"><b>Largo de tu pelo</b><div class="opts" id="largo"></div></div>
+        <div class="q"><b>¿Con quién?</b><div class="opts" id="quien"></div></div>
+        <div class="q"><b>Día</b><div class="days" id="days"></div></div>
+        <div class="q"><b>Franja</b><div class="opts" id="franja"></div></div>
+        <div class="q" style="margin:0"><b>Tu nombre</b><input class="inp" id="nom" placeholder="¿Cómo te llamás?"></div>
+      </div>
+      <div class="card reveal">
+        <h3>Tu turno</h3>
+        <div class="sum" id="sum"></div>
+        <div class="tip" id="tip">💡 Si tenés una foto del resultado que buscás, mandala por WhatsApp: nos ayuda un montón.</div>
+        <button class="btn btn-wa" id="send"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Pedir turno por WhatsApp</button>
+        <small>Aceptamos efectivo, débito y crédito.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.nov{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:50px;align-items:center}
+@media(max-width:900px){.nov{grid-template-columns:minmax(0,1fr)}}
+.nov .ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/4.8;background:#e4dfd8}
+.nov .ph img{width:100%;height:100%;object-fit:cover}
+.steps{display:grid;gap:14px;margin:8px 0 26px}
+.st{display:flex;gap:16px;align-items:flex-start}
+.st i{font-style:normal;font-family:"Cormorant Garamond";font-size:40px;line-height:.9;color:var(--teal);min-width:34px}
+.st b{display:block;font-weight:600}
+.st span{color:var(--muted);font-size:15px}
+.quote{font-family:"Cormorant Garamond";font-style:italic;font-size:26px;line-height:1.25;border-left:2px solid var(--teal);padding-left:18px;margin-bottom:24px}
+.quote small{display:block;font-family:Jost;font-style:normal;font-size:13px;color:var(--muted);margin-top:6px}
+</style>
+<section id="novias">
+  <div class="wrap nov">
+    <div class="ph reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1549236177-77e8271c34b6?w=1000&q=72&auto=format&fit=crop" alt="Peinado de novia con tocado"></div>
+    <div>
+      <span class="kick reveal">Novias y fiestas</span>
+      <h2 class="reveal">Un peinado que <em>dura toda la noche</em></h2>
+      <p class="quote reveal">"Fui a peinarme para mi boda, el peinado me duró toda la noche impecable."<small>Reseña de Google</small></p>
+      <div class="steps reveal">
+        <div class="st"><i>1</i><div><b>Contanos la fecha</b><span>Reservá con tiempo, sobre todo en temporada de casamientos y egresos.</span></div></div>
+        <div class="st"><i>2</i><div><b>Prueba y asesoramiento</b><span>Vemos juntas el peinado según tu vestido, tu pelo y tu estilo.</span></div></div>
+        <div class="st"><i>3</i><div><b>El gran día</b><span>Peinado firme y prolijo. Y si te falta maquilladora, te ayudamos a conseguir una.</span></div></div>
+      </div>
+      <a href="#" class="btn btn-teal reveal" data-wa="Hola Mara! Quería consultar por un peinado para un evento. La fecha es:">Consultar mi fecha</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.team-sec{background:#fff}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:800px){.team{grid-template-columns:minmax(0,1fr)}}
+.tm{background:var(--sand);border-radius:24px;padding:26px;text-align:center}
+.tm .av{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-family:"Cormorant Garamond";font-style:italic;font-size:44px;color:#fff;background:var(--teal);position:relative}
+.tm .av:after{content:"Foto";position:absolute;bottom:-6px;font-family:Jost;font-style:normal;font-size:10px;font-weight:600;background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 8px}
+.tm h3{font-size:32px}
+.tm small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal2);margin-bottom:10px}
+.tm p{font-size:15px;color:var(--muted)}
+</style>
+<section class="team-sec" id="equipo">
+  <div class="wrap">
+    <span class="kick reveal">Equipo</span>
+    <h2 class="reveal">Las chicas <em>de la pelu</em></h2>
+    <p class="sub reveal">Un equipo que trabaja junto y con buena energía. Las reseñas las nombran una y otra vez.</p>
+    <div class="team">
+      <div class="tm reveal"><div class="av">M</div><small>Dueña · colorista</small><h3>Mara</h3><p>Cortes, color y peinados de fiesta y novias. Experta en rulos. Muchas clientas la siguen hace más de diez años.</p></div>
+      <div class="tm reveal"><div class="av" style="background:var(--ink)">L</div><small>Estilista</small><h3>Luli</h3><p>Corte y rubios. Siempre con una sonrisa, según cuentan sus clientas.</p></div>
+      <div class="tm reveal"><div class="av" style="background:var(--teal2)">S</div><small>Estilista</small><h3>Sabrina</h3><p>Corte y color, rápida y atenta: ideal para las que corren con el tiempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.rv{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+@media(max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+.score{font-family:"Cormorant Garamond";font-size:120px;font-weight:600;line-height:.85;color:var(--teal2)}
+.kws{display:grid;gap:9px;margin-top:22px}
+.kw{display:grid;grid-template-columns:96px 1fr 26px;gap:10px;align-items:center;font-size:14px}
+.kw .t{height:8px;background:#fff;border-radius:99px;overflow:hidden}
+.kw .t i{display:block;height:100%;width:0;background:var(--teal);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){.qs{grid-template-columns:minmax(0,1fr)}}
+.qt{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--line)}
+.qt p{font-family:"Cormorant Garamond";font-size:22px;line-height:1.3}
+.qt small{display:block;margin-top:10px;color:var(--muted);font-size:12.5px}
+</style>
+<section id="opiniones">
+  <div class="wrap rv">
+    <div>
+      <span class="kick reveal">Opiniones</span>
+      <div class="score reveal">4,8</div>
+      <div class="stars reveal" style="font-size:20px">★★★★★</div>
+      <p class="reveal" style="color:var(--muted)">301 reseñas en Google</p>
+      <div class="kws reveal" id="kws"></div>
+      <p class="reveal" style="color:var(--muted);font-size:12.5px;margin-top:10px">Lo más mencionado en las reseñas</p>
+    </div>
+    <div class="qs" id="qs"></div>
+  </div>
+</section>
+
+<style>
+.ct{background:#fff}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px}
+@media(max-width:900px){.info{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--sand);border-radius:24px;padding:26px}
+.status{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;margin-bottom:12px;font-size:14.5px;background:#fff}
+.status b{display:block;font-family:"Cormorant Garamond";font-size:24px;font-weight:600;line-height:1.1}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:8px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.hours tr.today td{color:var(--teal2)}
+.map{border-radius:24px;overflow:hidden;min-height:400px;background:#e4dfd8}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--ink);color:#a7abaf;font-size:13.5px;padding:30px 0 100px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,126,.8);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:33px;height:33px;fill:#fff}
+</style>
+<section class="ct" id="contacto">
+  <div class="wrap">
+    <span class="kick reveal">Contacto</span>
+    <h2 class="reveal">San Martín <em>3010</em>, Florida</h2>
+    <div class="info">
+      <div class="box reveal">
+        <div class="status" id="status"></div>
+        <table class="hours" id="hours"></table>
+        <p style="margin-top:16px;font-size:15px">📍 <b>Gral. José de San Martín 3010</b>, Florida, a metros de Panamericana<br>📞 <a href="tel:+541126255019">011 2625-5019</a><br>💳 Efectivo, débito y crédito</p>
+        <div class="btns" style="margin-top:18px"><a href="#" data-wa="Hola Mara! Quería pedir un turno." class="btn btn-wa btn-sm"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</a><a href="https://www.google.com/maps/dir/?api=1&destination=Peluquer%C3%ADa+Mara+San+Mart%C3%ADn+3010+Florida" target="_blank" rel="noopener" class="btn btn-teal btn-sm">Cómo llegar</a></div>
+      </div>
+      <div class="map reveal"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Peluquer%C3%ADa%20Mara%2C%20Gral.%20Jos%C3%A9%20de%20San%20Mart%C3%ADn%203010%2C%20Florida&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span><b>Peluquería Mara</b> · Gral. José de San Martín 3010, Florida, Vicente López</span>
+    <span>Fotos ilustrativas de Unsplash · Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola Mara! Quería pedir un turno." href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+  // WhatsApp a confirmar: 011 2625-5019 (las reseñas cuentan que dan turnos por WhatsApp)
+  const WA="5491126255019";
+  const $=id=>document.getElementById(id);
+  const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w||800}&q=70&auto=format&fit=crop`;
+  let tT; function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(tT); tT=setTimeout(()=>x.classList.remove("show"),2600); }
+  const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+  const DN=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"], DS=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"], MS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+  const OPEN=[600,1080], DAYS_OPEN=[2,3,4,5,6];
+  const hm=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`;
+
+  /* Servicios */
+  const SVC=[
+    ["Corte","1711274094763-ff442e4719ef","Te cortamos lo que pedís, respetando tu forma y asesorándote según tu tipo de pelo.",["Mujer","Hombre","Chicos y bebés","Rulos"]],
+    ["Color","1707979577466-2d6109c68a45","Tinturas y cobertura de canas con productos que cuidan la fibra.",["Tintura","Rubios","Colorimetría"]],
+    ["Mechas y reflejos","1707720531504-ce087725861a","Para iluminar sin dañar: buscamos el tono que querés, con el tiempo que lleva hacerlo bien.",["Mechas californianas","Reflejos","Iluminación","Decoloración"]],
+    ["Tratamientos","1634449571010-02389ed0f9b0","Recuperá brillo y suavidad. Trabajamos sin formol, cuidando tu pelo y el ambiente.",["Ampollas","Bótox capilar","Sin formol"]],
+    ["Peinados","1629397685944-7073f5589754","Para un evento, una fiesta o tu casamiento, con prueba previa si la necesitás.",["Fiestas","Novias","Brushing","Ondas"]],
+    ["Uñas","1659391542239-9648f307c0b1","Completá tu visita con manos prolijas y el color que más te guste.",["Manicura","Esmaltado"]]
+  ];
+  $("svc").innerHTML=SVC.map((s,i)=>`<div class="sv reveal"><div class="ph"><img loading="lazy" src="${U(s[1],700)}" alt="${s[0]}"></div><div class="bd"><h3>${s[0]}</h3><p>${s[2]}</p><ul>${s[3].map(x=>`<li>${x}</li>`).join("")}</ul><button data-s="${i}">Pedir turno para ${s[0].toLowerCase()} →</button></div></div>`).join("");
+  $("svc").addEventListener("click",e=>{ const b=e.target.closest("button[data-s]"); if(!b) return; const k=SVC[+b.dataset.s][0]; if(!sel.has(k)) sel.add(k); renderT(); $("turno").scrollIntoView({behavior:RM?"auto":"smooth"}); toast(`${k} agregado a tu turno ✨`); });
+
+  /* Turno */
+  const SERV=SVC.map(s=>s[0]).concat(["Asesoramiento"]), LARGO=["Corto","Medio","Largo"], QUIEN=["Mara","Luli","Sabrina","Quien esté disponible"], FR=["Mañana (10 a 13)","Tarde (13 a 18)"];
+  const sel=new Set(); let largo=1, quien=3, dayI=null, fr=null;
+  const days=[]; { const d=nowBA(); d.setHours(0,0,0,0); while(days.length<10){ if(DAYS_OPEN.includes(d.getDay())) days.push(new Date(d)); d.setDate(d.getDate()+1); } }
+  function renderT(){
+    $("serv").innerHTML=SERV.map(s=>`<button class="op ${sel.has(s)?"on":""}" data-v="${s}">${s}</button>`).join("");
+    $("largo").innerHTML=LARGO.map((s,i)=>`<button class="op ${i===largo?"on":""}" data-i="${i}">${s}</button>`).join("");
+    $("quien").innerHTML=QUIEN.map((s,i)=>`<button class="op ${i===quien?"on":""}" data-i="${i}">${s}</button>`).join("");
+    const n=nowBA(), nm=n.getHours()*60+n.getMinutes();
+    $("days").innerHTML=days.map((d,i)=>`<button class="day ${i===dayI?"on":""}" data-i="${i}"><small>${d.toDateString()===new Date(n.getFullYear(),n.getMonth(),n.getDate()).toDateString()?"Hoy":DS[d.getDay()]}</small><b>${d.getDate()}</b><small>${MS[d.getMonth()]}</small></button>`).join("");
+    const today=dayI!==null&&days[dayI].toDateString()===new Date(n.getFullYear(),n.getMonth(),n.getDate()).toDateString();
+    $("franja").innerHTML=FR.map((s,i)=>{ const dis=today&&nm>(i?1020:720); if(dis&&fr===i) fr=null; return `<button class="op ${i===fr?"on":""}" data-i="${i}" ${dis?'disabled style="opacity:.35"':""}>${s}</button>`; }).join("");
+    const d=dayI!==null?days[dayI]:null;
+    $("sum").innerHTML=`<div><span>Servicios</span><b>${sel.size?[...sel].join(", "):"—"}</b></div><div><span>Pelo</span><b>${LARGO[largo]}</b></div><div><span>Con</span><b>${QUIEN[quien]}</b></div><div><span>Día</span><b>${d?`${DN[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}`:"—"}</b></div><div><span>Franja</span><b>${fr===null?"—":FR[fr]}</b></div>`;
+    const color=[...sel].some(s=>/Color|Mechas/.test(s)), pein=sel.has("Peinados");
+    $("tip").textContent=color?"💡 Para color o mechas, mandanos una foto del tono que buscás y otra de tu pelo hoy: así te decimos cuánto tiempo lleva.":pein?"💡 Si es para un evento, contanos la fecha y si querés una prueba antes.":"💡 Si tenés una foto del resultado que buscás, mandala por WhatsApp: nos ayuda un montón.";
+  }
+  $("serv").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(!b) return; const v=b.dataset.v; sel.has(v)?sel.delete(v):sel.add(v); renderT(); });
+  $("largo").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b){ largo=+b.dataset.i; renderT(); } });
+  $("quien").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b){ quien=+b.dataset.i; renderT(); } });
+  $("days").addEventListener("click",e=>{ const b=e.target.closest(".day"); if(b){ dayI=+b.dataset.i; renderT(); } });
+  $("franja").addEventListener("click",e=>{ const b=e.target.closest(".op"); if(b&&!b.disabled){ fr=+b.dataset.i; renderT(); } });
+  $("send").onclick=()=>{
+    if(!sel.size){ toast("Elegí al menos un servicio ✂️"); return; }
+    if(dayI===null||fr===null){ toast("Elegí día y franja 📅"); return; }
+    const d=days[dayI], nom=$("nom").value.trim();
+    const m=`Hola Mara! ${nom?`Soy ${nom}. `:""}Quería pedir un turno ✨\n\n• Servicios: ${[...sel].join(", ")}\n• Largo de pelo: ${LARGO[largo].toLowerCase()}\n• Con: ${QUIEN[quien]}\n• Día: ${DN[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}, ${FR[fr].toLowerCase()}\n\n¡Gracias!`;
+    const a=document.createElement("a"); a.href=waLink(m); a.target="_blank"; a.rel="noopener"; a.click();
+  };
+  renderT();
+
+  /* Reseñas */
+  const KW=[["Trabajo",20],["Equipo",16],["Precios",13],["Corte",7],["Ambiente",6],["Uñas",6],["Genia",6],["Productos",5]];
+  $("kws").innerHTML=KW.map(k=>`<div class="kw"><span>${k[0]}</span><div class="t"><i data-w="${Math.round(k[1]/20*100)}"></i></div><span>${k[1]}</span></div>`).join("");
+  new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ o.disconnect(); document.querySelectorAll(".kw i").forEach((b,i)=>setTimeout(()=>b.style.width=b.dataset.w+"%",i*100)); } }),{threshold:.4}).observe($("kws"));
+  const QT=[["Se nota el amor y la dedicación que le ponen a cada detalle.","Reseña de Google"],["Mara levanta la corona de todas sus clientas con su talento.","Reseña de Google"],["Me voy mudando de barrio y siempre vuelvo a esta peluquería.","Resumen de una reseña"],["Escribí por WhatsApp y me dieron turno rapidísimo. El resultado fue el que quería.","Resumen de una reseña"]];
+  $("qs").innerHTML=QT.map(q=>`<div class="qt reveal"><p>“${q[0]}”</p><small>${q[1]}</small></div>`).join("");
+
+  /* Horarios */
+  function renderHours(){
+    const n=nowBA(), d=n.getDay(), m=n.getHours()*60+n.getMinutes();
+    $("hours").innerHTML=[2,3,4,5,6,0,1].map(i=>`<tr class="${i===d?"today":""}"><td>${DN[i]}${i===d?" · hoy":""}</td><td>${DAYS_OPEN.includes(i)?"10 a 18 h":"Cerrado"}</td></tr>`).join("");
+    const open=DAYS_OPEN.includes(d)&&m>=OPEN[0]&&m<OPEN[1];
+    if(open){ $("status").innerHTML=`<span class="dot"></span><div><b>Abierto ahora</b>Hasta las 18 h · escribinos para venir hoy</div>`; $("hDot").classList.remove("off"); $("hStatus").textContent="Abierto ahora · hasta las 18 h"; }
+    else { let nd=d, k=0; if(!(DAYS_OPEN.includes(d)&&m<OPEN[0])){ do{ nd=(nd+1)%7; k++; }while(!DAYS_OPEN.includes(nd)&&k<8); }
+      const when=nd===d?"hoy":(nd===(d+1)%7?"mañana":`el ${DN[nd].toLowerCase()}`);
+      $("status").innerHTML=`<span class="dot off"></span><div><b>Ahora cerrado</b>Abrimos ${when} a las 10 h. Pedí tu turno por WhatsApp.</div>`; $("hDot").classList.add("off"); $("hStatus").textContent=`Abre ${when} a las 10 h`; }
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* Varios */
+  document.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.08});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+}
+</script>
+</body>
+</html>
