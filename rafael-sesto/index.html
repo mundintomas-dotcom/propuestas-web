@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafael Sesto · Emprendimientos e inversiones · Servicios inmobiliarios</title>
+<meta name="description" content="Rafael Sesto, servicios inmobiliarios en Martínez. Casas, departamentos, terrenos y locales en venta y alquiler en zona norte, Pilar y C.A.B.A.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c2461;--navy2:#08183f;--red:#d6202f;--ice:#f2f5fa;--ink:#0f1a2e;--muted:#5d6a80;--line:#e3e8f0;--wa:#25d366;--gold:#c9a45c}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font-family:inherit;font-size:16px}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:12px}
+h2 em{color:var(--red);font-style:italic}
+.ico{width:18px;height:18px;fill:currentColor;flex:none}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--red);margin-bottom:12px}
+.kick:before{content:"";width:28px;height:2px;background:var(--red)}
+.sub{color:var(--muted);font-size:17px;max-width:38em;margin-bottom:34px}
+section{padding:96px 0}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:10px;border:0;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 24px -14px rgba(214,32,47,.9)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-sm{padding:10px 15px;font-size:14px}
+.toast{position:fixed;left:50%;top:90px;transform:translate(-50%,-30px);opacity:0;z-index:200;background:var(--navy2);color:#fff;padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px;transition:all .35s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></symbol>
+<symbol id="ml" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L4.4 7H3.9v.6L12 13.4l8.1-5.8V7h-.5z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 017 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 017-7zm0 4.5A2.5 2.5 0 1012 11.5 2.5 2.5 0 0012 6.5z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6zm5.5-3.2a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4zM7.5 2h9A5.5 5.5 0 0122 7.5v9a5.5 5.5 0 01-5.5 5.5h-9A5.5 5.5 0 012 16.5v-9A5.5 5.5 0 017.5 2zm0 2A3.5 3.5 0 004 7.5v9A3.5 3.5 0 007.5 20h9a3.5 3.5 0 003.5-3.5v-9A3.5 3.5 0 0016.5 4z"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1v-2c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.4H7.5V14h2.7v8z"/></symbol>
+<symbol id="tt" viewBox="0 0 24 24"><path d="M16.6 2c.3 2.3 1.6 3.9 4 4.1v3c-1.4.1-2.7-.3-4-1.1v6.2c0 4.1-3.4 6.6-7 5.6-4.4-1.2-5.2-7.6-.9-9.4 1-.4 2-.5 3-.4v3.2c-.5-.1-1-.2-1.5 0-1.8.5-1.8 3.3.3 3.6 1.4.2 2.5-.7 2.5-2.4V2z"/></symbol>
+</svg>
+
+<style>
+.demo-bar{background:#000;color:#c8d0de;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo-bar b{color:#fff}
+.topbar{background:var(--navy2);color:#c6d1e8;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.topbar a:hover{color:#fff}
+.topbar .l,.topbar .r{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:760px){.topbar .l span.hide{display:none}.topbar .r{display:none}}
+nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+nav.sh{box-shadow:0 10px 30px -20px rgba(12,36,97,.5)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:14px}
+.logo img{height:52px;width:auto;border-radius:4px}
+.menu{display:flex;gap:28px;font-weight:600;font-size:15px}
+.menu a{text-decoration:none;color:var(--ink);position:relative;padding:6px 0}
+.menu a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .3s}
+.menu a:hover:after,.menu a.on:after{width:100%}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;place-items:center}
+.burger i{display:block;width:20px;height:2px;background:var(--navy);box-shadow:0 6px 0 var(--navy),0 -6px 0 var(--navy)}
+@media(max-width:940px){.menu{position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 20px 18px;border-bottom:1px solid var(--line);display:none}.menu.open{display:flex}.menu a{padding:14px 0;border-bottom:1px solid var(--line)}.burger{display:grid}nav .btn-wa span{display:none}}
+</style>
+<div class="demo-bar"><b>Demo de propuesta</b> · Nuevo diseño para la web de Rafael Sesto con todas sus propiedades y contenidos actuales.</div>
+<div class="topbar"><div class="wrap">
+  <div class="l"><a href="tel:+5491140839300"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg>(54-11) 15-4083-9300</a><a href="mailto:rafaelsesto1313@icloud.com"><svg class="ico" viewBox="0 0 24 24"><use href="#ml"/></svg><span class="hide">rafaelsesto1313@icloud.com</span></a></div>
+  <div class="r"><a href="#contacto"><svg class="ico" viewBox="0 0 24 24"><use href="#pin"/></svg>Av. del Libertador 13925, Martínez</a></div>
+</div></div>
+<nav id="nav">
+  <div class="wrap">
+    <a href="#inicio" class="logo"><img src="https://sistema.som.com.ar/img/logos/RSE.gif" alt="Rafael Sesto · Emprendimientos e inversiones · Servicios inmobiliarios" width="156" height="52"></a>
+    <div class="menu" id="menu"><a href="#inicio">Inicio</a><a href="#venta">Venta</a><a href="#alquiler">Alquiler</a><a href="#quienes-somos">Quiénes somos</a><a href="#contacto">Contacto</a></div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-wa btn-sm" data-wa="Hola Rafael! Quiero que se contacten conmigo." href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg><span>WhatsApp</span></a>
+      <button class="burger" id="burger" aria-label="Abrir menú"><i></i></button>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;min-height:min(820px,92vh);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy2)}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 7s ease}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,63,.25) 0%,rgba(8,24,63,.35) 40%,rgba(8,24,63,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:44px}
+.hero h1{font-size:clamp(44px,6.6vw,84px);max-width:12em;margin-bottom:16px}
+.hero h1 em{font-style:italic;color:#ffd3d6}
+.hero p{font-size:18.5px;color:#dbe3f2;max-width:34em;margin-bottom:30px}
+.search{background:#fff;color:var(--ink);border-radius:18px;padding:10px;display:grid;grid-template-columns:auto 1fr 1fr 1fr auto;gap:8px;align-items:stretch;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);max-width:1060px}
+@media(max-width:900px){.search{grid-template-columns:1fr 1fr}.search .op{grid-column:1/-1}.search .go{grid-column:1/-1}}
+.op{display:flex;background:var(--ice);border-radius:12px;padding:4px}
+.op button{flex:1;padding:12px 18px;border:0;border-radius:9px;background:transparent;font-weight:700;cursor:pointer;color:var(--muted)}
+.op button.on{background:var(--navy);color:#fff}
+.fld{display:flex;flex-direction:column;justify-content:center;padding:6px 14px;border-radius:12px;border:1.5px solid var(--line)}
+.fld label{font-size:12px;font-weight:700;color:var(--muted)}
+.fld select{border:0;background:transparent;font-weight:600;color:var(--ink);padding:2px 0;outline:none;cursor:pointer;width:100%}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:28px}
+.stats b{font-family:"DM Serif Display";font-size:38px;font-weight:400;display:block;line-height:1}
+.stats span{font-size:13.5px;color:#c6d1e8}
+.dots{position:absolute;right:20px;bottom:28px;z-index:3;display:flex;gap:8px}
+.dots button{width:30px;height:4px;border-radius:99px;border:0;background:rgba(255,255,255,.4);cursor:pointer;padding:0}
+.dots button.on{background:#fff}
+@media(max-width:700px){.dots{display:none}}
+</style>
+<header class="hero" id="inicio">
+  <div class="slides" id="slides">
+    <img class="on" src="https://www.rafaelsesto.com.ar/images/bg-1.webp" alt="">
+    <img src="https://www.rafaelsesto.com.ar/images/bg-2.jpg" alt="">
+    <img src="https://www.rafaelsesto.com.ar/images/bg-3.jpg" alt="">
+  </div>
+  <div class="dots" id="dots"><button class="on" aria-label="Imagen 1"></button><button aria-label="Imagen 2"></button><button aria-label="Imagen 3"></button></div>
+  <div class="wrap">
+    <h1>Tu próximo hogar o tu próxima <em>inversión</em>, con quien conoce el mercado</h1>
+    <p>Emprendimientos e inversiones inmobiliarias. Casas, departamentos, terrenos y locales en zona norte, Pilar y Capital.</p>
+    <form class="search" id="search">
+      <div class="op" id="sOp"><button type="button" class="on" data-v="Venta">Comprar</button><button type="button" data-v="Alquiler">Alquilar</button></div>
+      <div class="fld"><label for="sTipo">Tipo de propiedad</label><select id="sTipo"></select></div>
+      <div class="fld"><label for="sZona">Zona</label><select id="sZona"></select></div>
+      <div class="fld"><label for="sMax">Precio máximo</label><select id="sMax"></select></div>
+      <button class="btn btn-red go" type="submit">Buscar</button>
+    </form>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
+.sv{position:relative;border:1px solid var(--line);border-radius:20px;padding:30px;background:#fff;transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.sv:hover{transform:translateY(-6px);box-shadow:0 30px 50px -36px rgba(12,36,97,.6);border-color:transparent}
+.sv .n{font-family:"DM Serif Display";font-size:64px;color:var(--ice);position:absolute;right:20px;top:4px;line-height:1}
+.sv .ic{width:54px;height:54px;border-radius:14px;background:var(--navy);display:grid;place-items:center;margin-bottom:22px}
+.sv .ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:27px;margin-bottom:8px}
+.sv p{color:var(--muted)}
+.sv a{display:inline-block;margin-top:16px;font-weight:700;color:var(--red);text-decoration:none}
+</style>
+<section id="servicios">
+  <div class="wrap">
+    <span class="kick reveal">Nuestros servicios</span>
+    <h2 class="reveal">Te acompañamos en <em>cada paso</em></h2>
+    <p class="sub reveal">Asesoramiento integral para comprar, vender o alquilar, con seguimiento de cada operación.</p>
+    <div class="svc">
+      <div class="sv reveal"><span class="n">01</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg></div><h3>Compra de propiedades</h3><p>Encuentra la casa o departamento de tus sueños con nuestra amplia gama de opciones disponibles.</p><a href="#venta">Ver propiedades en venta →</a></div>
+      <div class="sv reveal"><span class="n">02</span><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Venta de propiedades</h3><p>Maximiza el valor de tu propiedad con nuestro equipo de expertos en ventas.</p><a href="#contacto" data-msg="Hola! Quiero vender mi propiedad y me gustaría una tasación.">Pedir una tasación →</a></div>
+      <div class="sv reveal"><span class="n">03</span><div class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></div><h3>Alquiler de inmuebles</h3><p>Explora opciones de alquiler que se ajusten a tu presupuesto y necesidades.</p><a href="#alquiler">Ver propiedades en alquiler →</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat{background:var(--ice)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+@media(max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.fc{position:relative;border-radius:22px;overflow:hidden;min-height:260px;cursor:pointer;color:#fff;background:#ccd5e4;display:flex;align-items:flex-end;text-decoration:none}
+.fc:first-child{grid-row:span 2;min-height:540px}
+@media(max-width:900px){.fc:first-child{grid-column:1/-1;grid-row:auto;min-height:380px}}
+.fc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.fc:hover img{transform:scale(1.06)}
+.fc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(8,24,63,.9))}
+.fc .in{position:relative;z-index:2;padding:22px}
+.fc .pr{font-family:"DM Serif Display";font-size:30px;line-height:1.1}
+.fc .tp{font-weight:600;font-size:14.5px;opacity:.95}
+.fc .lc{font-size:13.5px;opacity:.85}
+.tagr{position:absolute;top:14px;left:14px;z-index:2;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px}
+</style>
+<section class="feat" id="destacadas">
+  <div class="wrap">
+    <span class="kick reveal">Selección</span>
+    <h2 class="reveal">Propiedades <em>destacadas</em></h2>
+    <p class="sub reveal">Oportunidades elegidas por nuestro equipo.</p>
+    <div class="fgrid reveal" id="fgrid"></div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:12px 22px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-weight:700;cursor:pointer;color:var(--ink)}
+.tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab small{font-weight:600;opacity:.7;margin-left:4px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.filters select,.filters input{padding:11px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-weight:600;font-size:15px}
+.filters input{flex:1 1 220px}
+.count{margin-left:auto;color:var(--muted);font-size:14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;cursor:pointer;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{transform:translateY(-5px);box-shadow:0 28px 46px -32px rgba(12,36,97,.6)}
+.card .ph{position:relative;aspect-ratio:4/3;background:#d6dde9;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .badge{position:absolute;top:12px;left:12px;background:#fff;color:var(--navy);font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px}
+.card .nimg{position:absolute;right:12px;bottom:12px;background:rgba(8,24,63,.75);color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:99px}
+.card .bd{padding:18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .pr{font-family:"DM Serif Display";font-size:27px;color:var(--navy);line-height:1.1}
+.card .tp{font-weight:700;font-size:15px}
+.card .ad{font-size:14px;color:var(--muted)}
+.card .mt{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--ink)}
+.card .mt span{margin-top:10px}
+.card .mt span+span:before{content:"·";margin-right:14px;color:var(--line)}
+.card .mt span:last-child{color:var(--muted);font-weight:500}
+.empty{grid-column:1/-1;text-align:center;padding:50px 20px;border:1.5px dashed var(--line);border-radius:18px;color:var(--muted)}
+</style>
+<section id="propiedades">
+  <span id="venta" style="position:relative;top:-90px"></span><span id="alquiler" style="position:relative;top:-90px"></span>
+  <div class="wrap">
+    <span class="kick reveal">Propiedades</span>
+    <h2 class="reveal">Encontrá tu <em>propiedad</em></h2>
+    <div class="tabs" id="tabs"></div>
+    <div class="filters">
+      <select id="fTipo" aria-label="Tipo"></select>
+      <select id="fZona" aria-label="Zona"></select>
+      <select id="fOrden" aria-label="Ordenar"><option value="rec">Más recientes</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option></select>
+      <input id="fQ" type="search" placeholder="Buscar por calle, barrio o código">
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.about .sub{color:#c6d1e8}
+.ab{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:60px;align-items:center}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr);gap:36px}}
+.ab .ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/4.6;background:#1c3470}
+.ab .ph img{width:100%;height:100%;object-fit:cover}
+.ab .ph .lg{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:12px;padding:10px 12px}
+.ab .ph .lg img{height:44px;width:auto}
+.about h2 em{color:#ff9aa3}
+.about p.t{color:#dbe3f2;font-size:17px;margin-bottom:16px}
+.pill{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.pill span{border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600}
+</style>
+<section class="about" id="quienes-somos">
+  <div class="wrap ab">
+    <div class="ph reveal"><img loading="lazy" src="https://www.rafaelsesto.com.ar/images/bg-2.jpg" alt="Propiedad moderna"><div class="lg"><img src="https://sistema.som.com.ar/img/logos/RSE.gif" alt="Rafael Sesto"></div></div>
+    <div>
+      <span class="kick reveal" style="color:#ff9aa3">Quiénes somos</span>
+      <h2 class="reveal">Cada proyecto inmobiliario es <em>un sueño</em> que se concreta</h2>
+      <p class="t reveal">Todo Proyecto Inmobiliario representa la concreción de un sueño, un desafío y una meta. La oportunidad de desarrollarlo con profesionales de confianza es fundamental cuando se trata de inversiones a corto, mediano y largo plazo.</p>
+      <p class="t reveal">Nuestra inmobiliaria es el resultado de varios años de trabajo y conocimiento certero del mercado inmobiliario. Representa la síntesis de un esfuerzo permanente por ofrecer un servicio integral a inversionistas y propietarios que desean capitalizarse a través de proyectos inmobiliarios sólidos desde lo comercial y habitacional.</p>
+      <p class="t reveal">El mercado actual exige un servicio de asesoramiento y seguimiento de oportunidades de inversión coherente, transparente y fundamentalmente estratégico: saber estar en tiempo y forma en las zonas donde los servicios inmobiliarios cobran valor para el inversor y por supuesto, para los futuros propietarios.</p>
+      <div class="pill reveal"><span>Coherencia</span><span>Transparencia</span><span>Estrategia</span><span>Servicio integral</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.memb{padding:56px 0;border-bottom:1px solid var(--line)}
+.memb .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap;justify-content:center}
+.memb h3{font-size:24px;color:var(--muted)}
+.memb img{height:54px;width:auto;filter:grayscale(1);opacity:.8;transition:all .3s}
+.memb img:hover{filter:none;opacity:1}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}}
+.box{border:1px solid var(--line);border-radius:22px;padding:28px;background:#fff}
+.li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.li:last-of-type{border:0}
+.li .i{width:42px;height:42px;border-radius:12px;background:var(--ice);color:var(--navy);display:grid;place-items:center;flex:none}
+.li small{display:block;color:var(--muted);font-size:12.5px;font-weight:600}
+.li b{font-weight:700;overflow-wrap:anywhere}
+.soc{display:flex;gap:10px;margin-top:12px}
+.soc a{width:44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .full{grid-column:1/-1}
+.form label{font-size:13px;font-weight:700;color:var(--muted);display:block;margin-bottom:5px}
+.form input,.form textarea{width:100%;padding:13px 14px;border-radius:10px;border:1.5px solid var(--line);outline:none;background:#fff;color:var(--ink)}
+.form input:focus,.form textarea:focus{border-color:var(--navy)}
+.form textarea{min-height:120px;resize:vertical}
+@media(max-width:520px){.form{grid-template-columns:minmax(0,1fr)}}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);margin-top:22px;height:420px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{background:var(--navy2);color:#aab7d2;font-size:13.5px;padding:44px 0 100px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer img{height:46px;width:auto;border-radius:4px}
+footer b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(18,140,126,.8);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:33px;height:33px;fill:#fff}
+</style>
+<div class="memb"><div class="wrap"><h3>Membresías</h3><img src="https://www.som.com.ar/wp-content/uploads/2017/10/Logo-SOM-300x110.png" alt="SOM · Servicio de Ofertas Múltiples" title="SOM"><img src="https://topinmobiliario.com/images/logochico.png" alt="Top Inmobiliario" title="Top Inmobiliario"></div></div>
+
+<section id="contacto">
+  <div class="wrap">
+    <span class="kick reveal">Contacto</span>
+    <h2 class="reveal">Hablemos de <em>tu proyecto</em></h2>
+    <p class="sub reveal">Escribinos o acercate a nuestra oficina en Martínez.</p>
+    <div class="ct">
+      <div class="box reveal">
+        <h3 style="font-size:26px;margin-bottom:6px">Contactá con nosotros</h3>
+        <a class="li" href="https://www.google.com/maps/dir/?api=1&destination=-34.4831778,-58.4898752" target="_blank" rel="noopener"><span class="i"><svg class="ico" viewBox="0 0 24 24"><use href="#pin"/></svg></span><span><small>Dirección</small><b>Av. del Libertador 13925 Dto. L.22 (B1640AOK)</b><br>Martínez, Buenos Aires, Argentina</span></a>
+        <a class="li" href="tel:+5491140839300"><span class="i"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg></span><span><small>Teléfono</small><b>(54-11) 15-4083-9300</b></span></a>
+        <a class="li" href="#" data-wa="Hola Rafael! Quiero que se contacten conmigo."><span class="i" style="background:#e3f9eb;color:#128c4a"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg></span><span><small>WhatsApp</small><b>(54-11) 4083-9300</b></span></a>
+        <a class="li" href="mailto:rafaelsesto1313@icloud.com"><span class="i"><svg class="ico" viewBox="0 0 24 24"><use href="#ml"/></svg></span><span><small>Email</small><b>rafaelsesto1313@icloud.com</b></span></a>
+        <h3 style="font-size:20px;margin-top:18px">Seguinos en las redes</h3>
+        <div class="soc"><a href="#" aria-label="Instagram" title="Instagram (agregar usuario)"><svg class="ico" viewBox="0 0 24 24"><use href="#ig"/></svg></a><a href="#" aria-label="TikTok" title="TikTok (agregar usuario)"><svg class="ico" viewBox="0 0 24 24"><use href="#tt"/></svg></a><a href="#" aria-label="Facebook" title="Facebook (agregar usuario)"><svg class="ico" viewBox="0 0 24 24"><use href="#fb"/></svg></a></div>
+      </div>
+      <form class="box reveal form" id="cform">
+        <h3 class="full" style="font-size:26px">Enviá tu consulta</h3>
+        <div><label for="cNom">Nombre</label><input id="cNom" placeholder="Ingresá tu nombre" required></div>
+        <div><label for="cApe">Apellido</label><input id="cApe" placeholder="Ingresá tu apellido"></div>
+        <div><label for="cMail">Email</label><input id="cMail" type="email" placeholder="tu@email.com"></div>
+        <div><label for="cTel">Teléfono</label><input id="cTel" type="tel" placeholder="11 1234-5678"></div>
+        <div class="full"><label for="cMsg">Consulta</label><textarea id="cMsg" placeholder="Contanos qué estás buscando" required></textarea></div>
+        <div class="full" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-wa" type="submit"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Enviar por WhatsApp</button><button class="btn btn-line" type="button" id="cMailBtn"><svg class="ico" viewBox="0 0 24 24"><use href="#ml"/></svg>Enviar por email</button></div>
+      </form>
+    </div>
+    <h3 class="reveal" style="font-size:30px;margin-top:56px">Dónde nos encontramos</h3>
+    <div class="map reveal"><iframe loading="lazy" title="Ubicación de Rafael Sesto" src="https://maps.google.com/maps?q=-34.4831778,-58.4898752&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="https://sistema.som.com.ar/img/logos/RSE.gif" alt="Rafael Sesto">
+    <span>© <span id="yr">2026</span> <b>Rafael Sesto</b> · Emprendimientos e inversiones · Servicios inmobiliarios<br>Av. del Libertador 13925 Dto. L.22, Martínez · Propiedades publicadas en SOM, Servicio de Ofertas Múltiples</span>
+    <span>Demo diseñada por <b>[Tu nombre]</b></span>
+  </div>
+</footer>
+
+<style>
+.modal{position:fixed;inset:0;z-index:120;background:rgba(8,24,63,.6);backdrop-filter:blur(6px);display:none;overflow-y:auto;padding:24px 16px}
+.modal.open{display:block;animation:fi .3s}
+@keyframes fi{from{opacity:0}}
+.mb{max-width:1160px;margin:0 auto;background:#fff;border-radius:24px;overflow:hidden;position:relative}
+.close{position:absolute;top:14px;right:14px;z-index:5;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 20px -6px rgba(0,0,0,.4);font-size:22px;cursor:pointer;color:var(--ink)}
+.gal{position:relative;background:#0b1530}
+.gs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/9;max-height:620px}
+.gs::-webkit-scrollbar{display:none}
+.gs div{flex:0 0 100%;scroll-snap-align:start;display:grid;place-items:center}
+.gs img{width:100%;height:100%;object-fit:contain}
+.ga{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:22px;cursor:pointer;color:var(--ink)}
+.ga.p{left:14px}.ga.n{right:14px}
+.gc{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px}
+.th{display:flex;gap:6px;overflow-x:auto;padding:8px;background:#0b1530;scrollbar-width:thin}
+.th img{width:84px;height:60px;object-fit:cover;border-radius:6px;opacity:.5;cursor:pointer;flex:none;border:2px solid transparent}
+.th img.on{opacity:1;border-color:#fff}
+.mc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:34px;padding:30px}
+@media(max-width:900px){.mc{grid-template-columns:minmax(0,1fr);padding:20px}}
+.mc h2{font-size:clamp(28px,3.4vw,40px)}
+.mloc{color:var(--muted);font-weight:600;margin-bottom:18px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0 26px}
+.kv div{background:var(--ice);border-radius:14px;padding:12px 14px}
+.kv small{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.kv b{font-size:17px}
+.mc h4{font-family:"DM Serif Display";font-weight:400;font-size:24px;margin:22px 0 10px}
+.desc{white-space:pre-line;color:#2c3a52;font-size:15.5px}
+.fl{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px 20px}
+.fl li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.fl li span{color:var(--muted)}
+.fl li b{text-align:right}
+.side{position:sticky;top:20px;align-self:start;border:1px solid var(--line);border-radius:20px;padding:24px}
+.side .op2{font-size:13px;font-weight:800;color:var(--red)}
+.side .pr{font-family:"DM Serif Display";font-size:40px;color:var(--navy);line-height:1.05;margin:4px 0 6px}
+.side .res{display:inline-block;background:#fde8ea;color:var(--red);font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:99px;margin-bottom:6px}
+.side .cd{font-size:13px;color:var(--muted);margin-bottom:16px}
+.side .btn{width:100%;margin-bottom:10px}
+.side .ag{display:flex;gap:12px;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px}
+.side .ag img{height:40px;width:auto;border-radius:4px}
+.mmap{height:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.mmap iframe{width:100%;height:100%;border:0}
+.share{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Ficha de la propiedad"><div class="mb" id="mb"></div></div>
+
+<a class="fab" data-wa="Hola Rafael! Quiero que se contacten conmigo." href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script>
+{
+  const WA="5491140839300", MAIL="rafaelsesto1313@icloud.com";
+  const $=id=>document.getElementById(id);
+  const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  const MED=id=>`https://sistema.som.com.ar/imagenes/mediano/${id}.jpg`, BIG=id=>`https://apmovil.som.com.ar/Imagenes/Grande/${id}.jpg`;
+  let tT; function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("show"); clearTimeout(tT); tT=setTimeout(()=>x.classList.remove("show"),2600); }
+  const tc=s=>s.toLowerCase().replace(/(^|[\s(-])\S/g,m=>m.toUpperCase());
+
+  /* Normalizar datos */
+  const RAW=window.RS_PROPS||[];
+  const P=RAW.map((p,i)=>{
+    const m=(p.precio||"").match(/^(\S+)\s+(U\$S|\$)\s*([\d.,]+)/)||[];
+    const op=m[1]||(/Alquiler/.test(p.t)?"Alquiler":"Venta"), cur=m[2]||"", amt=+(m[3]||"0").replace(/,/g,"");
+    const [cat,sub]=(p.tipo||"").split(/,\s*/);
+    const dir=p.dir||[]; const loc=dir[dir.length-1]||""; const addr=dir.slice(0,-1);
+    const locParts=loc.split(","); const zona=tc((locParts[locParts.length-1]||"").trim()).replace("C.a.b.a.","C.A.B.A.");
+    const barrio=locParts.length>1?locParts[0].trim():"";
+    const F={}; (p.feats||[]).forEach(f=>{ const k=f.indexOf(":"); if(k>0){ const key=f.slice(0,k).trim(), v=f.slice(k+1).trim(); F[key]=F[key]?F[key]+" · "+v:v; } });
+    const cub=parseFloat(p.cub)||0, tot=parseFloat(p.tot)||0;
+    return {...p,i,op,cur,amt,cat:cat||"",sub:sub||"",addr,loc:loc.replace("CIUDAD AUTONOMA BUENOS AIRES","C.A.B.A."),zona,barrio,F,cub,tot};
+  });
+  const fmt=p=>`${p.cur} ${p.amt.toLocaleString("es-AR")}`;
+  const supTxt=p=>p.cub?`${p.cub.toLocaleString("es-AR")} m² cub.`:(p.tot?`${p.tot.toLocaleString("es-AR")} m² tot.`:"");
+  const dorm=p=>p.F["Cantidad de dormitorios"]||((p.sub.match(/(\d+)\s*dorm/)||[])[1])||"";
+  const amb=p=>((p.sub.match(/(\d+)\s*amb/)||[])[1])||"";
+  const SING={Casas:"Casa",Departamentos:"Departamento",Terrenos:"Terreno",Locales:"Local",Oficinas:"Oficina",Cocheras:"Cochera",Galpones:"Galpón"};
+  const title=p=>{ const s1=SING[p.cat]||p.cat, sb=p.sub||""; if(!sb||sb.toLowerCase()===s1.toLowerCase()) return s1; return s1+" "+(/^\d/.test(sb)?sb:sb.charAt(0).toLowerCase()+sb.slice(1)); };
+  const card=p=>`<a class="card" href="#p-${esc(p.id)}" data-id="${esc(p.id)}"><div class="ph"><img loading="lazy" src="${MED(esc(p.img[0]||""))}" alt="${esc(title(p))}"><span class="badge">${esc(p.op)}</span>${p.res?'<span class="badge" style="left:auto;right:12px;background:var(--red);color:#fff">Reservada</span>':""}<span class="nimg">${p.img.length} fotos</span></div><div class="bd"><span class="pr">${esc(fmt(p))}</span><span class="tp">${esc(title(p))}</span><span class="ad">${esc(p.addr[0]||p.barrio||p.zona)}${p.addr[0]?" · ":""}${p.addr[0]?esc(p.zona):""}</span><div class="mt">${[supTxt(p),amb(p)?amb(p)+" amb.":"",dorm(p)?dorm(p)+" dorm.":"",p.F["Cantidad de baños"]?p.F["Cantidad de baños"]+" baños":"",p.cod].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</div></div></a>`;
+
+  /* Hero: slider, buscador y números */
+  const sl=[...document.querySelectorAll("#slides img")], dts=[...document.querySelectorAll("#dots button")]; let si=0, sT;
+  function slide(i){ si=i; sl.forEach((x,k)=>x.classList.toggle("on",k===i)); dts.forEach((x,k)=>x.classList.toggle("on",k===i)); }
+  dts.forEach((d,k)=>d.onclick=()=>{ clearInterval(sT); slide(k); });
+  if(!RM) sT=setInterval(()=>slide((si+1)%sl.length),6000);
+  const nV=P.filter(p=>p.op==="Venta").length, nA=P.filter(p=>p.op==="Alquiler").length, zonas=[...new Set(P.map(p=>p.zona))];
+  $("stats").innerHTML=`<div><b>${nV}</b><span>propiedades en venta</span></div><div><b>${nA}</b><span>en alquiler</span></div><div><b>${zonas.length}</b><span>zonas: ${esc(zonas.slice(0,4).join(", "))}${zonas.length>4?"…":""}</span></div>`;
+  let sOp="Venta";
+  function fillSearch(){
+    const L=P.filter(p=>p.op===sOp);
+    $("sTipo").innerHTML=`<option value="">Todos</option>`+[...new Set(L.map(p=>p.cat))].sort().map(c=>`<option>${esc(c)}</option>`).join("");
+    $("sZona").innerHTML=`<option value="">Todas</option>`+[...new Set(L.map(p=>p.zona))].sort().map(c=>`<option>${esc(c)}</option>`).join("");
+    const steps=sOp==="Venta"?[50000,100000,200000,300000,500000]:[500000,1000000,1500000];
+    $("sMax").innerHTML=`<option value="">Sin límite</option>`+steps.map(v=>`<option value="${v}">${sOp==="Venta"?"U$S":"$"} ${v.toLocaleString("es-AR")}</option>`).join("");
+  }
+  $("sOp").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; sOp=b.dataset.v; [...$("sOp").children].forEach(x=>x.classList.toggle("on",x===b)); fillSearch(); });
+  $("search").addEventListener("submit",e=>{ e.preventDefault(); st.op=sOp; st.tipo=$("sTipo").value; st.zona=$("sZona").value; st.max=+$("sMax").value||0; st.q=""; $("fQ").value=""; renderTabs(); renderFilters(); renderGrid(); $("propiedades").scrollIntoView({behavior:RM?"auto":"smooth"}); });
+  fillSearch();
+
+  /* Destacadas (las mismas que la web actual) */
+  const FEAT=["413861","413859","346776","296920"].map(id=>P.find(p=>p.id===id)).filter(Boolean);
+  $("fgrid").innerHTML=FEAT.map((p,i)=>`<a class="fc" href="#p-${esc(p.id)}"><img loading="lazy" src="${(i?MED:BIG)(esc(p.img[0]||""))}" alt="${esc(title(p))}"><span class="tagr">Destacada</span><div class="in"><div class="pr">${esc(fmt(p))}</div><div class="tp">${esc(title(p))}</div><div class="lc">${esc(p.loc)}</div></div></a>`).join("");
+
+  /* Listado con filtros */
+  const st={op:"Venta",tipo:"",zona:"",orden:"rec",q:"",max:0};
+  function renderTabs(){ $("tabs").innerHTML=["Venta","Alquiler"].map(o=>`<button class="tab ${st.op===o?"on":""}" data-o="${o}">${o==="Venta"?"En venta":"En alquiler"}<small>${o==="Venta"?nV:nA}</small></button>`).join(""); }
+  function renderFilters(){
+    const L=P.filter(p=>p.op===st.op);
+    const ts=[...new Set(L.map(p=>p.cat))].sort(), zs=[...new Set(L.map(p=>p.zona))].sort();
+    if(!ts.includes(st.tipo)) st.tipo=""; if(!zs.includes(st.zona)) st.zona="";
+    $("fTipo").innerHTML=`<option value="">Todos los tipos</option>`+ts.map(c=>`<option ${c===st.tipo?"selected":""}>${esc(c)}</option>`).join("");
+    $("fZona").innerHTML=`<option value="">Todas las zonas</option>`+zs.map(c=>`<option ${c===st.zona?"selected":""}>${esc(c)}</option>`).join("");
+    $("fOrden").value=st.orden;
+  }
+  function renderGrid(){
+    const q=st.q.trim().toLowerCase();
+    let L=P.filter(p=>p.op===st.op&&(!st.tipo||p.cat===st.tipo)&&(!st.zona||p.zona===st.zona)&&(!st.max||p.amt<=st.max)&&(!q||[p.t,p.tipo,p.dir.join(" "),p.cod,p.desc].join(" ").toLowerCase().includes(q)));
+    if(st.orden==="asc") L.sort((a,b)=>a.amt-b.amt); else if(st.orden==="desc") L.sort((a,b)=>b.amt-a.amt); else L.sort((a,b)=>a.i-b.i);
+    $("count").textContent=`${L.length} ${L.length===1?"propiedad":"propiedades"}${st.max?` · hasta ${st.op==="Venta"?"U$S":"$"} ${st.max.toLocaleString("es-AR")}`:""}`;
+    $("grid").innerHTML=L.length?L.map(card).join(""):`<div class="empty"><b>No encontramos propiedades con esos filtros.</b><br>Probá con otra zona o tipo, o <a href="#" data-wa="Hola! Estoy buscando una propiedad y no encontré lo que necesito en la web.">contanos qué buscás por WhatsApp</a>.</div>`;
+    bindWa($("grid"));
+  }
+  $("tabs").addEventListener("click",e=>{ const b=e.target.closest(".tab"); if(!b) return; st.op=b.dataset.o; st.max=0; renderTabs(); renderFilters(); renderGrid(); });
+  $("fTipo").onchange=e=>{ st.tipo=e.target.value; renderGrid(); };
+  $("fZona").onchange=e=>{ st.zona=e.target.value; renderGrid(); };
+  $("fOrden").onchange=e=>{ st.orden=e.target.value; renderGrid(); };
+  $("fQ").oninput=e=>{ st.q=e.target.value; renderGrid(); };
+  renderTabs(); renderFilters(); renderGrid();
+
+  /* Ficha */
+  let gi=0;
+  function openFicha(p){
+    const F=p.F, imgs=p.img.length?p.img:[];
+    const kv=[["Sup. cubierta",p.cub?`${p.cub.toLocaleString("es-AR")} m²`:""],["Sup. total",p.tot?`${p.tot.toLocaleString("es-AR")} m²`:""],["Ambientes",amb(p)],["Dormitorios",dorm(p)],["Baños",F["Cantidad de baños"]||""],["Cocheras",F["Cocheras"]||""],["Antigüedad",F["Antigüedad"]?F["Antigüedad"]+" años":""],["Expensas",F["Expensas"]?"$ "+(+F["Expensas"].replace(/\D/g,"")).toLocaleString("es-AR"):""]].filter(x=>x[1]);
+    const msg=`Hola Rafael! Me interesa la propiedad ${p.cod} (${title(p)}, ${p.loc}) publicada a ${fmt(p)}. ¿Me pasás más información?`;
+    $("mb").innerHTML=`<button class="close" id="mClose" aria-label="Cerrar">×</button>
+      <div class="gal"><div class="gs" id="gs">${imgs.map((id,k)=>`<div><img ${k>1?'loading="lazy"':""} src="${BIG(esc(id))}" alt="Foto ${k+1}"></div>`).join("")}</div>
+      ${imgs.length>1?'<button class="ga p" id="gp" aria-label="Anterior">‹</button><button class="ga n" id="gn" aria-label="Siguiente">›</button>':""}<span class="gc" id="gcnt">1 / ${imgs.length}</span></div>
+      ${imgs.length>1?`<div class="th" id="th">${imgs.map((id,k)=>`<img src="${MED(esc(id))}" data-k="${k}" class="${k?"":"on"}" alt="">`).join("")}</div>`:""}
+      <div class="mc"><div>
+        <h2>${esc(p.cat)} en ${esc(p.op.toLowerCase())}, ${esc(p.loc)}</h2>
+        <p class="mloc">${esc([...p.addr,p.loc].join(" · "))}</p>
+        <div class="kv">${kv.map(x=>`<div><small>${esc(x[0])}</small><b>${esc(x[1])}</b></div>`).join("")}</div>
+        ${p.desc?`<h4>Información destacable</h4><div class="desc">${esc(p.desc.replace(/^\s*-\s*/gm,""))}</div>`:""}
+        ${p.feats&&p.feats.length?`<h4>Características generales</h4><ul class="fl">${p.feats.map(f=>{const k=f.indexOf(":");return `<li><span>${esc(f.slice(0,k))}</span><b>${esc(f.slice(k+1).trim())}</b></li>`}).join("")}</ul>`:""}
+        ${p.ll?`<h4>Ubicación</h4><div class="mmap"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=${p.ll[0]},${p.ll[1]}&z=15&output=embed"></iframe></div>`:""}
+      </div>
+      <aside class="side">
+        <div class="op2">${esc(p.cat)} · ${esc(p.sub)}</div>
+        <div class="pr">${esc(p.op)} ${esc(fmt(p))}</div>
+        ${p.res?'<span class="res">Oferta reservada</span>':""}
+        <div class="cd">Código: <b>${esc(p.cod)}</b></div>
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(msg)}"><svg class="ico" viewBox="0 0 24 24"><use href="#wa"/></svg>Consultar por WhatsApp</a>
+        <a class="btn btn-navy" href="tel:+5491140839300"><svg class="ico" viewBox="0 0 24 24"><use href="#ph"/></svg>Llamar</a>
+        <a class="btn btn-line" href="mailto:${MAIL}?subject=${encodeURIComponent("Consulta por "+p.cod)}&body=${encodeURIComponent(msg)}"><svg class="ico" viewBox="0 0 24 24"><use href="#ml"/></svg>Consultar por email</a>
+        <div class="share"><button class="btn btn-line btn-sm" id="shr" style="width:auto">Copiar link</button><a class="btn btn-line btn-sm" style="width:auto" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(title(p)+" en "+p.loc+" · "+fmt(p)+" "+location.href.split("#")[0]+"#p-"+p.id)}">Compartir</a></div>
+        <div class="ag"><img src="https://sistema.som.com.ar/img/logos/RSE.gif" alt="Rafael Sesto"><div><b>RAFAEL SESTO</b><br>(54-11) 15-4083-9300<br>${MAIL}</div></div>
+      </aside></div>`;
+    $("modal").classList.add("open"); document.body.style.overflow="hidden"; $("modal").scrollTop=0; gi=0;
+    const gs=$("gs");
+    const go=k=>{ k=(k+imgs.length)%imgs.length; gs.scrollTo({left:k*gs.clientWidth,behavior:RM?"auto":"smooth"}); };
+    gs.addEventListener("scroll",()=>{ const k=Math.round(gs.scrollLeft/Math.max(1,gs.clientWidth)); if(k!==gi){ gi=k; $("gcnt").textContent=`${k+1} / ${imgs.length}`; const th=$("th"); if(th){ [...th.children].forEach((t,j)=>t.classList.toggle("on",j===k)); th.children[k]&&th.children[k].scrollIntoView({block:"nearest",inline:"center"}); } } },{passive:true});
+    if($("gp")){ $("gp").onclick=()=>go(gi-1); $("gn").onclick=()=>go(gi+1); }
+    if($("th")) $("th").onclick=e=>{ const t=e.target.closest("img"); if(t) go(+t.dataset.k); };
+    $("mClose").onclick=closeFicha;
+    $("shr").onclick=async()=>{ try{ await navigator.clipboard.writeText(location.href.split("#")[0]+"#p-"+p.id); toast("Link copiado ✔"); }catch(e){ toast("Copiá el link desde la barra del navegador"); } };
+    window.__go=go;
+  }
+  function closeFicha(){ $("modal").classList.remove("open"); document.body.style.overflow=""; if(/^#p-/.test(location.hash)) history.replaceState(null,"",location.pathname+"#propiedades"); }
+  $("modal").addEventListener("click",e=>{ if(e.target===$("modal")) closeFicha(); });
+  addEventListener("keydown",e=>{ if(!$("modal").classList.contains("open")) return; if(e.key==="Escape") closeFicha(); if(e.key==="ArrowRight"&&window.__go) window.__go(gi+1); if(e.key==="ArrowLeft"&&window.__go) window.__go(gi-1); });
+  function route(){
+    const h=location.hash;
+    const m=h.match(/^#p-(\d+)/);
+    if(m){ const p=P.find(x=>x.id===m[1]); if(p) openFicha(p); return; }
+    if($("modal").classList.contains("open")) closeFicha();
+    if(h==="#venta"||h==="#alquiler"){ st.op=h==="#venta"?"Venta":"Alquiler"; st.max=0; renderTabs(); renderFilters(); renderGrid(); }
+    document.querySelectorAll(".menu a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")===h));
+  }
+  addEventListener("hashchange",route); route();
+
+  /* Contacto */
+  function bindWa(root){ root.querySelectorAll("[data-wa]").forEach(a=>{ a.href=waLink(a.dataset.wa); a.target="_blank"; a.rel="noopener"; }); }
+  bindWa(document);
+  document.querySelectorAll("[data-msg]").forEach(a=>a.addEventListener("click",()=>{ $("cMsg").value=a.dataset.msg; setTimeout(()=>$("cNom").focus(),600); }));
+  const cText=()=>`Hola Rafael! Soy ${$("cNom").value.trim()} ${$("cApe").value.trim()}.\n\n${$("cMsg").value.trim()}\n\n${$("cMail").value.trim()?"Email: "+$("cMail").value.trim()+"\n":""}${$("cTel").value.trim()?"Teléfono: "+$("cTel").value.trim():""}`;
+  const valid=()=>{ if(!$("cNom").value.trim()||!$("cMsg").value.trim()){ toast("Completá tu nombre y tu consulta ✍️"); return false; } return true; };
+  $("cform").addEventListener("submit",e=>{ e.preventDefault(); if(!valid()) return; const a=document.createElement("a"); a.href=waLink(cText()); a.target="_blank"; a.rel="noopener"; a.click(); toast("Abriendo WhatsApp…"); });
+  $("cMailBtn").onclick=()=>{ if(!valid()) return; location.href=`mailto:${MAIL}?subject=${encodeURIComponent("Consulta desde la web")}&body=${encodeURIComponent(cText())}`; };
+
+  /* Menú, scroll y animaciones */
+  $("burger").onclick=()=>$("menu").classList.toggle("open");
+  $("menu").addEventListener("click",e=>{ if(e.target.closest("a")) $("menu").classList.remove("open"); });
+  addEventListener("scroll",()=>$("nav").classList.toggle("sh",scrollY>10),{passive:true});
+  $("yr").textContent=new Date().getFullYear();
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.08});
+  document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
+}
+</script>
+</body>
+</html>
