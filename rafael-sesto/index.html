@@ -92,7 +92,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .slides{position:absolute;inset:0}
 .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 7s ease}
 .slides img.on{opacity:1;transform:scale(1)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,63,.25) 0%,rgba(8,24,63,.35) 40%,rgba(8,24,63,.92) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,63,.45) 0%,rgba(8,24,63,.55) 45%,rgba(8,24,63,.94) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:44px}
 .hero h1{font-size:clamp(44px,6.6vw,84px);max-width:12em;margin-bottom:16px}
 .hero h1 em{font-style:italic;color:#ffd3d6}
@@ -292,7 +292,7 @@ footer b{color:#fff}
 .fab:hover{transform:scale(1.07)}
 .fab svg{width:33px;height:33px;fill:#fff}
 </style>
-<div class="memb"><div class="wrap"><h3>Membresías</h3><img src="https://www.som.com.ar/wp-content/uploads/2017/10/Logo-SOM-300x110.png" alt="SOM · Servicio de Ofertas Múltiples" title="SOM"><img src="https://topinmobiliario.com/images/logochico.png" alt="Top Inmobiliario" title="Top Inmobiliario"></div></div>
+<div class="memb"><div class="wrap"><h3>Membresías</h3><img src="https://www.som.com.ar/wp-content/uploads/2017/10/Logo-SOM-300x110.png" alt="SOM · Servicio de Ofertas Múltiples" title="SOM" onerror="this.outerHTML='<b style=&quot;font-size:22px;color:var(--navy)&quot;>SOM · Servicio de Ofertas Múltiples</b>'"><img src="https://topinmobiliario.com/images/logochico.png" alt="Top Inmobiliario" title="Top Inmobiliario"></div></div>
 
 <section id="contacto">
   <div class="wrap">
@@ -466,7 +466,7 @@ footer b{color:#fff}
   let gi=0;
   function openFicha(p){
     const F=p.F, imgs=p.img.length?p.img:[];
-    const kv=[["Sup. cubierta",p.cub?`${p.cub.toLocaleString("es-AR")} m²`:""],["Sup. total",p.tot?`${p.tot.toLocaleString("es-AR")} m²`:""],["Ambientes",amb(p)],["Dormitorios",dorm(p)],["Baños",F["Cantidad de baños"]||""],["Cocheras",F["Cocheras"]||""],["Antigüedad",F["Antigüedad"]?F["Antigüedad"]+" años":""],["Expensas",F["Expensas"]?"$ "+(+F["Expensas"].replace(/\D/g,"")).toLocaleString("es-AR"):""]].filter(x=>x[1]);
+    const kv=[["Sup. cubierta",p.cub?`${p.cub.toLocaleString("es-AR")} m²`:""],["Sup. total",p.tot?`${p.tot.toLocaleString("es-AR")} m²`:""],["Ambientes",amb(p)],["Dormitorios",dorm(p)],["Baños",F["Cantidad de baños"]||""],["Cocheras",(F["Cocheras"]||"").split(" · ")[0]],["Antigüedad",F["Antigüedad"]?F["Antigüedad"]+" años":""],["Expensas",F["Expensas"]?"$ "+(+F["Expensas"].replace(/\D/g,"")).toLocaleString("es-AR"):""]].filter(x=>x[1]);
     const msg=`Hola Rafael! Me interesa la propiedad ${p.cod} (${title(p)}, ${p.loc}) publicada a ${fmt(p)}. ¿Me pasás más información?`;
     $("mb").innerHTML=`<button class="close" id="mClose" aria-label="Cerrar">×</button>
       <div class="gal"><div class="gs" id="gs">${imgs.map((id,k)=>`<div><img ${k>1?'loading="lazy"':""} src="${BIG(esc(id))}" alt="Foto ${k+1}"></div>`).join("")}</div>
