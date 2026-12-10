@@ -53,7 +53,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(251,249,246,.9);backdrop
 .slides,.slides div{position:absolute;inset:0}
 .slides div{background-size:cover;background-position:center;opacity:0;transform:scale(1.12);transition:opacity 1.6s ease,transform 9s linear}
 .slides div.on{opacity:1;transform:scale(1)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,15,15,.55) 0%,rgba(5,15,15,.15) 35%,rgba(5,15,15,.82) 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,15,15,.55) 0%,rgba(5,15,15,.4) 38%,rgba(5,15,15,.82) 100%)}
 .hero .wrap{position:relative;z-index:2;padding:80px 0 34px}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--gold)}
 .kicker:before{content:"";width:30px;height:1px;background:currentColor}
@@ -150,6 +150,7 @@ section{padding:100px 0}
 .pin{background:var(--teal);color:#fff;font-weight:800;font-size:12px;padding:5px 9px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 14px -6px rgba(0,0,0,.5);border:2px solid #fff;transform:translate(-50%,-50%);display:inline-block}
 .pin.v{background:var(--gold);color:#1b1408}
 .leaflet-div-icon{background:none!important;border:0!important}
+.leaflet-tile-pane{filter:grayscale(.55) sepia(.08)}
 .mpop{width:220px;font-family:Manrope,sans-serif;cursor:pointer}
 .mpop img{width:100%;height:120px;object-fit:cover;border-radius:10px}
 .mpop b{display:block;margin-top:8px;font-size:15px}
@@ -327,7 +328,7 @@ footer a:hover{color:#fff}
  section{padding:70px 0}
  .wrap{width:min(1240px,100% - 32px)}
  .top .soc{display:none}
- .nav{height:64px}.logo img{height:34px}
+ .nav{height:64px}.logo img{height:40px}
  .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
  .fbar{top:64px}
  .hero{min-height:auto}
@@ -683,7 +684,7 @@ let L0=null,mapObj=null,mLayer=null;
 function loadLeaflet(){if(L0)return L0;L0=new Promise((res,rej)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css";document.head.appendChild(c);const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js";s.onload=()=>res(window.L);s.onerror=rej;document.head.appendChild(s)});return L0}
 const short=x=>!x||!x.v?"Consultar":(x.c==="USD"?"U$S ":"$ ")+(x.v>=1e6?(x.v/1e6).toFixed(x.v%1e6?2:0).replace(".",",")+" M":x.v>=1e3?Math.round(x.v/1e3)+" mil":x.v);
 function drawMap(){loadLeaflet().then(L=>{
- if(!mapObj){mapObj=L.map("map",{scrollWheelZoom:false}).setView([-34.49,-58.5],12);L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{attribution:"© OpenStreetMap © CARTO",maxZoom:19}).addTo(mapObj)}
+ if(!mapObj){mapObj=L.map("map",{scrollWheelZoom:false}).setView([-34.49,-58.5],12);L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:19}).addTo(mapObj)}
  if(mLayer)mLayer.remove();mLayer=L.layerGroup().addTo(mapObj);const pts=[];
  RES.filter(p=>p.ll).forEach(p=>{const o=st.op==="Todas"?p.ops[0]:(priceOf(p,st.op)||p.ops[0]);const m=L.marker(p.ll,{icon:L.divIcon({className:"",html:`<span class="pin${p.v?" v":""}">${short(o)}</span>`})}).addTo(mLayer);
   m.bindPopup(`<div class="mpop" data-id="${p.id}"><img src="${img(p,p.g[0])}" alt=""><b>${fmtP(o)}</b>${esc(p.ti)} · ${esc(p.title)}<br><span style="color:#0c4f53;font-weight:700">Ver ficha →</span></div>`);pts.push(p.ll)});
@@ -713,7 +714,7 @@ function openM(html,hash){sheet.innerHTML='<button class="close" aria-label="Cer
 function closeM(){modal.classList.remove("open");document.body.style.overflow="";if(/^#(p|d)-/.test(location.hash))history.pushState(null,"",location.pathname+location.search)}
 function share(){const u=location.href;if(navigator.share){navigator.share({title:document.title,url:u}).catch(()=>{})}else{try{navigator.clipboard.writeText(u);toast("Link copiado")}catch(e){toast(u)}}}
 let fmap=null;
-function miniMap(ll){loadLeaflet().then(L=>{const el=$("fmap");if(!el)return;if(fmap){fmap.remove();fmap=null}fmap=L.map(el,{scrollWheelZoom:false,zoomControl:false}).setView(ll,15);L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",{maxZoom:19}).addTo(fmap);L.circle(ll,{radius:120,color:"#0c4f53",fillOpacity:.15}).addTo(fmap)}).catch(()=>{})}
+function miniMap(ll){loadLeaflet().then(L=>{const el=$("fmap");if(!el)return;if(fmap){fmap.remove();fmap=null}fmap=L.map(el,{scrollWheelZoom:false,zoomControl:false}).setView(ll,15);L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap",maxZoom:19}).addTo(fmap);L.circle(ll,{radius:120,color:"#0c4f53",fillOpacity:.15}).addTo(fmap)}).catch(()=>{})}
 function openP(id){
  const p=P.find(x=>x.id===id);if(!p)return;const o=p.ops[0];
  const kv=[["Superficie total",p.tc?nf(p.tc)+" m²":""],["Cubierta",p.sc?nf(p.sc)+" m²":""],["Terreno",p.te?nf(p.te)+(p.ti==="Campo"?" ha":" m²"):""],["Ambientes",p.am||""],["Dormitorios",p.dm||""],["Baños",p.ba||""],["Cocheras",p.co||""],["Antigüedad",p.ag?(p.ag==="0"?"A estrenar":p.ag+" años"):""],["Expensas",p.ex||""]].filter(x=>x[1]);
