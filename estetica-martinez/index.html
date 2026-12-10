@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estética Martínez · Sede Olivos | Medicina estética, faciales y depilación láser</title>
+<meta name="description" content="Estética Martínez Sede Olivos. Av. Maipú 2285. Evaluación médica, faciales, rellenos, HIFU, drenaje y depilación láser. 4,9 estrellas en Google. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FAF6F1;--sand:#F1E7DD;--nude:#E6D2C4;--rose:#B5826F;--rosed:#8E5F4F;--ink:#2A2120;--mute:#77675F;--sage:#8E9C88;--line:#E4D6CB;--wa:#25D366;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.serif{font-family:"Bodoni Moda",Georgia,serif;font-weight:400}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--ink);color:#F3E6DC;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:40;background:rgba(250,246,241,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.sc{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo .serif{font-size:23px;letter-spacing:.01em}
+.logo small{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose);margin-top:5px;font-weight:600}
+.links{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 22px;font-weight:600;font-size:14.5px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px -10px rgba(37,211,102,.7)}
+.btn-wa:hover{box-shadow:0 12px 26px -10px rgba(37,211,102,.9)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-ghost{border:1px solid var(--ink)}
+.btn-sm{padding:10px 16px;font-size:13.5px}
+.hero{position:relative;padding:34px 0 40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:46px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--rose)}
+h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:clamp(38px,6.2vw,66px);line-height:1.04;letter-spacing:-.015em;margin:18px 0 18px}
+h1 em{color:var(--rose)}
+.lead{font-size:17px;color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:13.5px;color:var(--mute)}
+.stars{color:#D9A441;letter-spacing:2px;font-size:15px}
+.proof b{color:var(--ink);font-size:15px}
+.status{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:#bbb}
+.dot.on{background:#3BB273;box-shadow:0 0 0 4px rgba(59,178,115,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(59,178,115,.05)}}
+.hero-media{position:relative}
+.hero-img{border-radius:220px 220px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--nude)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.float{position:absolute;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px -20px rgba(42,33,32,.35);font-size:13px;max-width:230px}
+.float.f1{left:-26px;bottom:60px}
+.float.f2{right:-14px;top:70px}
+.float b{display:block;font-size:14px;margin-bottom:2px}
+.float .mono{width:34px;height:34px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:"Bodoni Moda",serif;color:var(--rosed);float:left;margin-right:10px}
+.strip{background:var(--sand);border-block:1px solid var(--line)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:22px 0}
+.strip li{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--mute)}
+.strip li b{display:block;color:var(--ink);font-size:14.5px}
+.ico{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;color:var(--rose)}
+.ico svg{width:19px;height:19px}
+section{padding:84px 0}
+.head{max-width:640px;margin-bottom:38px}
+h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-size:clamp(31px,4.4vw,46px);line-height:1.1;letter-spacing:-.01em;margin:12px 0 12px}
+h2 em{color:var(--rose)}
+.sub{color:var(--mute);font-size:16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:26px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;color:var(--mute);transition:all .2s}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;animation:fadeUp .5s both}
+.tcard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(42,33,32,.45)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tcard .ph{aspect-ratio:16/11;overflow:hidden;background:var(--nude);position:relative}
+.tcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tcard:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);border-radius:999px;font-size:11.5px;font-weight:700;padding:5px 10px;color:var(--rosed);letter-spacing:.02em}
+.tcard .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tcard h3{font-family:"Bodoni Moda",serif;font-weight:500;font-size:22px;line-height:1.15}
+.tcard p{font-size:14px;color:var(--mute)}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{font-size:12px;background:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--mute)}
+.quote{font-size:13px;font-style:italic;color:var(--rosed);border-left:2px solid var(--nude);padding-left:10px}
+.tcard .add{margin-top:auto;align-self:flex-start;font-size:13.5px;font-weight:700;color:var(--ink);display:inline-flex;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--ink)}
+.tcard .add.in{color:var(--sage);border-color:var(--sage)}
+.note{font-size:12.5px;color:var(--mute);margin-top:22px}
+.visit{background:var(--ink);color:#F4EAE2}
+.visit h2 em{color:#E3B9A6}
+.visit .sub{color:#C9B8AD}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s}
+.step{border-top:1px solid rgba(255,255,255,.18);padding-top:22px;counter-increment:s}
+.step:before{content:"0" counter(s);font-family:"Bodoni Moda",serif;font-size:40px;color:#E3B9A6;display:block;line-height:1;margin-bottom:14px}
+.step b{display:block;font-size:17px;margin-bottom:6px;color:#fff}
+.step p{font-size:14px;color:#C9B8AD}
+.builder{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.q{margin-bottom:24px}
+.q>label,.q>.lb{display:block;font-weight:700;font-size:14px;margin-bottom:10px}
+.q>.lb span{font-weight:500;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:13.5px;background:var(--ivory);transition:all .2s;color:var(--ink)}
+.chip:hover{border-color:var(--rose)}
+.chip.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.chip[disabled]{opacity:.35;cursor:not-allowed}
+.days{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.day{border:1px solid var(--line);border-radius:14px;padding:9px 4px;text-align:center;background:var(--ivory);font-size:12px;color:var(--mute);transition:all .2s}
+.day b{display:block;font-size:19px;color:var(--ink);font-family:"Bodoni Moda",serif;font-weight:500}
+.day.on{background:var(--ink);border-color:var(--ink);color:#d9c9be}
+.day.on b{color:#fff}
+input[type=text]{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
+input[type=text]:focus{outline:2px solid var(--nude);border-color:var(--rose)}
+.summary{position:sticky;top:86px;background:var(--sand);border:1px solid var(--line);border-radius:24px;padding:26px}
+.summary h3{font-family:"Bodoni Moda",serif;font-weight:400;font-size:26px;margin-bottom:4px}
+.sline{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.sline span:first-child{color:var(--mute)}
+.sline span:last-child{text-align:right;font-weight:600}
+.preview{background:#E7F7DC;border-radius:14px 14px 14px 4px;padding:13px 14px;font-size:13.5px;margin:18px 0;white-space:pre-line;color:#1f2d1a;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.summary .btn{width:100%}
+.tip{font-size:12.5px;color:var(--mute);margin-top:12px;text-align:center}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.slider{position:relative;aspect-ratio:1/1;border-radius:24px;overflow:hidden;user-select:none;background:var(--nude);touch-action:pan-y}
+.slider .lay{position:absolute;inset:0;display:grid;place-items:center;font-family:"Bodoni Moda",serif;font-size:22px}
+.slider .a{background:linear-gradient(135deg,#D9C2B4,#C8AB9B);color:#fff}
+.slider .b{background:linear-gradient(135deg,#F2E4DA,#E9D3C5);color:var(--rosed);clip-path:inset(0 0 0 50%)}
+.slider .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px)}
+.slider .knob{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(0,0,0,.35);font-size:15px;color:var(--ink)}
+.slider .lbl{position:absolute;bottom:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:rgba(255,255,255,.85);color:var(--ink);padding:5px 10px;border-radius:999px;font-family:Manrope,sans-serif;font-weight:700}
+.slider .lbl.l{left:14px}.slider .lbl.r{right:14px}
+.slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.ba ul{list-style:none;margin-top:20px;display:grid;gap:12px}
+.ba li{display:flex;gap:12px;font-size:15px;color:var(--mute)}
+.ba li:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rose);margin-top:9px;flex:none}
+.team-grp{margin-bottom:34px}
+.team-grp h4{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+.tgrid2{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 14px;text-align:center}
+.avatar{width:74px;height:74px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--sand),var(--nude));font-family:"Bodoni Moda",serif;font-size:26px;color:var(--rosed);position:relative}
+.avatar i{position:absolute;bottom:-4px;left:50%;transform:translateX(-50%);font-style:normal;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 7px;color:var(--mute);font-family:Manrope,sans-serif;font-weight:700}
+.person b{display:block;font-size:15px}
+.person span{font-size:12.5px;color:var(--mute)}
+.reviews{background:var(--sand)}
+.rv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.score{display:flex;align-items:center;gap:16px}
+.score .big{font-family:"Bodoni Moda",serif;font-size:64px;line-height:1}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px}
+.kw span b{color:var(--rose);margin-left:4px}
+.rv-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.rv{background:#fff;border-radius:var(--r);padding:22px;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
+.rv p{font-size:14.5px}
+.rv .who{display:flex;align-items:center;gap:10px;margin-top:auto;font-size:13px;color:var(--mute)}
+.rv .who b{color:var(--ink);display:block;font-size:14px}
+.rv .ini{width:36px;height:36px;border-radius:50%;background:var(--nude);display:grid;place-items:center;font-weight:700;color:var(--rosed)}
+.rv .src{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);font-weight:700}
+.reply{font-size:12.5px;color:var(--mute);background:var(--ivory);border-radius:10px;padding:9px 11px}
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--rose);transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mute);font-size:15px;margin-top:10px}
+.visitus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:30px}
+.hours{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.hours table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:14.5px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--rosed)}
+.hours tr.today td:first-child:after{content:" · hoy";font-size:12px;font-weight:700}
+.addr{font-size:15px;margin-bottom:6px}
+.addr b{display:block;font-family:"Bodoni Moda",serif;font-weight:500;font-size:22px}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--sand)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:saturate(.75) sepia(.12)}
+.row-btn{display:flex;flex-wrap:wrap;gap:10px}
+.sedes{font-size:13px;color:var(--mute);margin-top:16px}
+footer{background:var(--ink);color:#C9B8AD;padding:46px 0 96px;font-size:14px}
+.fgrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .serif{color:#fff;font-size:26px}
+footer a:hover{color:#fff}
+.credit{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px}
+.credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.45);opacity:0}}
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .3s;z-index:60;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+svg.i{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:980px){
+ .links{display:none}
+ .hero-grid,.builder,.ba,.visitus{grid-template-columns:minmax(0,1fr)}
+ .hero-media{max-width:460px;margin:0 auto;width:100%}
+ .tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tgrid2{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .summary{position:static}
+}
+@media (max-width:620px){
+ section{padding:62px 0}
+ .wrap{width:min(1120px,100% - 32px)}
+ .nav .btn span{display:none}
+ .nav .btn{padding:11px}
+ .hero{padding-top:22px}
+ .float.f1{left:-6px;bottom:24px}
+ .float.f2{right:-6px;top:24px}
+ .float{max-width:190px;padding:11px 12px;font-size:12px}
+ .tgrid{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .strip ul{grid-template-columns:minmax(0,1fr)}
+ .tgrid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .days{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .panel,.summary,.hours{padding:20px}
+ .cta .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Estética Martínez Sede Olivos</div>
+
+<header id="top">
+ <div class="wrap nav">
+  <a href="#top" class="logo" aria-label="Estética Martínez Olivos"><span class="serif">Estética Martínez</span><small>Sede Olivos</small></a>
+  <nav class="links"><a href="#tratamientos">Tratamientos</a><a href="#visita">Tu visita</a><a href="#turno">Turnos</a><a href="#equipo">Equipo</a><a href="#resenas">Reseñas</a><a href="#ubicacion">Ubicación</a></nav>
+  <a class="btn btn-wa btn-sm" data-wa="Hola! Quería hacer una consulta en Estética Martínez Olivos." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Medicina estética · Olivos</span>
+   <h1>Tu piel, en manos de un equipo que <em>te escucha</em>.</h1>
+   <p class="lead">Faciales, medicina estética, tratamientos corporales y depilación láser, con evaluación de la doctora y seguimiento después de cada sesión. Sobre Av. Maipú, en pleno Olivos.</p>
+   <div class="cta">
+    <a href="#turno" class="btn btn-dark">Armá tu consulta</a>
+    <a class="btn btn-wa" data-wa="Hola! Quería pedir un turno de evaluación en Estética Martínez Olivos." href="#"><svg><use href="#wa"/></svg>Turno por WhatsApp</a>
+   </div>
+   <div class="proof">
+    <span><span class="stars">★★★★★</span> <b>4,9</b> · 161 reseñas en Google</span>
+    <span class="status"><span class="dot" id="hdot"></span><span id="hstatus">Horario</span></span>
+   </div>
+  </div>
+  <div class="hero-media">
+   <div class="hero-img"><img src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=1000&q=70&auto=format&fit=crop" alt="Tratamiento facial en gabinete" fetchpriority="high"></div>
+   <div class="float f2"><b>☕ Café de bienvenida</b>Recepción con Joha y Sabri, siempre con un cafecito.</div>
+   <div class="float f1"><span class="mono">C</span><b>Seguimiento real</b>Te escribimos al día siguiente para saber cómo estás.</div>
+  </div>
+ </div>
+</section>
+
+<div class="strip">
+ <ul class="wrap">
+  <li><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v5.5L5.5 17a2.5 2.5 0 0 0 2.2 4h8.6a2.5 2.5 0 0 0 2.2-4L14 8.5V3"/></svg></span><span><b>Evaluación médica</b>Cada plan arranca con la doctora.</span></li>
+  <li><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Seguimiento</b>Mensaje post tratamiento.</span></li>
+  <li><span class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span><b>Formas de pago</b>Varias opciones y promos.</span></li>
+  <li><span class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg></span><span><b>Espacio amigable</b>Para todas las personas, LGBTQ+ friendly.</span></li>
+ </ul>
+</div>
+
+<section id="tratamientos">
+ <div class="wrap">
+  <div class="head reveal">
+   <span class="eyebrow">Tratamientos</span>
+   <h2>Lo que más eligen <em>nuestras pacientes</em></h2>
+   <p class="sub">Elegí una categoría y sumá a tu consulta lo que te interese. Te confirmamos por WhatsApp el plan y los valores vigentes.</p>
+  </div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="tgrid" id="tgrid"></div>
+  <p class="note">Todos los tratamientos médicos se indican luego de una evaluación personalizada. Los resultados varían según cada persona.</p>
+ </div>
+</section>
+
+<section class="visit" id="visita">
+ <div class="wrap">
+  <div class="head reveal">
+   <span class="eyebrow" style="color:#E3B9A6">Tu primera visita</span>
+   <h2>Así es venir a <em>Estética Martínez</em></h2>
+   <p class="sub">Lo que más destacan las reseñas no es solo el resultado: es cómo te sentís de principio a fin.</p>
+  </div>
+  <div class="steps">
+   <div class="step reveal"><b>Te recibimos</b><p>Recepción cálida, un café y cero apuro. Coordinamos tus turnos con flexibilidad.</p></div>
+   <div class="step reveal"><b>Evaluación</b><p>La doctora analiza tu piel o tu cuerpo, escucha lo que buscás y te explica cada opción.</p></div>
+   <div class="step reveal"><b>Plan a medida</b><p>Asesoría para armar tu plan, con distintas formas de pago y las promos del mes.</p></div>
+   <div class="step reveal"><b>Seguimiento</b><p>Al día siguiente te escribimos para ver cómo estás. Acompañamos todo el proceso.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="turno">
+ <div class="wrap">
+  <div class="head reveal">
+   <span class="eyebrow">Turnos online</span>
+   <h2>Armá tu consulta <em>en 1 minuto</em></h2>
+   <p class="sub">Elegí qué te gustaría trabajar y cuándo podés venir. Se arma el mensaje y lo enviás directo a recepción por WhatsApp.</p>
+  </div>
+  <div class="builder">
+   <div class="panel reveal">
+    <div class="q"><div class="lb">¿Qué te gustaría mejorar? <span>(podés elegir varias)</span></div><div class="chips" id="goals"></div></div>
+    <div class="q"><div class="lb">Tratamientos que te interesan <span>(opcional)</span></div><div class="chips" id="picked"></div></div>
+    <div class="q"><div class="lb">¿Con quién preferís atenderte?</div><div class="chips" id="pros"></div></div>
+    <div class="q"><div class="lb">Día</div><div class="days" id="days"></div></div>
+    <div class="q"><div class="lb">Franja horaria</div><div class="chips" id="slots"></div></div>
+    <div class="q" style="margin-bottom:0"><label for="nm">Tu nombre</label><input type="text" id="nm" placeholder="Ej: Lucía" autocomplete="given-name"></div>
+   </div>
+   <aside class="summary reveal">
+    <h3>Tu consulta</h3>
+    <p class="sub" style="font-size:14px">Recepción te confirma el turno por WhatsApp.</p>
+    <div style="margin-top:12px">
+     <div class="sline"><span>Objetivo</span><span id="sGoal">Elegí al menos uno</span></div>
+     <div class="sline"><span>Tratamientos</span><span id="sTr">A definir en la evaluación</span></div>
+     <div class="sline"><span>Profesional</span><span id="sPro">Indistinto</span></div>
+     <div class="sline"><span>Cuándo</span><span id="sWhen">Elegí día y franja</span></div>
+    </div>
+    <div class="preview" id="preview"></div>
+    <a class="btn btn-wa" id="send" href="#"><svg><use href="#wa"/></svg>Enviar por WhatsApp</a>
+    <p class="tip">Sin compromiso. Respondemos en el horario de atención.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section style="background:#fff;border-block:1px solid var(--line)">
+ <div class="wrap ba">
+  <div class="slider reveal" id="slider" aria-label="Formato de antes y después">
+   <div class="lay a">Antes</div>
+   <div class="lay b" id="sb">Después</div>
+   <div class="bar" id="sbar"></div><div class="knob" id="sknob">⇆</div>
+   <span class="lbl l">Antes</span><span class="lbl r">Después</span>
+   <input type="range" min="0" max="100" value="50" id="srange" aria-label="Mover comparador">
+  </div>
+  <div class="reveal">
+   <span class="eyebrow">Resultados</span>
+   <h2>Antes y después, <em>con tus propias fotos</em></h2>
+   <p class="sub">Un comparador deslizable para mostrar resultados reales de pacientes del centro (siempre con su consentimiento). Arrastrá la barra para probarlo.</p>
+   <ul>
+    <li>Ideal para HIFU, rellenos, limpiezas y depilación láser.</li>
+    <li>Cada caso con el tratamiento, la cantidad de sesiones y la profesional.</li>
+    <li>El centro sube y cambia las fotos cuando quiera.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="equipo">
+ <div class="wrap">
+  <div class="head reveal">
+   <span class="eyebrow">Equipo</span>
+   <h2>Las caras que <em>nombran las reseñas</em></h2>
+   <p class="sub">Médicas, esteticistas y un equipo de recepción que las pacientes mencionan una y otra vez.</p>
+  </div>
+  <div class="team-grp reveal"><h4>Médicas</h4><div class="tgrid2" id="tMed"></div></div>
+  <div class="team-grp reveal"><h4>Esteticistas y masajes</h4><div class="tgrid2" id="tEst"></div></div>
+  <div class="team-grp reveal" style="margin-bottom:0"><h4>Recepción y asesoría</h4><div class="tgrid2" id="tRec"></div></div>
+ </div>
+</section>
+
+<section class="reviews" id="resenas">
+ <div class="wrap">
+  <div class="rv-top reveal">
+   <div>
+    <span class="eyebrow">Reseñas</span>
+    <h2>Lo que dicen <em>en Google</em></h2>
+   </div>
+   <div class="score"><span class="big">4,9</span><div><span class="stars">★★★★★</span><br><span class="sub" style="font-size:14px">161 reseñas verificadas en Google Maps</span></div></div>
+  </div>
+  <div class="kw reveal"><span>“recepción”<b>22</b></span><span>“tratamiento”<b>22</b></span><span>“equipo”<b>11</b></span><span>“genias”<b>11</b></span><span>“feliz”<b>7</b></span><span>“piel”<b>6</b></span><span>“cómoda”<b>5</b></span></div>
+  <div class="rv-track" id="rvs"></div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap faq">
+  <div class="head reveal"><span class="eyebrow">Preguntas frecuentes</span><h2>Antes de <em>tu turno</em></h2></div>
+  <details><summary>¿Tengo que hacer una evaluación antes del tratamiento?</summary><p>Sí, para los tratamientos médicos (rellenos, bioestimuladores, HIFU) la doctora te evalúa primero y te explica las opciones. Para faciales o depilación podés reservar directamente.</p></details>
+  <details><summary>¿Qué formas de pago aceptan?</summary><p>Tenemos distintas formas de pago y promociones que cambian cada mes. Escribinos y te pasamos las vigentes.</p></details>
+  <details><summary>¿Cuántas sesiones de depilación láser necesito?</summary><p>Depende de la zona, el tipo de vello y la piel. En la primera sesión te explicamos el plan estimado y qué vas a sentir en cada paso.</p></details>
+  <details><summary>¿Atienden hombres?</summary><p>Sí. Es un espacio para todas las personas: faciales, depilación, masajes y medicina estética.</p></details>
+  <details><summary>¿Pueden corregir un relleno hecho en otro lugar?</summary><p>Se evalúa cada caso. Las doctoras pueden planificar una corrección gradual luego de la consulta.</p></details>
+ </div>
+</section>
+
+<section id="ubicacion" style="padding-top:20px">
+ <div class="wrap visitus">
+  <div class="hours reveal">
+   <span class="eyebrow">Visitanos</span>
+   <p class="addr" style="margin-top:14px"><b>Av. Maipú 2285, Olivos</b>Vicente López, Provincia de Buenos Aires</p>
+   <span class="status" style="margin-top:8px"><span class="dot" id="hdot2"></span><span id="hstatus2">Horario</span></span>
+   <table id="htable"></table>
+   <div class="row-btn">
+    <a class="btn btn-wa btn-sm" data-wa="Hola! Quería hacer una consulta en Estética Martínez Olivos." href="#"><svg><use href="#wa"/></svg>WhatsApp</a>
+    <a class="btn btn-ghost btn-sm" href="tel:+5491162837169">Llamar 11 6283-7169</a>
+    <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Est%C3%A9tica+Mart%C3%ADnez+Olivos+Av.+Maip%C3%BA+2285">Cómo llegar</a>
+   </div>
+   <p class="sedes">También en la red Estética Martínez: Martínez · Nordelta · Punta Chica.</p>
+  </div>
+  <div class="map reveal"><iframe loading="lazy" title="Mapa Estética Martínez Olivos" src="https://www.google.com/maps?q=Est%C3%A9tica%20Mart%C3%ADnez%20Olivos%2C%20Av.%20Maip%C3%BA%202285%2C%20Olivos&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><span class="serif">Estética Martínez</span><p style="margin-top:6px">Sede Olivos · Av. Maipú 2285</p><p>Lun a Vie 9 a 20 h · Sáb 9 a 14 h</p></div>
+   <div style="display:grid;gap:6px"><a href="#tratamientos">Tratamientos</a><a href="#turno">Pedir turno</a><a href="#resenas">Reseñas</a><a href="tel:+5491162837169">11 6283-7169</a></div>
+  </div>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b> · Imágenes ilustrativas</p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola! Quería hacer una consulta en Estética Martínez Olivos." href="#" aria-label="Escribir por WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491126210787";
+const U=(id,w)=>"https://images.unsplash.com/photo-"+id+"?w="+(w||800)+"&q=70&auto=format&fit=crop";
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+const $=s=>document.querySelector(s);
+const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),2200)};
+
+const CATS=[
+ {k:"facial",n:"Faciales"},
+ {k:"med",n:"Medicina estética"},
+ {k:"corp",n:"Corporal y masajes"},
+ {k:"depi",n:"Depilación láser"}
+];
+const TR=[
+ {c:"facial",n:"Limpieza de cutis profunda",img:"1761718210089-ba3bb5ccb54f",tag:"La más pedida",d:"Higiene profunda, extracción y mascarilla según tu tipo de piel. Muchas pacientes la hacen todos los meses.",m:["60 min","Mensual"],q:"Me hago limpieza de cutis todos los meses."},
+ {c:"facial",n:"Glow facial",img:"1616394584738-fc6e612e71b9",tag:"Efecto luminoso",d:"Protocolo para devolverle brillo e hidratación a la piel. Ideal antes de un evento o para el verano.",m:["Luminosidad","Hidratación"],q:"Me hicieron limpieza y glow y quedé súper feliz."},
+ {c:"facial",n:"Dermaplaning",img:"1713085085470-fba013d67e65",tag:"Textura suave",d:"Exfoliación mecánica que retira células muertas y vello fino. La piel queda lisa y el maquillaje se asienta mejor.",m:["Sin tiempo de recuperación"],q:"En dermaplaning, Dai la mejor del mundo."},
+ {c:"facial",n:"Frax Face",img:"1761819920857-7edc5e808fd3",tag:"Textura y poros",d:"Tratamiento fraccionado para mejorar textura, poros y marcas. Se indica según evaluación.",m:["Por sesiones","Evaluación previa"],q:""},
+ {c:"med",n:"Rellenos con ácido hialurónico",img:"1785861084191-3600dfc2a6d6",tag:"Labios · ojeras · surcos",d:"Volumen y armonía con criterio médico y estético, buscando resultados naturales.",m:["Con la doctora","Natural"],q:"Delicada y con un criterio médico y estético que da los mejores resultados."},
+ {c:"med",n:"Bioestimuladores (Radiesse)",img:"1761718209835-c8586b7dcac0",tag:"Firmeza",d:"Estimulan la producción de colágeno para mejorar la firmeza y la calidad de la piel de forma progresiva.",m:["Resultado progresivo"],q:""},
+ {c:"med",n:"HIFU facial",img:"1761718209708-9ab9ba1c7252",tag:"Lifting sin cirugía",d:"Ultrasonido focalizado para tensar y mejorar la firmeza del rostro, sin cortes ni tiempo de recuperación.",m:["1 sesión","Sin cirugía"],q:"Noté la piel más firme y con mejor textura."},
+ {c:"med",n:"Corrección de rellenos",img:"1570172619644-dfd03ed5d881",tag:"Segunda opinión",d:"Evaluación y corrección gradual de rellenos hechos en otros lugares, con paciencia y explicación en cada paso.",m:["Evaluación previa"],q:"Me corrigieron una asimetría que me habían hecho en otro lugar."},
+ {c:"corp",n:"Drenaje linfático",img:"1712638932314-e2b185ca0930",tag:"Desinflama",d:"Masaje suave y rítmico que ayuda a reducir la retención de líquidos y la sensación de pesadez.",m:["Post quirúrgico","Piernas livianas"],q:"Las chicas de los drenajes, súper delicadas y buena onda."},
+ {c:"corp",n:"Aparatología corporal",img:"1761819922058-d15028ed9817",tag:"Modelado",d:"Equipos de primera línea para trabajar contorno, flacidez y celulitis, combinados según tu objetivo.",m:["Plan por sesiones"],q:"Todos los equipos son de primera línea."},
+ {c:"corp",n:"Masaje descontracturante",img:"1745327883508-b6cd32e5dde5",tag:"Para vos",d:"Una hora para soltar tensiones de espalda, cuello y hombros con manos expertas.",m:["Relajación"],q:"Los masajes son espectaculares, manos de hada."},
+ {c:"depi",n:"Depilación láser definitiva",img:"1785861775561-c6db7da314a0",tag:"Todas las zonas",d:"Rostro, axilas, piernas, cavado y más. Te explicamos cada paso y qué vas a sentir en la sesión.",m:["Mujeres y hombres","Por zonas"],q:"Me hago depi hace más de un año, re buenos resultados."},
+ {c:"depi",n:"Packs de zonas",img:"1700760933574-9f0f4ea9aa3b",tag:"Promos del mes",d:"Combiná varias zonas en un mismo turno. Consultá las promociones vigentes por WhatsApp.",m:["Ahorro","Un solo turno"],q:"Siempre tienen promos."}
+];
+const picked=new Set();
+let cat="facial";
+const tabs=$("#tabs"),grid=$("#tgrid");
+CATS.forEach(c=>{const b=document.createElement("button");b.className="tab"+(c.k===cat?" on":"");b.textContent=c.n;b.setAttribute("role","tab");b.onclick=()=>{cat=c.k;tabs.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));renderT()};tabs.appendChild(b)});
+function renderT(){
+ grid.innerHTML="";
+ TR.filter(t=>t.c===cat).forEach((t,i)=>{
+  const el=document.createElement("article");el.className="tcard";el.style.animationDelay=(i*70)+"ms";
+  el.innerHTML=`<div class="ph"><img loading="lazy" src="${U(t.img,700)}" alt="${t.n}"><span class="tag">${t.tag}</span></div><div class="bd"><h3>${t.n}</h3><p>${t.d}</p><div class="meta">${t.m.map(x=>`<span>${x}</span>`).join("")}</div>${t.q?`<p class="quote">“${t.q}”</p>`:""}<button class="add${picked.has(t.n)?" in":""}">${picked.has(t.n)?"✓ En tu consulta":"+ Sumar a mi consulta"}</button></div>`;
+  el.querySelector(".add").onclick=()=>{toggleTr(t.n);renderT();if(picked.has(t.n))toast("Sumaste "+t.n+" a tu consulta")};
+  grid.appendChild(el);
+ });
+}
+function toggleTr(n){picked.has(n)?picked.delete(n):picked.add(n);renderPicked();upd()}
+
+const GOALS=["Rejuvenecer el rostro","Textura y manchas","Volumen y labios","Firmeza y flacidez","Contorno corporal","Depilación definitiva","Relajarme"];
+const goals=new Set();
+const gWrap=$("#goals");
+GOALS.forEach(g=>{const b=document.createElement("button");b.className="chip";b.textContent=g;b.onclick=()=>{goals.has(g)?goals.delete(g):goals.add(g);b.classList.toggle("on");upd()};gWrap.appendChild(b)});
+function renderPicked(){
+ const w=$("#picked");w.innerHTML="";
+ TR.forEach(t=>{const b=document.createElement("button");b.className="chip"+(picked.has(t.n)?" on":"");b.textContent=t.n;b.onclick=()=>{toggleTr(t.n);renderT()};w.appendChild(b)});
+}
+const PROS=["Indistinto","Dra. Corina","Dra. Ailen","Dra. Florencia","Dra. Sabrina","Dra. Anto"];
+let pro="Indistinto";
+const pWrap=$("#pros");
+PROS.forEach(p=>{const b=document.createElement("button");b.className="chip"+(p===pro?" on":"");b.textContent=p;b.onclick=()=>{pro=p;pWrap.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));upd()};pWrap.appendChild(b)});
+
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const HOURS={1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,14]};
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MN=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const days=[];{const d=nowBA();if(d.getHours()>=(HOURS[d.getDay()]||[0,0])[1]-1)d.setDate(d.getDate()+1);d.setHours(0,0,0,0);while(days.length<6){if(HOURS[d.getDay()])days.push(new Date(d));d.setDate(d.getDate()+1)}}
+let day=null,slot=null;
+const SLOTS=[{n:"Mañana",h:"9 a 12 h",a:9,b:12},{n:"Mediodía",h:"12 a 16 h",a:12,b:16},{n:"Tarde",h:"16 a 20 h",a:16,b:20}];
+const dWrap=$("#days"),sWrap=$("#slots");
+const today=nowBA();today.setHours(0,0,0,0);
+days.forEach(d=>{const b=document.createElement("button");b.className="day";const lab=d.getTime()===today.getTime()?"Hoy":DN[d.getDay()];b.innerHTML=lab+"<b>"+d.getDate()+"</b>"+MN[d.getMonth()];b.onclick=()=>{day=d;dWrap.querySelectorAll(".day").forEach(x=>x.classList.toggle("on",x===b));renderSlots();upd()};dWrap.appendChild(b)});
+function renderSlots(){
+ sWrap.innerHTML="";
+ const close=day?HOURS[day.getDay()][1]:20;
+ SLOTS.forEach(s=>{const b=document.createElement("button");const ok=s.a<close;b.className="chip"+(slot===s.n&&ok?" on":"");b.disabled=!ok;b.textContent=s.n+" · "+(ok&&close<s.b?s.a+" a "+close+" h":s.h);if(!ok&&slot===s.n)slot=null;b.onclick=()=>{slot=s.n;renderSlots();upd()};sWrap.appendChild(b)});
+}
+const fmtDay=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MN[d.getMonth()];
+function msg(){
+ const nm=$("#nm").value.trim();
+ let t="Hola! "+(nm?"Soy "+nm+". ":"")+"Quería pedir un turno en Estética Martínez Olivos.";
+ if(goals.size)t+="\nObjetivo: "+[...goals].join(", ")+".";
+ if(picked.size)t+="\nMe interesa: "+[...picked].join(", ")+".";
+ if(pro!=="Indistinto")t+="\nPreferencia: "+pro+".";
+ if(day)t+="\nDía: "+fmtDay(day)+(slot?", por la "+slot.toLowerCase():"")+".";
+ t+="\nGracias!";
+ return t;
+}
+function upd(){
+ $("#sGoal").textContent=goals.size?[...goals].join(", "):"Elegí al menos uno";
+ $("#sTr").textContent=picked.size?[...picked].join(", "):"A definir en la evaluación";
+ $("#sPro").textContent=pro;
+ $("#sWhen").textContent=day?fmtDay(day)+(slot?" · "+slot:""):"Elegí día y franja";
+ const m=msg();$("#preview").textContent=m;$("#send").href=waLink(m);
+}
+$("#send").target="_blank";$("#send").rel="noopener";
+$("#send").addEventListener("click",e=>{if(!goals.size&&!picked.size){e.preventDefault();toast("Elegí qué te gustaría mejorar o un tratamiento");document.querySelector("#goals").scrollIntoView({behavior:"smooth",block:"center"})}});
+$("#nm").addEventListener("input",upd);
+renderT();renderPicked();renderSlots();upd();
+
+const mk=(w,arr)=>{const el=$(w);arr.forEach(p=>{const ini=p[0].replace("Dra. ","").split(" ").map(x=>x[0]).join("").slice(0,2);const d=document.createElement("div");d.className="person";d.innerHTML=`<div class="avatar">${ini}<i>Foto</i></div><b>${p[0]}</b><span>${p[1]}</span>`;el.appendChild(d)})};
+mk("#tMed",[["Dra. Corina Macario","Medicina estética"],["Dra. Ailen García","Rellenos e inyectables"],["Dra. Florencia","HIFU facial"],["Dra. Sabrina Martínez","Medicina estética"],["Dra. Anto","Medicina estética"]]);
+mk("#tEst",[["Daiana","Dermaplaning y depilación"],["Nelly","Faciales y corporales"],["Estela","Esteticista"],["Patricia Espino","Masajes"]]);
+mk("#tRec",[["Johana","Recepción y turnos"],["Sabrina","Recepción y turnos"],["Sofía Rojas","Asesora comercial"],["Sol","Asesoría de tratamientos"]]);
+
+const RV=[
+ ["Isabel","Hace limpieza de cutis todos los meses y se aplica relleno con la Dra. Ailen García, a quien describe como delicada y con muy buen criterio. Destaca el café de recepción y la asesoría de Sofía.","Resumen de una reseña"],
+ ["Priscila","Se hizo HIFU facial y salió feliz: la Dra. Florencia fue clara y cuidadosa, y notó la piel más firme y con mejor textura.","Resumen de una reseña"],
+ ["Lucía","Ya probó distintos tratamientos con resultados efectivos. Valora los precios accesibles y que siempre haya promociones.","Resumen de una reseña"],
+ ["Camila","Está haciendo depilación definitiva y le pone un 10: Dai es súper atenta y la recepción siempre tiene la mejor onda.","Resumen de una reseña"],
+ ["Eleonora","Quedó feliz con el tratamiento con la Dra. Sabrina Martínez y con el seguimiento que le hicieron los días posteriores. Ahora sigue con drenaje linfático.","Resumen de una reseña"],
+ ["Pilar","Le corrigieron de forma gradual un relleno de labios hecho en otro lugar, con mucha paciencia. Además le ofrecieron varias formas de pago.","Resumen de una reseña"],
+ ["Silvina","Hizo limpieza facial y glow, y recomienda los masajes con Patricia Espino. Califica la atención como 100/100.","Resumen de una reseña"]
+];
+const rv=$("#rvs");
+RV.forEach(r=>{const d=document.createElement("article");d.className="rv";d.innerHTML=`<span class="stars">★★★★★</span><p>${r[1]}</p><div class="reply">El centro respondió agradeciendo la reseña.</div><div class="who"><span class="ini">${r[0][0]}</span><span><b>${r[0]}</b><span class="src">${r[2]} de Google</span></span></div>`;rv.appendChild(d)});
+
+const tb=$("#htable");const order=[1,2,3,4,5,6,0];const td=nowBA().getDay();
+order.forEach(i=>{const tr=document.createElement("tr");if(i===td)tr.className="today";tr.innerHTML=`<td>${DL[i]}</td><td>${HOURS[i]?HOURS[i][0]+" a "+HOURS[i][1]+" h":"Cerrado"}</td>`;tb.appendChild(tr)});
+function status(){
+ const n=nowBA(),h=HOURS[n.getDay()],m=n.getHours()*60+n.getMinutes();let txt,on=false;
+ if(h&&m>=h[0]*60&&m<h[1]*60){on=true;const left=h[1]*60-m;txt=left<=60?"Abierto · cierra en "+left+" min":"Abierto ahora · hasta las "+h[1]+" h"}
+ else{const d=new Date(n);let k=0;if(h&&m<h[0]*60){txt="Cerrado · abre hoy a las "+h[0]+" h"}else{do{d.setDate(d.getDate()+1);k++}while(!HOURS[d.getDay()]&&k<8);txt="Cerrado · abre "+(k===1?"mañana":DL[d.getDay()].toLowerCase())+" a las "+HOURS[d.getDay()][0]+" h"}}
+ ["#hstatus","#hstatus2"].forEach(s=>$(s).textContent=txt);["#hdot","#hdot2"].forEach(s=>$(s).classList.toggle("on",on));
+}
+status();setInterval(status,60000);
+
+const r=$("#srange"),sb=$("#sb"),bar=$("#sbar"),kn=$("#sknob");
+const sl=()=>{const v=r.value;sb.style.clipPath="inset(0 0 0 "+v+"%)";bar.style.left=v+"%";kn.style.left=v+"%"};r.addEventListener("input",sl);sl();
+
+const hd=$("header");addEventListener("scroll",()=>hd.classList.toggle("sc",scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
