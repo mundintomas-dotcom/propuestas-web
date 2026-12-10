@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vermúdez Tapas & Bar | Vermú, tapas y tragos de autor en Vicente López</title>
+<meta name="description" content="Vermúdez Tapas & Bar. Italia 440, Vicente López. Vermú de la casa, tragos de autor, tapas para compartir, patio y menú ejecutivo. Reservas por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Yellowtail&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8342a;--red2:#a3271f;--cream:#f6efe3;--cream2:#ede2d0;--ink:#2a1a17;--mute:#7a6a62;--line:#e2d4bf;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.disp{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.script{font-family:Yellowtail,cursive;font-weight:400;color:var(--red)}
+.demobar{background:var(--ink);color:#e8d9c4;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(246,239,227,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;flex-direction:column;align-items:center;line-height:1}
+.logo b{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:30px;color:var(--red);letter-spacing:.02em}
+.logo small{font-size:9.5px;letter-spacing:.55em;color:var(--red);font-weight:700;margin-top:3px;padding-left:.55em}
+.menu{display:flex;gap:24px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.menu a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 22px;font-weight:700;font-size:14.5px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.b-red{background:var(--red);color:#fff}
+.b-red:hover{background:var(--red2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -12px rgba(37,211,102,.8)}
+.b-cream{background:var(--cream);color:var(--ink)}
+.b-line{border:2px solid currentColor}
+.b-sm{padding:10px 16px;font-size:13.5px}
+.hero{position:relative;min-height:calc(100svh - 104px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a0f0c}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1%,-1%)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,8,6,.35),rgba(20,8,6,.25) 40%,rgba(20,8,6,.9))}
+.hero .wrap{position:relative;z-index:2;padding:90px 0 44px}
+.hero .script{color:#ffd9c9;font-size:clamp(28px,4vw,44px)}
+.hero h1{font-size:clamp(54px,10vw,132px);margin:6px 0 14px}
+.hero h1 span{color:#ffb8a8}
+.hero p{font-size:clamp(16px,1.7vw,19px);max-width:600px;color:#f3e6d8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px;color:#f3e6d8}
+.meta .st{color:#ffc94d;letter-spacing:2px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 13px;font-weight:700;font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:#bbb}
+.dot.on{background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.25)}
+.star{position:absolute;z-index:2;color:var(--cream);opacity:.85;animation:tw 3.5s ease-in-out infinite}
+.star svg{width:100%;height:100%;fill:currentColor}
+@keyframes tw{50%{transform:scale(.7) rotate(20deg);opacity:.4}}
+.band{background:var(--red);color:var(--cream);overflow:hidden;white-space:nowrap;padding:14px 0}
+.band .tr{display:inline-flex;gap:28px;animation:mq 28s linear infinite;font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:.04em;align-items:center}
+.band svg{width:20px;height:20px;fill:currentColor}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+.sh{margin-bottom:36px}
+.sh .script{font-size:clamp(30px,4vw,44px);display:block}
+.sh h2{font-size:clamp(44px,7vw,84px);color:var(--ink)}
+.sh p{color:var(--mute);max-width:560px;margin-top:10px;font-size:16.5px}
+.casa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.pics{position:relative;aspect-ratio:1/1.05}
+.pics img{position:absolute;object-fit:cover;border-radius:18px;box-shadow:0 30px 50px -30px rgba(42,26,23,.6)}
+.pics img:nth-child(1){left:0;top:0;width:68%;height:64%}
+.pics img:nth-child(2){right:0;bottom:0;width:62%;height:56%;border:7px solid var(--cream)}
+.pics .badge{position:absolute;left:6%;bottom:8%;background:var(--red);color:var(--cream);border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font-family:Yellowtail,cursive;font-size:22px;line-height:1.05;transform:rotate(-10deg);box-shadow:0 14px 30px -12px rgba(200,52,42,.7)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:24px;text-transform:uppercase;color:var(--red);line-height:1}
+.fact span{font-size:14px;color:var(--mute)}
+.carta{background:#fff;border-block:1px solid var(--line)}
+.hits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:44px}
+.hit{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--cream2);cursor:pointer}
+.hit img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.hit:hover img{transform:scale(1.07)}
+.hit:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,8,6,.85))}
+.hit .in{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;color:#fff}
+.hit .in b{font-family:"Big Shoulders Display",sans-serif;font-size:24px;text-transform:uppercase;line-height:1;display:block}
+.hit .in span{font-size:13px;color:#f2e2d4}
+.hit .tag{position:absolute;top:12px;left:12px;z-index:2;background:var(--cream);color:var(--red);font-weight:700;font-size:11.5px;border-radius:999px;padding:5px 10px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-bottom:10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:2px solid var(--ink);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.tab.on{background:var(--ink);color:var(--cream)}
+.ctools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 18px}
+.search{flex:1;min-width:220px;border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:11px 16px;outline:0}
+.search:focus{border-color:var(--red)}
+.chk{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:13.5px;font-weight:700;cursor:pointer;user-select:none}
+.chk.on{background:var(--red);border-color:var(--red);color:#fff}
+.note{font-size:13px;color:var(--mute);margin-bottom:10px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+.item{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px dashed var(--line)}
+.item .tx{flex:1;min-width:0}
+.item h4{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:21px;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item p{font-size:13.5px;color:var(--mute);margin-top:3px}
+.item .pr{font-weight:700;white-space:nowrap;font-size:15px;text-align:right}
+.item .pr small{display:block;font-size:11.5px;color:var(--mute);font-weight:500}
+.ic{font-family:"DM Sans",sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:2px 7px;text-transform:none}
+.ic.gf{background:#fde8e4;color:var(--red2)}
+.ic.vg{background:#e5f2df;color:#3d6b2d}
+.add{width:34px;height:34px;border-radius:50%;border:2px solid var(--red);color:var(--red);font-weight:900;font-size:18px;flex:none;display:grid;place-items:center;transition:all .2s}
+.add.on{background:var(--red);color:#fff}
+.empty{padding:30px 0;color:var(--mute)}
+.ronda{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:60;background:var(--ink);color:var(--cream);border-radius:20px;padding:12px 12px 12px 20px;display:flex;align-items:center;gap:16px;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);transition:transform .4s cubic-bezier(.2,.8,.2,1);width:min(560px,calc(100% - 24px))}
+.ronda.show{transform:translate(-50%,0)}
+.ronda .t{flex:1;min-width:0;font-size:14px}
+.ronda .t b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:22px;text-transform:uppercase;line-height:1}
+.ronda .t span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cdb9a6}
+.ejec{background:var(--red);color:var(--cream);position:relative;overflow:hidden}
+.ejec .sh h2{color:var(--cream)}
+.ejec .sh .script{color:#ffd9c9}
+.ejec .sh p{color:#f6d5cc}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tier{background:var(--cream);color:var(--ink);border-radius:22px;padding:24px;position:relative}
+.tier .p{font-family:Yellowtail,cursive;color:var(--red);font-size:44px;line-height:1}
+.tier ul{list-style:none;margin-top:12px;display:grid;gap:7px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.02em}
+.tier ul li:before{content:"✦ ";color:var(--red)}
+.inc{margin-top:22px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.today{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border-radius:999px;padding:8px 14px;font-weight:700}
+.res{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.q{margin-bottom:22px}
+.q .lb{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:500;transition:all .15s}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.chip[disabled]{opacity:.35;cursor:not-allowed}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:8px 2px;text-align:center;font-size:11.5px;color:var(--mute);text-transform:uppercase;font-weight:700}
+.day b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:24px;color:var(--ink);line-height:1.05}
+.day.on{background:var(--ink);border-color:var(--ink);color:#d9c6b3}
+.day.on b{color:#fff}
+.day[disabled]{opacity:.35;cursor:not-allowed}
+.stp{display:flex;align-items:center;gap:12px}
+.stp button{width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);font-weight:900;font-size:20px}
+.stp b{font-family:"Big Shoulders Display",sans-serif;font-size:34px;min-width:44px;text-align:center}
+.in{width:100%;border:1px solid var(--line);background:var(--cream);border-radius:14px;padding:13px 14px;outline:0;font-size:15px}
+.in:focus{border-color:var(--red)}
+.ticket{background:var(--cream);border:2px dashed var(--red);border-radius:22px;padding:24px;position:sticky;top:90px}
+.ticket h3{font-size:36px;color:var(--red)}
+.tl{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.tl span:first-child{color:var(--mute)}
+.tl span:last-child{font-weight:700;text-align:right}
+.bubble{background:#e7f8dd;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:13.5px;margin:16px 0;white-space:pre-line;color:#1e2e17}
+.ticket .btn{width:100%}
+.alt{display:flex;gap:8px;margin-top:10px}
+.alt .btn{flex:1}
+.small{font-size:12.5px;color:var(--mute);margin-top:10px;text-align:center}
+.team{background:var(--cream2)}
+.tm{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}
+.pp{text-align:center}
+.av{aspect-ratio:1/1;border-radius:50%;background:var(--cream);border:2px solid var(--red);display:grid;place-items:center;font-family:"Big Shoulders Display",sans-serif;font-size:32px;color:var(--red);margin-bottom:10px;position:relative}
+.av i{position:absolute;bottom:2%;left:50%;transform:translateX(-50%);font-style:normal;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 7px;color:var(--mute);font-family:"DM Sans",sans-serif;font-weight:700}
+.pp b{display:block;font-family:"Big Shoulders Display",sans-serif;font-size:21px;text-transform:uppercase}
+.pp span{font-size:12.5px;color:var(--mute)}
+.revs .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:"Big Shoulders Display",sans-serif;font-size:96px;color:var(--red);line-height:.85}
+.score .st{color:#e6a92c;font-size:20px;letter-spacing:3px}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500}
+.kw b{color:var(--red);margin-left:4px}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc .st{color:#e6a92c;letter-spacing:2px}
+.rc p{font-size:15px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.deliv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dv{border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px;min-height:170px;justify-content:space-between;transition:transform .2s}
+.dv:hover{transform:translateY(-4px)}
+.dv b{font-family:"Big Shoulders Display",sans-serif;font-size:32px;text-transform:uppercase;line-height:1}
+.dv.py{background:#ea1d2c;color:#fff}
+.dv.rp{background:#ff441f;color:#fff}
+.dv.ev{background:var(--ink);color:var(--cream)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px}
+.hours{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.hours table{width:100%;border-collapse:collapse;margin:14px 0 18px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.td td{color:var(--red)}
+.hours .addr{font-family:"Big Shoulders Display",sans-serif;font-size:34px;text-transform:uppercase;line-height:1}
+.stat2{display:inline-flex;align-items:center;gap:8px;background:var(--cream);border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;margin-top:12px}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+footer{background:var(--red);color:var(--cream);padding:56px 0 100px;text-align:center}
+footer .script{color:var(--cream);font-size:clamp(30px,5vw,54px);line-height:1.15}
+footer .logo{margin:26px auto 14px}
+footer .logo b,footer .logo small{color:var(--cream)}
+footer p{font-size:14px;color:#f6d5cc}
+footer .credit{margin-top:18px;font-size:12.5px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+body.hasr .fab{bottom:96px}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (max-width:980px){
+ .menu{display:none}
+ .casa,.res,.visit{grid-template-columns:minmax(0,1fr)}
+ .hits{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .list{grid-template-columns:minmax(0,1fr)}
+ .tiers,.deliv,.rgrid{grid-template-columns:minmax(0,1fr)}
+ .tm{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .ticket{position:static}
+}
+@media (max-width:620px){
+ section{padding:66px 0}
+ .wrap{width:min(1160px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:150px 0 30px}
+ .cta .btn{flex:1 1 100%}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .days{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tm{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .panel,.ticket,.hours{padding:20px}
+ .pics .badge{width:92px;height:92px;font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="sp" viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Vermúdez Tapas &amp; Bar</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Vermúdez Tapas y Bar"><b>VERMŪDEZ</b><small>TAPAS &amp; BAR</small></a>
+  <nav class="menu"><a href="#casa">La casa</a><a href="#carta">Carta</a><a href="#ejecutivo">Ejecutivo</a><a href="#reservar">Reservas</a><a href="#delivery">Delivery</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Vermúdez! Quería hacer una reserva." href="#"><svg><use href="#wa"/></svg><span>Reservar</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StLV9NYtX7DaA23IeyNGfG5Lp9szEufmGulhR_vcBs7v_74v-3RwnUuU9aVeVc-iXvcKAvZgd4I9dNSaIu6eHHGSc-L8KvfRcT85PvgCZbSJ7IskNDbvMLIAo2UGTQhUEKT-mI=w1920-h1280-k-no" alt="Patio de Vermúdez con luces de noche" fetchpriority="high">
+ <span class="star" style="top:18%;right:12%;width:56px;height:56px"><svg><use href="#sp"/></svg></span>
+ <span class="star" style="top:34%;right:24%;width:24px;height:24px;animation-delay:1.2s"><svg><use href="#sp"/></svg></span>
+ <span class="star" style="top:12%;left:58%;width:30px;height:30px;animation-delay:.6s"><svg><use href="#sp"/></svg></span>
+ <div class="wrap">
+  <span class="script">¡Brinde con actitú,</span>
+  <h1 class="disp">que la vida es mejor <span>con vermú!</span></h1>
+  <p>Bar de tapas en una casona de Vicente López, con patio y barra. Vermú de la casa, tragos de autor y platitos para compartir.</p>
+  <div class="cta">
+   <a href="#reservar" class="btn b-red">Reservá tu mesa</a>
+   <a href="#carta" class="btn b-cream">Ver la carta</a>
+  </div>
+  <div class="meta"><span><span class="st">★★★★★</span> <b>4,6</b> · 2.900 reseñas en Google</span><span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="tr" id="band"></div></div>
+
+<section id="casa">
+ <div class="wrap casa">
+  <div class="pics rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_eSwgxnG037VqMOYAS5Qwj-BPcLwsElvXC2HzacqWLwa6hNBwSbUWyO22GKjh9jtfiFqWRFz5ZE2r1os9n_qjl-6SEtjhVnNPabDHXt7-FEzfbZ5PPwKrWbCjWDmXi-4Ax4o=w1000-h750-k-no" alt="La barra de Vermúdez">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sv_dDY2siNx0mH1Agq9D9C7RmeYXWny5vgXk2xJRQD8OPW41f194mFRj0thLmKBMDRBSpKdDXVSbSpFY5edtVP2oXYsbmxms3zbE8_VHTx6EFhVCOzo654mVnuyVyqN97TR8M=w1000-h750-k-no" alt="Cartel de Vermúdez de noche en Italia 440">
+   <div class="badge">desde<br>la casona</div>
+  </div>
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="script">La casa</span><h2 class="disp">Una casona con alma de vermutería</h2>
+   <p>Mantuvimos la estructura de una casa de barrio y la convertimos en bar de tapas: un salón con barra, y un patio con verde y luces para las noches lindas. Cocina con raíz española, con una vuelta bien argentina.</p></div>
+   <div class="facts">
+    <div class="fact"><b>Vermú de la casa</b><span>El Vermúdez, en medida o en kit con sifones, aromáticas y cítricos.</span></div>
+    <div class="fact"><b>Tragos de autor</b><span>Más de diez creaciones con vermú, pensadas en la barra.</span></div>
+    <div class="fact"><b>Patio y barra</b><span>Elegí el patio, el salón o sentarte en la barra.</span></div>
+    <div class="fact"><b>Para compartir</b><span>Tapas, tablas y platos abundantes, con opciones sin gluten y veggies.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="carta" id="carta">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">Nuestro menú</span><h2 class="disp">La carta</h2><p>Lo que más se nombra en las reseñas, y la carta completa con precios. Tocá el + en las tapas para armar tu ronda.</p></div>
+  <div class="hits rv" id="hits"></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="ctools">
+   <input class="search" id="q" placeholder="Buscar en la carta: hongos, milanesa, negroni…" aria-label="Buscar en la carta">
+   <span class="chk" id="fGF">Opción sin gluten</span>
+   <span class="chk" id="fVG">Veggie</span>
+  </div>
+  <p class="note" id="snote"></p>
+  <div class="list" id="list"></div>
+  <p class="note" style="margin-top:18px">Precios de la carta vigente. La cocina no es exclusiva sin TACC: avisá al hacer el pedido.</p>
+ </div>
+</section>
+
+<section class="ejec" id="ejecutivo">
+ <span class="star" style="top:10%;right:6%;width:70px;height:70px"><svg><use href="#sp"/></svg></span>
+ <div class="wrap">
+  <div class="sh rv"><span class="script">¡Menú Ejecutivo!</span><h2 class="disp">Martes a viernes de 12 a 14 h</h2><p>Incluye bebida y café o postre.</p></div>
+  <div class="tiers">
+   <div class="tier rv"><div class="p">$18.000</div><ul><li>Plato del día</li></ul></div>
+   <div class="tier rv"><div class="p">$22.000</div><ul><li>Wrap de carne y vegetales c/ papas</li><li>Pechuga de pollo c/ guarnición</li><li>Bowl de pollo crispy</li><li>Ravioles de verduras c/ salsa fileto</li></ul></div>
+   <div class="tier rv"><div class="p">$28.000</div><ul><li>Lasagna de verdura, carne, J&amp;Q c/ fileto</li><li>Bife de chorizo c/ guarnición</li><li>Milanesa napolitana c/ guarnición</li><li>Sandwich de bife de chorizo c/ provolone</li></ul></div>
+  </div>
+  <div class="inc"><span class="today" id="ejToday"></span><a class="btn b-cream" data-wa="Hola Vermúdez! Quería reservar para el menú ejecutivo del mediodía." href="#">Reservar para el mediodía</a></div>
+ </div>
+</section>
+
+<section id="reservar">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">Tu mesa</span><h2 class="disp">Reservá en 30 segundos</h2><p>Elegí el día, el horario y dónde querés sentarte. Te llega el mensaje armado para mandarlo por WhatsApp.</p></div>
+  <div class="res">
+   <div class="panel rv">
+    <div class="q"><span class="lb">Día</span><div class="days" id="days"></div></div>
+    <div class="q"><span class="lb">Horario</span><div class="chips" id="slots"></div></div>
+    <div class="q"><span class="lb">¿Cuántos son?</span><div class="stp"><button id="pm" aria-label="Menos">−</button><b id="pn">2</b><button id="pp" aria-label="Más">+</button></div></div>
+    <div class="q"><span class="lb">¿Dónde?</span><div class="chips" id="zones"></div></div>
+    <div class="q"><span class="lb">¿Hay algo para celebrar?</span><div class="chips" id="occ"></div></div>
+    <div class="q" style="margin-bottom:0"><span class="lb">Tu nombre</span><input class="in" id="nm" placeholder="Ej: Juli" autocomplete="given-name"></div>
+   </div>
+   <aside class="ticket rv">
+    <h3 class="disp">Tu reserva</h3>
+    <div class="tl"><span>Día</span><span id="tD">Elegí un día</span></div>
+    <div class="tl"><span>Hora</span><span id="tH">—</span></div>
+    <div class="tl"><span>Personas</span><span id="tP">2</span></div>
+    <div class="tl"><span>Lugar</span><span id="tZ">Indistinto</span></div>
+    <div class="tl" id="tRrow" style="display:none"><span>Ronda pensada</span><span id="tR"></span></div>
+    <div class="bubble" id="bub"></div>
+    <a class="btn b-wa" id="send" href="#"><svg><use href="#wa"/></svg>Enviar por WhatsApp</a>
+    <div class="alt"><a class="btn b-line b-sm" href="https://vermudez-tapas-bar.wokiapp.com" target="_blank" rel="noopener">Reservar en Woki</a><a class="btn b-line b-sm" href="mailto:reservasvermudez@gmail.com">Por email</a></div>
+    <p class="small">La reserva queda confirmada cuando te responde el equipo.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="team">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">Los de la casa</span><h2 class="disp">Los nombres de las reseñas</h2><p>Las reseñas nombran a la cocina, a la barra y al salón.</p></div>
+  <div class="tm rv" id="team"></div>
+ </div>
+</section>
+
+<section class="revs" id="resenas">
+ <div class="wrap">
+  <div class="top rv"><div class="sh" style="margin:0"><span class="script">Lo que dicen</span><h2 class="disp">2.900 reseñas</h2></div><div class="score"><span class="n">4,6</span><div><span class="st">★★★★★</span><br><span style="color:var(--mute);font-size:14px">en Google Maps</span></div></div></div>
+  <div class="kw rv"><span>buñuelos<b>62</b></span><span>ambientación<b>62</b></span><span>hongos<b>40</b></span><span>provoleta<b>34</b></span><span>milanesa<b>33</b></span><span>acelga<b>32</b></span><span>de autor<b>24</b></span></div>
+  <div class="rgrid" id="revs"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="delivery">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">En tu casa</span><h2 class="disp">Delivery y eventos</h2></div>
+  <div class="deliv rv">
+   <a class="dv py" href="https://www.pedidosya.com.ar/restaurantes/vicente-lopez/vermudez-tapas-bar-b2cc33d1-1188-4c5d-8bce-223ecc2e74c1-menu" target="_blank" rel="noopener"><span>Pedí por</span><b>PedidosYa →</b></a>
+   <a class="dv rp" href="https://www.rappi.com.ar/restaurantes/202745-vermudez" target="_blank" rel="noopener"><span>Pedí por</span><b>Rappi →</b></a>
+   <a class="dv ev" href="https://forms.gle/J5eXUtt2X2roQt5p9" target="_blank" rel="noopener"><span>Cumpleaños, after office, empresas</span><b>Tu evento →</b></a>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hours rv">
+   <div class="addr">Italia 440</div><span style="color:var(--mute)">Vicente López, Buenos Aires</span><br>
+   <span class="stat2"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="htable"></table>
+   <div class="row">
+    <a class="btn b-wa b-sm" data-wa="Hola Vermúdez! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>WhatsApp</a>
+    <a class="btn b-line b-sm" href="tel:+541166494513">Llamar</a>
+    <a class="btn b-line b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Verm%C3%BAdez+Tapas+Bar+Italia+440+Vicente+L%C3%B3pez" target="_blank" rel="noopener">Cómo llegar</a>
+    <a class="btn b-line b-sm" href="https://instagram.com/vermudez.tapasbar" target="_blank" rel="noopener">Instagram</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Vermúdez" src="https://www.google.com/maps?q=Verm%C3%BAdez%20Tapas%20Bar%2C%20Italia%20440%2C%20Vicente%20L%C3%B3pez&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="script">¡Brinde con actitú,<br>que la vida es mejor con vermú!</div>
+  <div class="logo"><b>VERMŪDEZ</b><small>TAPAS &amp; BAR</small></div>
+  <p>Italia 440, Vicente López · @vermudez.tapasbar</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b> · Fotos ilustrativas</p>
+ </div>
+</footer>
+
+<div class="ronda" id="ronda"><div class="t"><b id="rT">Tu ronda</b><span id="rL"></span></div><button class="btn b-cream b-sm" id="rClear">Vaciar</button><a class="btn b-red b-sm" href="#reservar">Reservar →</a></div>
+<a class="fab" data-wa="Hola Vermúdez! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491166494513";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const bindWa=r=>r.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),2000)};
+const nf=n=>"$ "+n.toLocaleString("es-AR");
+const U=(id,w)=>"https://images.unsplash.com/"+id+"?w="+(w||700)+"&q=70&auto=format&fit=crop";
+
+/* band */
+const words=["Vermú","Tapas","Tragos de autor","Patio","Barra","Menú ejecutivo","Delivery"];
+const one=words.map(w=>`<span>${w}</span><svg><use href="#sp"/></svg>`).join("");$("band").innerHTML=one+one+one+one;
+
+/* menu data: [name, desc, price, price2, flags] flags: g=sin gluten opción, v=veggie, t=tapa (agregable) */
+const M={
+ "Vermú":{note:"Medida con soda o tónica · Kit con 2 sifones, aromáticas y cítricos",items:[["Vermúdez","El de la casa",10000,39000,""],["Al Voleo","",12000,65000,""],["Yzaguirre Rojo / Bianco","",15000,90000,""],["Yzaguirre Reserva","",18000,0,""],["La Fuerza Rojo / Blanco / Primavera","",11000,47000,""],["La Fuerza Sideral","",14500,0,""],["Lunfa Rosado / Rosso","",10000,47000,""],["Cinzano Segundo","",8500,37000,""],["Cinzano Rosso / Bianco","",8500,33000,""],["Carpano Rosso / Bianco","",8500,33000,""],["Ajenjo Rojo / Rosso","",8500,33000,""]]},
+ "Tragos de autor":{note:"Clásicos y creaciones de la barra con vermú",items:[["Negroni","Gin, Campari y vermú rosso",11000,0,""],["Ferroviario","Vermú rosso, fernet y soda",11000,0,""],["Al Voleo Tonic","Vermú Al Voleo, gin, tónica y naranja",12000,0,""],["Negroni Argentino","Gin Heráclito, Lunfa Bitter Rojo y Lunfa Rosso",11000,0,""],["Piletero","Gin, Aperol, vermú bianco, almíbar, limón y pepino",12000,0,""],["Julepe Vermutero","Vermú rosso, almíbar de azúcar negra, limón y pomelo",12000,0,""],["Amor de Primavera","La Fuerza Primavera, almíbar de frutilla y espumante",12000,0,""],["Vermú Caipi","Vermú bianco, frutos rojos, vodka y lima",12000,0,""],["Bruma Criolla","Vermú bianco, Fernet Branca, almíbar de yerba mate y cedrón, pomelo y romero",12000,0,""],["Vermúdez Citrus","Vermúdez, limón, almíbar y óleo de naranja",12000,0,""],["Sweet Kiss","Gin Heráclito, Lunfa Rosado y frutos rojos",12000,0,""],["Elda","Cinzano Bianco, cordial de lima y té de jazmín, elder flower",12000,0,""],["Dalla","Vermú bianco, ron, maracuyá, limón e hibiscus",12000,0,""],["Bonnie","Cinzano Segundo, Aperol, hibiscus, naranja, espumante y romero",12000,0,""]]},
+ "Tapas":{note:"Para compartir · tocá + para sumarlas a tu ronda",items:[["Panera","Con dip de berenjena ahumada",4000,0,"gt"],["Hummus de remolacha","",9500,0,"gvt"],["Mbejú","Con palta, tomate cherry y rúcula",14000,0,"gt"],["Arrolladito de berenjena y trucha ahumada","Palta, queso crema y chips de batata",18000,0,"gt"],["Papardas condimentadas","Con dip alioli y sriracha",14500,0,"gvt"],["Papas gratinadas al pesto","",17000,0,"gt"],["Nuestra tortilla","Papa y cebolla caramelizada, punto babé",18000,0,"gt"],["Huevos estrellados","Papas rotas, huevos a la plancha y jamón crudo",18000,0,"gt"],["Empanaditas de langostinos (4)","Con cilantro y crema de lima",12500,0,"t"],["Empanaditas de hongos","Con cebolla caramelizada y tomillo",10000,0,"vt"],["Empanada de carne (2)","Cortada a cuchillo",10000,0,"t"],["Buñuelos de acelga","Con alioli",16500,0,"t"],["Croquetas de pollo","Y pimentón ahumado, con dip de berenjena ahumada",16500,0,"t"],["Croquetas de boniato y queso azul","Con dip de alioli",16500,0,"t"],["Bombas de papa y jamón crudo","Con alioli de cilantro",16500,0,"t"],["Las Pelotas (8)","Dos de cada una: buñuelos, bombas, croquetas de pollo y de boniato",16500,0,"t"],["Cazuela de hongos","Gratinada con queso azul, cebolla y frutos secos caramelizados",16500,0,"gt"],["Fainá con stracciatella y jamón crudo","",20000,0,"gt"],["Coliflor asado con hummus","Con gremolata de tomates secos y alcaparras",12000,0,"gvt"],["Bastones de polenta crocante","Guacamole, crema de queso azul, nueces y peras caramelizadas",15000,0,"gt"],["Gambas rebozadas en panko","Dip de mango picante y crema de lima",21000,0,"t"],["Brie apanado sobre verdes","Mermelada de tomate y chipotles adobados",18500,0,"t"],["Provoleta","Con mix de hongos y frutos secos caramelizados",20000,0,"gt"],["Crocante de arroz con trucha","Crema de palta, mayonesa de lima y cebolla morada",21000,0,"gt"]]},
+ "Tablas":{note:"",items:[["Tabla de fiambres","Jamón crudo, salame picado fino, mortadela con pistacho, lomito ahumado, aceitunas, manteca de hierbas, berenjenas y pan",30000,0,"gt"],["Tabla de quesos","Brie, fontina, azul, sardo, uvas, miel de chiles, nueces, berenjenas y pan",28000,0,"gt"]]},
+ "Tapón":{note:"Platos fuertes, con guarnición",items:[["Bife de chorizo","Con guarnición",35000,0,"g"],["Ternera braseada al vermú","Con guarnición",29000,0,"g"],["Milanesa de bife de chorizo","Con guarnición",30000,0,""],["Milanesa a caballo","Con guarnición",30500,0,""],["Milanesa napolitana","Con guarnición",32000,0,""],["Milanesa con fideos cacio e pepe","",31000,0,""],["Milanesas de gírgolas","Con guarnición",22000,0,"v"],["Ñoquis de calabaza rellenos de muzzarella","Con salsa de hongos",18000,0,"v"],["Ravioles de osobuco","Salsa parmesano y reducción de vino",20000,0,""],["Sandwich de bife de chorizo","Provolone, morrones asados y lechuga",24000,0,"g"],["Sandwich de gírgolas","Kale, tomate horneado y alioli vegano",18000,0,"v"],["Bowl de pollo crispy","Verdes, palta, arroz yamaní y cherrys confitados",18000,0,"g"],["Ensalada de stracciatella","Durazno grillado, frutilla, rúcula y cebolla morada",18000,0,"gv"],["Ensalada de langostinos y ananá caramelizada","",18000,0,"g"],["Ensalada de espinaca y tofu","Quinoa, calabaza horneada, cherrys y palta",18000,0,"v"],["Milanesa kids","Con guarnición",15000,0,""]]},
+ "Postres":{note:"",items:[["Flan de la casa","Con crema chantilly o dulce de leche",12500,0,"g"],["Tiramisú al vermú","",13000,0,""],["Cheesecake de vermú","Con salsa de frutos rojos",14000,0,"g"],["Torta húmeda de chocolate","Sal marina, chantilly y naranja confitada",14500,0,"g"],["Panna cotta","Chocolate y pulpa de maracuyá",14000,0,"g"],["Apple crumble","Con helado",14000,0,""],["Panqueques con dulce de leche","",11000,0,"g"]]},
+ "Sin alcohol":{note:"Mocktails y bebidas",items:[["Cucufresh","Pepino, cordial de limón, jengibre y tajín",7500,0,""],["Careiro","Frutos rojos, lima y guaraná",7500,0,""],["Vita Nova","Durazno, naranja, maracuyá y albahaca",7500,0,""],["Limonada menta y jengibre","",6500,0,""],["Limonada de hibiscus","",6000,0,""],["Pomelada con romero","",6000,0,""],["Jugo de naranja exprimido","",5000,0,""]]}
+};
+const CATS=Object.keys(M);let cat="Tapas",fGF=false,fVG=false,q="";
+const ronda={};
+const HITS=[["Buñuelos de acelga","Tapas","El más nombrado en las reseñas","photo-1632778140142-d62dee6e124c"],["Cazuela de hongos","Tapas","Gratinada con queso azul","photo-1619941862585-cd4fa9a4c2cb"],["Provoleta","Tapas","Con hongos y frutos secos","photo-1595519516956-9d085ab1cd50"],["Nuestra tortilla","Tapas","Punto babé","photo-1639669794539-952631b44515"],["Vermúdez","Vermú","El vermú de la casa","photo-1550591683-18e1e4a4b9fa"],["Negroni","Tragos de autor","Clásico con vermú","photo-1671794740068-c5bfb9ba2255"],["Milanesa de bife de chorizo","Tapón","De las favoritas","photo-1600891964092-4316c288032e"],["Flan de la casa","Postres","Con chantilly o dulce de leche","photo-1702728109878-c61a98d80491"]];
+const findItem=n=>{for(const c of CATS){const it=M[c].items.find(x=>x[0]===n);if(it)return {c,it}}return null};
+$("hits").innerHTML=HITS.map(h=>{const f=findItem(h[0]);return `<div class="hit" data-c="${h[1]}" data-n="${h[0]}"><img loading="lazy" src="${U(h[3],600)}" alt="${h[0]}"><span class="tag">${f?nf(f.it[2]):""}</span><div class="in"><b>${h[0]}</b><span>${h[2]}</span></div></div>`}).join("");
+$("hits").addEventListener("click",e=>{const h=e.target.closest(".hit");if(!h)return;cat=h.dataset.c;q="";$("q").value="";renderTabs();renderList();const el=[...document.querySelectorAll(".item")].find(x=>x.dataset.n===h.dataset.n);if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.animate([{background:"#fde8e4"},{background:"transparent"}],{duration:1600})}});
+function renderTabs(){$("tabs").innerHTML=CATS.map(c=>`<button class="tab${c===cat&&!q?" on":""}" data-c="${c}" role="tab">${c}</button>`).join("");}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;cat=b.dataset.c;q="";$("q").value="";renderTabs();renderList()});
+function rowHTML(c,it){const fl=it[4];const t=fl.includes("t");const n=ronda[it[0]]||0;
+ return `<div class="item" data-n="${it[0]}"><div class="tx"><h4>${it[0]}${fl.includes("g")?'<span class="ic gf">opción sin gluten</span>':""}${fl.includes("v")?'<span class="ic vg">veggie</span>':""}</h4>${it[1]?`<p>${it[1]}</p>`:""}${q?`<p style="color:var(--red);font-weight:700;font-size:12px">${c}</p>`:""}</div><div class="pr">${nf(it[2])}${it[3]?`<small>kit ${nf(it[3])}</small>`:""}</div>${t?`<button class="add${n?" on":""}" data-add="${it[0]}" aria-label="Sumar a la ronda">${n||"+"}</button>`:""}</div>`}
+function renderList(){
+ let rows=[];
+ if(q){CATS.forEach(c=>M[c].items.forEach(it=>{if((it[0]+" "+it[1]).toLowerCase().includes(q))rows.push([c,it])}))}
+ else rows=M[cat].items.map(it=>[cat,it]);
+ rows=rows.filter(([c,it])=>(!fGF||it[4].includes("g"))&&(!fVG||it[4].includes("v")));
+ $("snote").textContent=q?rows.length+" resultados para “"+q+"”":(M[cat].note||"");
+ $("list").innerHTML=rows.length?rows.map(([c,it])=>rowHTML(c,it)).join(""):'<p class="empty">No hay platos con esos filtros.</p>';
+}
+let qt;$("q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();renderTabs();renderList()},150)});
+$("fGF").onclick=()=>{fGF=!fGF;$("fGF").classList.toggle("on",fGF);renderList()};
+$("fVG").onclick=()=>{fVG=!fVG;$("fVG").classList.toggle("on",fVG);renderList()};
+$("list").addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const n=b.dataset.add;ronda[n]=(ronda[n]||0)+1;if(ronda[n]>4)delete ronda[n];renderList();renderRonda();if(ronda[n])toast("Sumaste "+n+" a la ronda")});
+function renderRonda(){const ks=Object.keys(ronda);let tot=0,cnt=0;ks.forEach(k=>{const f=findItem(k);tot+=f.it[2]*ronda[k];cnt+=ronda[k]});
+ $("ronda").classList.toggle("show",cnt>0);document.body.classList.toggle("hasr",cnt>0);
+ $("rT").textContent=cnt+(cnt===1?" tapa · ":" tapas · ")+nf(tot);$("rL").textContent=ks.map(k=>ronda[k]+"× "+k).join(", ");
+ $("tRrow").style.display=cnt?"flex":"none";$("tR").textContent=cnt?cnt+" tapas · "+nf(tot):"";upd();}
+$("rClear").onclick=()=>{Object.keys(ronda).forEach(k=>delete ronda[k]);renderList();renderRonda()};
+renderTabs();renderList();
+
+/* hours */
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const H={0:[12,24.5],2:[12,24.5],3:[12,24.5],4:[12,24.5],5:[12,25.5],6:[12,25.5]};
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],DS=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],MN=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const fh=x=>{const h=Math.floor(x)%24,m=Math.round((x%1)*60);return h+(m?":"+String(m).padStart(2,"0"):"")+" h"};
+function status(){const n=nowBA();let d=n.getDay(),t=n.getHours()+n.getMinutes()/60;let open=false,txt;
+ const prev=(d+6)%7;if(H[prev]&&H[prev][1]>24&&t<H[prev][1]-24){open=true;txt="Abierto · hasta las "+fh(H[prev][1])}
+ else if(H[d]&&t>=H[d][0]&&t<H[d][1]){open=true;txt="Abierto ahora · hasta las "+fh(H[d][1])}
+ else if(H[d]&&t<H[d][0])txt="Cerrado · abre hoy a las "+fh(H[d][0]);
+ else{let k=1;while(!H[(d+k)%7]&&k<8)k++;txt="Cerrado · abre "+(k===1?"mañana":DL[(d+k)%7].toLowerCase())+" a las "+fh(H[(d+k)%7][0])}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",open));
+ const ej=d>=2&&d<=5;$("ejToday").textContent=ej?(t<14?"✦ Hoy hay menú ejecutivo":"✦ Hoy ya cerró el ejecutivo: volvé mañana"):"✦ El ejecutivo es de martes a viernes";
+ if(d===5&&t>=14)$("ejToday").textContent="✦ Volvé el martes al mediodía";}
+status();setInterval(status,60000);
+const tb=$("htable");[2,3,4,5,6,0,1].forEach(i=>{const tr=document.createElement("tr");if(i===nowBA().getDay())tr.className="td";tr.innerHTML=`<td>${DL[i]}</td><td>${H[i]?fh(H[i][0])+" a "+fh(H[i][1]):"Cerrado"}</td>`;tb.appendChild(tr)});
+
+/* reservation */
+const R={day:null,slot:null,pax:2,zone:"Indistinto",occ:""};
+const days=[];{const d=nowBA();d.setHours(0,0,0,0);for(let i=0;i<7;i++){days.push(new Date(d));d.setDate(d.getDate()+1)}}
+const today=nowBA();today.setHours(0,0,0,0);
+$("days").innerHTML=days.map((d,i)=>`<button class="day" data-i="${i}" ${H[d.getDay()]?"":"disabled"}>${d.getTime()===today.getTime()?"Hoy":DS[d.getDay()]}<b>${d.getDate()}</b>${MN[d.getMonth()]}</button>`).join("");
+$("days").addEventListener("click",e=>{const b=e.target.closest(".day");if(!b||b.disabled)return;R.day=days[+b.dataset.i];R.slot=null;$("days").querySelectorAll(".day").forEach(x=>x.classList.toggle("on",x===b));renderSlots();upd()});
+const SLOTS=["12:30","13:00","13:30","20:00","20:30","21:00","21:30","22:00","22:30","23:00"];
+function renderSlots(){const n=nowBA(),isToday=R.day&&R.day.getTime()===today.getTime(),t=n.getHours()+n.getMinutes()/60;
+ $("slots").innerHTML=SLOTS.map(s=>{const [h,m]=s.split(":").map(Number),v=h+m/60;const dis=!R.day||(isToday&&v<=t+.5);return `<button class="chip${R.slot===s?" on":""}" data-s="${s}" ${dis?"disabled":""}>${s}</button>`}).join("")}
+$("slots").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b||b.disabled)return;R.slot=b.dataset.s;renderSlots();upd()});
+renderSlots();
+$("pm").onclick=()=>{R.pax=Math.max(1,R.pax-1);$("pn").textContent=R.pax;upd()};
+$("pp").onclick=()=>{R.pax=Math.min(30,R.pax+1);$("pn").textContent=R.pax;upd();if(R.pax===12)toast("Para grupos grandes también tenemos eventos privados")};
+const ZON=["Indistinto","Patio","Salón","Barra"],OCC=["Cumpleaños","Aniversario","After office","Despedida"];
+$("zones").innerHTML=ZON.map(z=>`<button class="chip${z===R.zone?" on":""}" data-z="${z}">${z}</button>`).join("");
+$("zones").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;R.zone=b.dataset.z;$("zones").querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));upd()});
+$("occ").innerHTML=OCC.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join("");
+$("occ").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;R.occ=R.occ===b.dataset.o?"":b.dataset.o;$("occ").querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x.dataset.o===R.occ));upd()});
+$("nm").addEventListener("input",upd);
+function msg(){const nm=$("nm").value.trim();let m="Hola Vermúdez! "+(nm?"Soy "+nm+". ":"")+"Quería reservar una mesa";
+ if(R.day)m+=" para el "+DL[R.day.getDay()].toLowerCase()+" "+R.day.getDate()+" de "+MN[R.day.getMonth()];
+ if(R.slot)m+=" a las "+R.slot;m+=", para "+R.pax+(R.pax===1?" persona":" personas")+".";
+ if(R.zone!=="Indistinto")m+="\nSi se puede, en "+(R.zone==="Barra"?"la barra":R.zone==="Patio"?"el patio":"el salón")+".";
+ if(R.occ)m+="\nEs por un "+R.occ.toLowerCase()+".";
+ const ks=Object.keys(ronda);if(ks.length)m+="\nYa tenemos ganas de: "+ks.map(k=>ronda[k]+"× "+k).join(", ")+".";
+ return m+"\nGracias!"}
+function upd(){$("tD").textContent=R.day?DL[R.day.getDay()]+" "+R.day.getDate()+" de "+MN[R.day.getMonth()]:"Elegí un día";$("tH").textContent=R.slot||"—";$("tP").textContent=R.pax;$("tZ").textContent=R.zone+(R.occ?" · "+R.occ:"");const m=msg();$("bub").textContent=m;$("send").href=waLink(m)}
+$("send").target="_blank";$("send").rel="noopener";
+$("send").addEventListener("click",e=>{if(!R.day||!R.slot){e.preventDefault();toast("Elegí día y horario");$("days").scrollIntoView({behavior:"smooth",block:"center"})}});
+upd();
+
+/* team & reviews */
+const TEAM=[["Lucrecia","Chef"],["Barby","Barra"],["Maite","Barra"],["Federico","Salón"],["Gise","Salón"],["Patricio","Salón"],["Milagros","Salón"]];
+$("team").innerHTML=TEAM.map(t=>`<div class="pp"><div class="av">${t[0][0]}<i>Foto</i></div><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+const RV=[["María Dolores E.","Un bar de tapas muy acogedor en una casa, con platos exquisitos, propuestas creativas y un patio con verde alrededor.","Resumen de reseña"],["Yess M.","Se sentó en la barra con Maite y Barby y la pasó increíble. Como celíaca, destaca la variedad de opciones sin gluten y a la chef Lucrecia.","Resumen de reseña"],["Jazmín Q.","Fue al menú ejecutivo del mediodía: milanesa súper tierna, bife en su punto y opciones con bebida y postre o café.","Resumen de reseña"],["Luisa S.","Uno de los mejores vermús que tomó en Buenos Aires, en un lugar con muy buen ambiente.","Resumen de reseña"],["Angie","Tragos con vermú, croquetas de boniato y queso azul, y un bife con ensalada de rúcula. Todo riquísimo.","Resumen de reseña"],["Adolfo S.","Una terraza muy linda para un día de sol, tapas ricas para pedir muchas y compartir, y buenos tragos de autor.","Resumen de reseña"]];
+$("revs").innerHTML=RV.map(r=>`<article class="rc rv"><span class="st">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · ${r[2]} de Google</div></article>`).join("");
+
+bindWa(document);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
