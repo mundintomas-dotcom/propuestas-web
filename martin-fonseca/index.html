@@ -689,7 +689,7 @@ function drawMap(){loadLeaflet().then(L=>{
  RES.filter(p=>p.ll).forEach(p=>{const o=st.op==="Todas"?p.ops[0]:(priceOf(p,st.op)||p.ops[0]);const m=L.marker(p.ll,{icon:L.divIcon({className:"",html:`<span class="pin${p.v?" v":""}">${short(o)}</span>`})}).addTo(mLayer);
   m.bindPopup(`<div class="mpop" data-id="${p.id}"><img src="${img(p,p.g[0])}" alt=""><b>${fmtP(o)}</b>${esc(p.ti)} · ${esc(p.title)}<br><span style="color:#0c4f53;font-weight:700">Ver ficha →</span></div>`);pts.push(p.ll)});
  setTimeout(()=>mapObj.invalidateSize(),50);
- const near=pts.filter(x=>x[0]>-34.75&&x[0]<-34.25&&x[1]>-58.95&&x[1]<-58.3);if(near.length)mapObj.fitBounds(near,{padding:[40,40],maxZoom:15});
+ const core=pts.filter(x=>x[0]>-34.56&&x[0]<-34.43&&x[1]>-58.57&&x[1]<-58.44),near=core.length>=8?core:pts.filter(x=>x[0]>-34.75&&x[0]<-34.25&&x[1]>-58.95&&x[1]<-58.3);if(near.length)mapObj.fitBounds(near,{padding:[40,40],maxZoom:15});
 }).catch(()=>{$("map").innerHTML='<p style="padding:40px;text-align:center">No se pudo cargar el mapa.</p>'})}
 $("map").addEventListener("click",e=>{const m=e.target.closest(".mpop");if(m)openP(+m.dataset.id)});
 
