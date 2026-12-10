@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIFA Pizzería | Pizzas y empanadas de familia en Florida, Vicente López</title>
+<meta name="description" content="MIFA Pizzería (Mi Familia). Pizzas y empanadas desde 1974 en Florida. Opciones veganas con queso hecho en casa. Pedidos por WhatsApp, take away y envíos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#161514;--bg2:#211f1d;--card:#2a2725;--gold:#e0a93a;--gold2:#f2c461;--red:#d3322c;--txt:#f4efe7;--mute:#a79f95;--line:#3a3633;--wa:#25D366;--vg:#8fbf5a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.script{font-family:"Kaushan Script",cursive;color:var(--red)}
+.gold{color:var(--gold)}
+.demobar{background:#000;color:#cfc6ba;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(22,21,20,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .m{font-family:Anton,sans-serif;font-size:34px;line-height:1;letter-spacing:.02em}
+.logo .p{font-family:"Kaushan Script",cursive;font-size:13px;color:var(--gold);display:block;margin-top:-4px;text-align:right}
+.logo svg{width:34px;height:34px;color:var(--gold)}
+.menu{display:flex;gap:24px;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:#d9d1c6}
+.menu a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:14px 22px;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.04em;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.b-gold{background:var(--gold);color:#1a1307}
+.b-gold:hover{background:var(--gold2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -12px rgba(37,211,102,.8)}
+.b-line{border:2px solid var(--line);color:var(--txt)}
+.b-line:hover{border-color:var(--gold)}
+.b-sm{padding:10px 14px;font-size:13px}
+.hero{position:relative;min-height:calc(100svh - 102px);display:flex;align-items:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,21,20,.96) 0%,rgba(22,21,20,.82) 45%,rgba(22,21,20,.25) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:70px 0}
+.hero .script{font-size:clamp(30px,4vw,46px)}
+.hero h1{font-size:clamp(52px,8.4vw,112px);margin:8px 0 16px;max-width:820px}
+.hero p{font-size:clamp(17px,1.7vw,20px);max-width:540px;color:#ddd5ca}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 24px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:#ddd5ca}
+.st{color:var(--gold);letter-spacing:2px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(0,0,0,.35);border-radius:999px;padding:6px 13px;font-weight:600;font-size:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:#777}
+.dot.on{background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+.seal{position:absolute;right:6%;bottom:9%;z-index:3;width:150px;height:150px;border-radius:50%;background:#f4efe7;color:var(--red);display:grid;place-items:center;text-align:center;transform:rotate(-8deg);box-shadow:0 20px 40px -14px rgba(0,0,0,.7);border:5px solid var(--red);outline:3px solid #f4efe7}
+.seal small{display:block;font-weight:700;letter-spacing:.3em;font-size:12px;color:var(--red)}
+.seal b{font-family:Anton,sans-serif;font-size:46px;line-height:1;color:var(--red)}
+.tick{background:var(--gold);color:#1a1307;overflow:hidden;white-space:nowrap;padding:12px 0}
+.tick .tr{display:inline-flex;gap:26px;animation:mq 30s linear infinite;font-family:Anton,sans-serif;font-size:24px;text-transform:uppercase;align-items:center}
+.tick i{font-style:normal;color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+.sh{margin-bottom:34px;max-width:720px}
+.sh .script{font-size:clamp(26px,3.4vw,38px);display:block}
+.sh h2{font-size:clamp(42px,6.4vw,78px)}
+.sh p{color:var(--mute);margin-top:10px;font-size:17px}
+.order{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start}
+.otabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:16px;position:sticky;top:68px;z-index:20;background:var(--bg);padding:10px 0}
+.otabs::-webkit-scrollbar{display:none}
+.ot{white-space:nowrap;border:2px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.ot.on{background:var(--gold);border-color:var(--gold);color:#1a1307}
+.vgt{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;text-transform:uppercase;white-space:nowrap}
+.vgt.on{background:var(--vg);border-color:var(--vg);color:#10200a}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.pc:hover{border-color:#5a524b;transform:translateY(-3px)}
+.pc .ph{aspect-ratio:16/10;background:#1d1b19;position:relative;overflow:hidden}
+.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.pc:hover .ph img{transform:scale(1.06)}
+.pc .ph .ph0{position:absolute;inset:0;display:grid;place-items:center;color:#4a443e}
+.pc .ph .ph0 svg{width:64px;height:64px}
+.pc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-family:Anton,sans-serif;font-weight:400;font-size:24px;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pc p{font-size:14px;color:var(--mute)}
+.pc .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px}
+.price{font-family:Anton,sans-serif;font-size:24px;color:var(--gold)}
+.vtag{display:inline-flex;align-items:center;gap:4px;font-family:Barlow,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:rgba(143,191,90,.16);color:var(--vg);border-radius:999px;padding:3px 8px}
+.vtag svg{width:12px;height:12px}
+.qty{display:flex;align-items:center;gap:6px;background:#1d1b19;border-radius:999px;padding:4px}
+.qty button{width:34px;height:34px;border-radius:50%;background:var(--bg2);font-weight:800;font-size:18px;color:var(--gold)}
+.qty button.add{background:var(--gold);color:#1a1307}
+.qty b{min-width:22px;text-align:center;font-size:16px}
+.emp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:start}
+.emp .big{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/5}
+.emp .big img{width:100%;height:100%;object-fit:cover}
+.emp .big .lbl{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(22,21,20,.85);border-radius:14px;padding:14px 16px}
+.emp .big .lbl b{font-family:Anton,sans-serif;font-size:30px;color:var(--gold)}
+.elist{display:grid;gap:8px}
+.ei{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 10px 10px 16px}
+.ei span{font-weight:600;font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cart{position:sticky;top:84px;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:22px}
+.cart h3{font-family:Anton,sans-serif;font-size:32px;font-weight:400;text-transform:uppercase}
+.cl{margin:14px 0;display:grid;gap:8px;max-height:260px;overflow:auto}
+.cli{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.cli span:last-child{color:var(--gold);font-weight:700;white-space:nowrap}
+.empty{color:var(--mute);font-size:15px;padding:10px 0}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:10px 0 16px}
+.tot b{font-family:Anton,sans-serif;font-size:36px;color:var(--gold)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#1d1b19;border-radius:12px;padding:4px;margin-bottom:10px}
+.seg button{border-radius:9px;padding:10px;font-weight:700;font-size:14px;text-transform:uppercase;color:var(--mute)}
+.seg button.on{background:var(--gold);color:#1a1307}
+.fld{width:100%;background:#1d1b19;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;outline:0;font-size:15px}
+.fld:focus{border-color:var(--gold)}
+.small{font-size:12.5px;color:var(--mute);margin-top:10px}
+.cart .btn{width:100%}
+.mbar{display:none}
+.vegan{background:linear-gradient(180deg,#1b2214,#161514)}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.vpts{display:grid;gap:14px;margin-top:24px}
+.vp{display:flex;gap:14px;align-items:flex-start}
+.vp .ic{width:46px;height:46px;border-radius:50%;background:rgba(143,191,90,.16);display:grid;place-items:center;color:var(--vg);flex:none}
+.vp .ic svg{width:22px;height:22px}
+.vp b{display:block;font-size:18px}
+.vp span{color:var(--mute)}
+.vlist{background:var(--card);border:1px solid #3c4a2e;border-radius:22px;padding:24px}
+.vlist h4{font-family:Anton,sans-serif;font-weight:400;font-size:26px;text-transform:uppercase;color:var(--vg);margin-bottom:10px}
+.vlist ul{list-style:none;display:grid;gap:8px}
+.vlist li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.vlist li span:last-child{color:var(--gold);font-weight:700}
+.biz .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.box label{display:flex;justify-content:space-between;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:13px;margin:16px 0 8px}
+.box label:first-child{margin-top:0}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.res{background:var(--gold);color:#1a1307;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.res .big{font-family:Anton,sans-serif;font-size:clamp(40px,5vw,58px);line-height:1}
+.res ul{list-style:none;display:grid;gap:6px;font-weight:700;font-size:17px}
+.res .btn{background:#161514;color:var(--txt);margin-top:auto}
+.res small{font-size:13px;font-weight:600;opacity:.75}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.trust div{border:1px solid var(--line);border-radius:16px;padding:16px;font-size:15px;color:var(--mute)}
+.trust b{display:block;color:var(--txt);font-size:17px}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:46px;align-items:center}
+.story .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.story .pics img{border-radius:18px;width:100%;height:100%;object-fit:cover}
+.story .pics img:first-child{grid-row:span 2;aspect-ratio:3/5}
+.story .pics img:not(:first-child){aspect-ratio:1/1}
+.story p{color:#d6cec3;font-size:17px;margin-top:14px}
+.revs .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:Anton,sans-serif;font-size:96px;color:var(--gold);line-height:.9}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.kw span{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:15px}
+.kw b{color:var(--gold);margin-left:5px}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-size:16px;color:#e6dfd5}
+.rc .who{margin-top:auto;font-size:13.5px;color:var(--mute)}
+.rc .who b{color:var(--txt)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}
+.hours{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.hours .addr{font-family:Anton,sans-serif;font-size:36px;text-transform:uppercase;line-height:1}
+.hours table{width:100%;border-collapse:collapse;margin:16px 0 18px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.td td{color:var(--gold)}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:grayscale(.4) invert(.9) hue-rotate(180deg) contrast(.9)}
+footer{border-top:1px solid var(--line);padding:50px 0 110px;text-align:center;color:var(--mute)}
+footer .script{font-size:34px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:var(--txt)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-20px);background:var(--gold);color:#1a1307;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .order,.vgrid,.biz .calc,.story,.visit{grid-template-columns:minmax(0,1fr)}
+ .cart{position:static}
+ .rgrid,.trust{grid-template-columns:minmax(0,1fr)}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:65;background:var(--gold);color:#1a1307;border-radius:16px;padding:12px 14px;align-items:center;justify-content:space-between;gap:12px;font-weight:700;box-shadow:0 16px 30px -12px rgba(0,0,0,.7);transform:translateY(150%);transition:transform .35s}
+ .mbar.show{transform:none}
+ .mbar b{font-family:Anton,sans-serif;font-size:22px}
+ body.hasc .fab{bottom:88px}
+}
+@media (max-width:620px){
+ section{padding:66px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:70px 0 170px}
+ .hero:after{background:linear-gradient(180deg,rgba(22,21,20,.6),rgba(22,21,20,.92) 70%)}
+ .seal{width:118px;height:118px;right:16px;bottom:22px}
+ .seal b{font-size:36px}
+ .cta .btn{flex:1 1 100%}
+ .pgrid{grid-template-columns:minmax(0,1fr)}
+ .emp{grid-template-columns:minmax(0,1fr)}
+ .emp .big{aspect-ratio:16/10}
+ .story .pics img:first-child{aspect-ratio:3/4}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="slice" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14c15-8 33-8 48 0L32 58z"/><path d="M8 14c2 4 5 6 8 7M56 14c-2 4-5 6-8 7"/><circle cx="26" cy="24" r="4"/><circle cx="39" cy="27" r="3.2"/><circle cx="31" cy="38" r="3.4"/><path d="M20 31l2 1M41 37l2-1M35 47l1 2"/></g></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path fill="currentColor" d="M5 21c0-9 5-15 16-17-1 11-7 16-16 17zm0 0c2-4 5-7 9-9"/><path d="M5 21c2-4 5-7 9-9" stroke="#1a1307" stroke-width="1.2" fill="none"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para MIFA Pizzería</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="MIFA Pizzería"><svg><use href="#slice"/></svg><span><span class="m">MIFA</span><span class="p">pizzería</span></span></a>
+  <nav class="menu"><a href="#pedido">Pedí</a><a href="#veganas">Veganas</a><a href="#empresas">Empresas</a><a href="#historia">Historia</a><a href="#visitanos">Horarios</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola MIFA! Quería hacer un pedido." href="#"><svg><use href="#wa"/></svg><span>Pedir</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RyMoAgChs7JUxe_IZtsoIkrGbwsCgI3qscGJXVSCmV0TbuDncR0r5p4AwsRU4vxLHJfe7hdahxObn1O7ba0Ar9yH0dyn-snU92XMXUisTpi3Iu_WLBe7SeJ62hR5j09wIEvPne=w1800-h1200-k-no" alt="Pizza de hongos de MIFA" fetchpriority="high">
+ <div class="wrap">
+  <span class="script">Mi Familia</span>
+  <h1 class="anton">Pizzas y empanadas <span class="gold">de familia</span></h1>
+  <p>En Florida desde 1974. Masa casera, empanadas grandes y una carta con opciones veganas de queso hecho en casa. Pedí por WhatsApp para llevar o con envío.</p>
+  <div class="cta"><a href="#pedido" class="btn b-gold">Armá tu pedido</a><a href="#veganas" class="btn b-line">Opciones veganas</a></div>
+  <div class="meta"><span><span class="st">★★★★★</span> <b>4,8</b> · 1.252 reseñas en Google</span><span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+ <div class="seal"><span><small>DESDE</small><b>1974</b><small>EN FLORIDA</small></span></div>
+</section>
+
+<div class="tick" aria-hidden="true"><div class="tr" id="tick"></div></div>
+
+<section id="pedido">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">Hacé tu pedido</span><h2 class="anton">Armalo acá, <span class="gold">mandalo por WhatsApp</span></h2><p>Elegí pizzas, empanadas y bebidas. Te armamos el pedido con el total y lo mandás directo al local.</p></div>
+  <div class="order">
+   <div>
+    <div class="otabs" id="otabs"></div>
+    <div id="panel"></div>
+   </div>
+   <aside class="cart" id="cart">
+    <h3>Tu pedido</h3>
+    <div class="cl" id="cl"></div>
+    <div class="tot"><span>Total</span><b id="tot">$ 0</b></div>
+    <div class="seg" id="mode"><button class="on" data-m="Retiro">Retiro en el local</button><button data-m="Envío">Envío</button></div>
+    <input class="fld" id="adr" placeholder="Dirección de envío" style="display:none">
+    <div class="seg" id="pay"><button class="on" data-p="Efectivo">Efectivo</button><button data-p="Transferencia">Transferencia</button></div>
+    <input class="fld" id="nm" placeholder="Tu nombre" autocomplete="given-name">
+    <input class="fld" id="nt" placeholder="Aclaraciones (ej: bien cocida, sin aceitunas)">
+    <a class="btn b-wa" id="send" href="#"><svg><use href="#wa"/></svg>Enviar pedido</a>
+    <p class="small" id="cnote">El costo de envío se confirma por WhatsApp según la zona.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="vegan" id="veganas">
+ <div class="wrap vgrid">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="script" style="color:var(--vg)">Veganas de verdad</span><h2 class="anton">Las mismas pizzas, <span style="color:var(--vg)">sin nada animal</span></h2>
+   <p>Más de 130 reseñas hablan de nuestras opciones veganas. No es un plato aparte: es la carta de siempre, con queso vegano hecho por nosotros.</p></div>
+   <div class="vpts">
+    <div class="vp"><span class="ic"><svg><use href="#leaf"/></svg></span><span><b>Queso vegano casero</b>Lo hacemos en el local, a base de tofu.</span></div>
+    <div class="vp"><span class="ic"><svg><use href="#leaf"/></svg></span><span><b>Al mismo precio</b>Las veganas cuestan lo mismo que las clásicas.</span></div>
+    <div class="vp"><span class="ic"><svg><use href="#leaf"/></svg></span><span><b>Empanadas veganas</b>Queso y cebolla, hongos y la humita que todos piden.</span></div>
+   </div>
+   <a href="#pedido" class="btn b-gold" style="margin-top:26px" id="goVegan">Ver solo opciones veganas</a>
+  </div>
+  <div class="vlist rv"><h4>Opción vegana</h4><ul id="vl"></ul></div>
+ </div>
+</section>
+
+<section class="biz" id="empresas">
+ <div class="wrap">
+  <div class="sh rv"><span class="script">Empresas y eventos</span><h2 class="anton">¿Almuerzo de oficina o <span class="gold">cumpleaños?</span></h2><p>Calculá cuánto pedir según la cantidad de personas y mandanos la consulta. Entregamos en horario y hacemos factura.</p></div>
+  <div class="calc">
+   <div class="box rv">
+    <label>Personas <span class="gold" id="kP">20</span></label><input type="range" id="rP" min="5" max="80" value="20">
+    <label>¿Qué prefieren? <span class="gold" id="kM">Mitad y mitad</span></label><input type="range" id="rM" min="0" max="2" value="1" step="1">
+    <label>Con opciones veganas <span class="gold" id="kV">20%</span></label><input type="range" id="rV" min="0" max="100" value="20" step="10">
+    <label>Para cuándo</label><input class="fld" id="when" placeholder="Ej: viernes 13 a las 13 h, en Olivos">
+   </div>
+   <div class="res rv">
+    <small>SUGERENCIA PARA</small><div class="big" id="kTot">20 personas</div>
+    <ul id="kList"></ul>
+    <small id="kCost"></small>
+    <a class="btn b-sm" id="bizSend" href="#"><svg><use href="#wa"/></svg>Pedir cotización</a>
+   </div>
+  </div>
+  <div class="trust rv"><div><b>Puntuales</b>Las reseñas de pedidos para empresas destacan que llegó a horario.</div><div><b>Con factura</b>Emitimos la factura para tu empresa.</div><div><b>Empanadas grandes</b>De las más nombradas en Google: 296 reseñas las mencionan.</div></div>
+ </div>
+</section>
+
+<section id="historia" style="background:var(--bg2)">
+ <div class="wrap story">
+  <div class="pics rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RArJzdgfYvQkmZ4kD8yvl8GSYRJ-V50pA3JtkXfOVYTywwdpPAN6EgwNEIHtzLU9Op9Bho7aw2eU7OCyfS7nU92-utxpXfHxwkkEVwiZ96irRbERRsFiwEBDvn95zezrm4wjt4=w800-h1200-k-no" alt="Vidriera de MIFA: Mi Familia, desde 1974 en Florida">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RE6vnXhML_w69WUrCI8jSUwaTDNvwuuJV097ei-psVW7BykPD_IJQcd-xn6kbMDUjld6LOlfDyen8YnzG5E5WgMG5QQ8H2QaQzkkeSUd5B7VovCXqCQXh_atJayRZuWvEZ0W7s82Qs0Fk=w700-h700-k-no" alt="Empanadas de MIFA">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIcYii-OfFv2MxLHWAYQhxvMHrVAsphcM8OU7zrK3Ijx2PjBJk1N_VOelmStRolD8LPTwQOzImG8e-z2P7F1d2AGlLZ9UeFgxWr87qU80MacnhZowC2a1_s0gUbOp2IqMuQDk=w700-h700-k-no" alt="El local de MIFA">
+  </div>
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="script">Nuestra historia</span><h2 class="anton">MIFA es <span class="gold">Mi Familia</span></h2></div>
+   <p>Somos la pizzería de barrio de Florida desde 1974. Mi Familia se convirtió en MIFA, pero la receta sigue siendo la misma: masa hecha en casa, buena muzzarella y empanadas grandes, como las de siempre.</p>
+   <p>En la carta conviven los clásicos porteños, como la fugazzeta rellena y la fainá, con pizzas nuevas y una línea vegana completa.</p>
+   <div class="rowb" style="margin-top:24px"><a class="btn b-gold" href="#pedido">Pedí ahora</a><a class="btn b-line" href="https://www.instagram.com/mifapizzeria/" target="_blank" rel="noopener">@mifapizzeria</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="revs">
+ <div class="wrap">
+  <div class="top rv"><div class="sh" style="margin:0"><span class="script">Lo que dicen</span><h2 class="anton">1.252 reseñas</h2></div><div class="score"><span class="n">4,8</span><div><span class="st">★★★★★</span><br><span style="color:var(--mute)">en Google Maps</span></div></div></div>
+  <div class="kw rv"><span>empanadas<b>296</b></span><span>veganas<b>131</b></span><span>hongos<b>53</b></span><span>pesto<b>29</b></span><span>fainá<b>20</b></span><span>fugazzeta<b>18</b></span><span>humita<b>11</b></span></div>
+  <div class="rgrid" id="revs"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hours rv">
+   <div class="addr">San Martín 2658</div><span style="color:var(--mute)">Florida, Vicente López · Take away y envíos</span><br>
+   <span class="pill" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="htable"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola MIFA! Quería hacer un pedido." href="#"><svg><use href="#wa"/></svg>11 2560-2658</a>
+    <a class="btn b-line b-sm" href="tel:+541147960178">Llamar 4796-0178</a>
+    <a class="btn b-line b-sm" href="https://www.google.com/maps/dir/?api=1&destination=MIFA+Pizzer%C3%ADa+San+Mart%C3%ADn+2658+Florida" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa MIFA Pizzería" src="https://www.google.com/maps?q=MIFA%20Pizzer%C3%ADa%2C%20Gral.%20Jos%C3%A9%20de%20San%20Mart%C3%ADn%202658%2C%20Florida&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="script">Mi Familia · desde 1974</div>
+  <p style="margin-top:8px">MIFA Pizzería · Gral. José de San Martín 2658, Florida · @mifapizzeria</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><span><b id="mbT">$ 0</b> · <span id="mbN">0 productos</span></span><a class="btn b-sm" style="background:#161514;color:#f4efe7" href="#cart">Ver pedido</a></div>
+<a class="fab" data-wa="Hola MIFA! Quería hacer un pedido." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491125602658";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const bindWa=r=>r.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1800)};
+const nf=n=>"$ "+Math.round(n).toLocaleString("es-AR");
+const G=(id,w,h)=>"https://lh3.googleusercontent.com/gps-cs-s/"+id+"=w"+(w||800)+"-h"+(h||520)+"-k-no";
+const LEAF='<span class="vtag"><svg><use href="#leaf"/></svg>vegana</span>';
+
+const ws=["Muzza","Fugazzeta","Empanadas a $4.300","Opciones veganas","Fainá","Take away","Envíos","Desde 1974"];
+const one=ws.map(w=>`<span>${w}</span><i>●</i>`).join("");$("tick").innerHTML=one+one+one+one;
+
+const PIZ=[
+ ["Muzzarella","Muzzarella, salsa de tomate y aceitunas verdes",22000,1,""],
+ ["Napolitana","Muzzarella, salsa de tomate, tomates frescos, ajo y aceitunas negras",27000,1,"ANWiy9RsMM2pigbux5n5VLcJCXKzau4cjuu739zSr4KjRvG1UFzSyYnQb15Whuk_QAaH5JdILKT2hpQr8y5NoDoehUfdIEhhuLkwJHZCvXTQr-anqlNt5agw4RgS-FgRKEF6ht4vaguR"],
+ ["Margherita","Muzzarella, salsa de tomate y albahaca",25000,1,"ANWiy9T0zg1VburMqFuFmfIlicU3rLBzWdJ1XZYBPbKBJEaIfTOSyCVrjyxXPa8mQU5A1Zs46wjA_Q1lN5-1PgSOetAHqboZGtrFD7YidZvm1rVKkcXlUOG6zmNeCXQgQf0L_6pZ2N9k"],
+ ["Fugazzeta","Muzzarella y cebolla",25000,1,""],
+ ["Muzzarella y pesto de rúcula","Salsa de tomate con pesto casero de rúcula y nuez",26000,1,""],
+ ["Hongos, queso y perejil","Muzzarella, salsa de tomate, hongos y perejil",33000,1,"ANWiy9RkBmqlBLFmKCAipuz_lE0nNQ4HFfQpiZyOIE8szo0q3DyNgGNES1PjVwIX84vGDdqxMouwCv_ayNy-UV8O3L6vKBFfxpDs25IpdD3-6eN_dQqwdL3lm6x-12BCGoe6_uIcuamVCQ"],
+ ["Pepperoni","Muzzarella, salsa de tomate y pepperoni",28000,0,"ANWiy9R6sUpADARpCthiPg9lKynkN4tnaEtuC6-3g4rtPo7cFlXMKaultJUE6RFJWwPB2JDh7fF1wcazCvO0rypAkhP0GKmTbP2XVyiO10o8GdSV6XoK8KADNybWaxJCTQqx-kFRIOtU"],
+ ["Jamón y morrón","Muzzarella, salsa de tomate, jamón y morrón",29000,0,"ANWiy9QY42vkTwwI5axZP1r5H0OLfDjao4d4uM6CMCF_yMbJy1yw3YiM-tLXfp-cqkvv0CTWKRJKTUJ9iomMGmUcAR-9PjghkeMRllAAF1-o4dkDgOuNa3kKXrRgrqTd9CTxffQMPMES"],
+ ["Jamón y huevo","Muzzarella, jamón y huevo",35000,0,""],
+ ["Provolone y jamón","Muzzarella, salsa de tomate, provolone y jamón",36000,0,""],
+ ["Queso azul, cherrys y cebolla dulce","Muzzarella, salsa de tomate, queso azul, cherrys frescos y cebolla dulce",36000,0,""]
+];
+const EMP=[["Carne a cuchillo",0],["Carne picante",0],["Pollo",0],["Jamón y queso",0],["Queso y cebolla",0],["Roque y jamón",0],["Hongos",0],["Humita",0],["Queso y cebolla vegana",1],["Hongos vegana",1],["Humita vegana",1]];
+const EP=4300;
+const CLA=[["Fainá","Porción",2500,"ANWiy9Rtmof2vQPObdKe4ZefbTzfSjhTTXGIXDsm3qAOPvA2DaVyAa3m5Wo_w9p7VMjAJXyN9oSP6nPnwguZmmPQcxs7_KxJU7InARzTHftpyv5zb8huQrAOYNpjnHI-W3IxYqsJfqyR_w"],["Zeta rellena","Fugazzeta rellena de muzzarella, cebolla y jamón",9000,""]];
+const BEB=[["Agua sin gas 600 cc",3500],["Agua sin gas 2 L",4000],["Gaseosa línea Coca 500 cc",4500],["Gaseosa línea Coca 1,75 L",6900],["Cerveza Schneider lata 473 cc",5500],["Cerveza Heineken lata 473 cc",6300],["Cerveza artesanal Fred",6900],["Vino El Portillo 750 cc",12000]];
+const cart={};let tab="Pizzas",vegOnly=false;
+const price=k=>{const p=PIZ.find(x=>x[0]===k);if(p)return p[2];if(k.startsWith("Empanada "))return EP;const c=CLA.find(x=>x[0]===k);if(c)return c[2];const b=BEB.find(x=>x[0]===k);return b?b[1]:0};
+const q=k=>cart[k]||0;
+function qty(k){const n=q(k);return n?`<div class="qty"><button data-d="${k}" aria-label="Quitar">−</button><b>${n}</b><button data-i="${k}" aria-label="Agregar">+</button></div>`:`<div class="qty"><button class="add" data-i="${k}" aria-label="Agregar">+</button></div>`}
+const TABS=["Pizzas","Empanadas","Clásicos","Bebidas"];
+function renderTabs(){$("otabs").innerHTML=TABS.map(t=>`<button class="ot${t===tab?" on":""}" data-t="${t}">${t}</button>`).join("")+`<button class="vgt${vegOnly?" on":""}" id="vgt"><svg width="14" height="14"><use href="#leaf"/></svg>Solo veganas</button>`}
+function card(name,desc,pr,veg,img){return `<article class="pc"><div class="ph">${img?`<img loading="lazy" src="${G(img,800,500)}" alt="${name}">`:`<div class="ph0"><svg><use href="#slice"/></svg></div>`}</div><div class="bd"><h3>${name}${veg?LEAF:""}</h3><p>${desc}</p><div class="row"><span class="price">${nf(pr)}</span>${qty(name)}</div></div></article>`}
+function renderPanel(){let h="";
+ if(tab==="Pizzas"){const L=PIZ.filter(p=>!vegOnly||p[3]);h=`<div class="pgrid">${L.map(p=>card(p[0],p[1]+(p[3]?" · también en versión vegana":""),p[2],p[3],p[4])).join("")}</div>`}
+ if(tab==="Empanadas"){const L=EMP.filter(e=>!vegOnly||e[1]);h=`<div class="emp"><div class="big"><img loading="lazy" src="${G("ANWiy9RE6vnXhML_w69WUrCI8jSUwaTDNvwuuJV097ei-psVW7BykPD_IJQcd-xn6kbMDUjld6LOlfDyen8YnzG5E5WgMG5QQ8H2QaQzkkeSUd5B7VovCXqCQXh_atJayRZuWvEZ0W7s82Qs0Fk",900,1100)}" alt="Empanadas"><div class="lbl"><b>${nf(EP)}</b> cada una<br><span style="color:var(--mute)">Grandes, como las de siempre</span></div></div><div><div class="quick"><button class="btn b-line b-sm" data-doc="1">+ Docena surtida</button><button class="btn b-line b-sm" data-doc="v">+ 6 veganas</button></div><div class="elist">${L.map(e=>`<div class="ei"><span>${e[0]}${e[1]?LEAF:""}</span>${qty("Empanada "+e[0])}</div>`).join("")}</div></div></div>`}
+ if(tab==="Clásicos")h=`<div class="pgrid">${CLA.map(c=>card(c[0],c[1],c[2],0,c[3])).join("")}</div>`;
+ if(tab==="Bebidas")h=`<div class="elist">${BEB.map(b=>`<div class="ei"><span>${b[0]} <span class="gold">${nf(b[1])}</span></span>${qty(b[0])}</div>`).join("")}</div>`;
+ $("panel").innerHTML=h}
+function add(k,n){cart[k]=(cart[k]||0)+n;if(cart[k]<=0)delete cart[k];renderPanel();renderCart()}
+$("otabs").addEventListener("click",e=>{const t=e.target.closest(".ot");if(t){tab=t.dataset.t;renderTabs();renderPanel();return}if(e.target.closest("#vgt")){vegOnly=!vegOnly;if(vegOnly&&(tab==="Clásicos"||tab==="Bebidas"))tab="Pizzas";renderTabs();renderPanel()}});
+$("panel").addEventListener("click",e=>{const i=e.target.closest("[data-i]"),d=e.target.closest("[data-d]"),doc=e.target.closest("[data-doc]");
+ if(i){add(i.dataset.i,1);if(q(i.dataset.i)===1)toast("Sumaste "+i.dataset.i.replace("Empanada ","empanada de ").toLowerCase())}
+ if(d)add(d.dataset.d,-1);
+ if(doc){if(doc.dataset.doc==="v"){["Queso y cebolla vegana","Hongos vegana","Humita vegana"].forEach(n=>cart["Empanada "+n]=(cart["Empanada "+n]||0)+2);toast("Sumaste 6 empanadas veganas")}else{["Carne a cuchillo","Carne picante","Pollo","Jamón y queso","Humita","Hongos"].forEach(n=>cart["Empanada "+n]=(cart["Empanada "+n]||0)+2);toast("Sumaste una docena surtida")}renderPanel();renderCart()}});
+let mode="Retiro",pay="Efectivo";
+$("mode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;$("mode").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));$("adr").style.display=mode==="Envío"?"block":"none";upd()});
+$("pay").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pay=b.dataset.p;$("pay").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));upd()});
+["adr","nm","nt"].forEach(i=>$(i).addEventListener("input",upd));
+function totals(){let t=0,n=0;Object.keys(cart).forEach(k=>{t+=price(k)*cart[k];n+=cart[k]});return {t,n}}
+function renderCart(){const ks=Object.keys(cart),{t,n}=totals();
+ $("cl").innerHTML=ks.length?ks.map(k=>`<div class="cli"><span>${cart[k]}× ${k}</span><span>${nf(price(k)*cart[k])}</span></div>`).join(""):'<p class="empty">Todavía no sumaste nada. Elegí de la carta.</p>';
+ $("tot").textContent=nf(t);$("mbT").textContent=nf(t);$("mbN").textContent=n+(n===1?" producto":" productos");$("mbar").classList.toggle("show",n>0);document.body.classList.toggle("hasc",n>0);upd()}
+function msg(){const ks=Object.keys(cart),{t}=totals();const nm=$("nm").value.trim();let m="Hola MIFA! "+(nm?"Soy "+nm+". ":"")+"Quería hacer este pedido:\n";
+ m+=ks.map(k=>"• "+cart[k]+"× "+k).join("\n")+"\nTotal: "+nf(t);
+ m+="\n"+(mode==="Envío"?"Envío a: "+($("adr").value.trim()||"(dirección)"):"Retiro en el local")+" · Pago: "+pay.toLowerCase();
+ const nt=$("nt").value.trim();if(nt)m+="\nAclaraciones: "+nt;return m+"\nGracias!"}
+function upd(){$("send").href=waLink(msg())}
+$("send").target="_blank";$("send").rel="noopener";
+$("send").addEventListener("click",e=>{if(!Object.keys(cart).length){e.preventDefault();toast("Sumá algo de la carta primero")}else if(mode==="Envío"&&!$("adr").value.trim()){e.preventDefault();toast("Escribí la dirección de envío");$("adr").focus()}});
+renderTabs();renderPanel();renderCart();
+$("goVegan").addEventListener("click",()=>{vegOnly=true;tab="Pizzas";renderTabs();renderPanel()});
+
+/* vegan list */
+$("vl").innerHTML=PIZ.filter(p=>p[3]).map(p=>`<li><span>Pizza ${p[0]}</span><span>${nf(p[2])}</span></li>`).join("")+EMP.filter(e=>e[1]).map(e=>`<li><span>Empanada de ${e[0].replace(" vegana","").toLowerCase()}</span><span>${nf(EP)}</span></li>`).join("");
+
+/* business calculator */
+const MX=["Más pizza","Mitad y mitad","Más empanadas"];
+function calc(){const P=+$("rP").value,mx=+$("rM").value,vp=+$("rV").value/100;$("kP").textContent=P;$("kM").textContent=MX[mx];$("kV").textContent=Math.round(vp*100)+"%";
+ const share=[.75,.5,.25][mx];const pizzas=Math.max(1,Math.ceil(P*share*3/8));const emps=Math.ceil(P*(1-share)*3/12)*12;
+ const vpz=Math.round(pizzas*vp),vem=Math.round(emps*vp/6)*6;const avgP=26000;const tot=pizzas*avgP+emps*EP;
+ $("kTot").textContent=P+" personas";
+ $("kList").innerHTML=`<li>🍕 ${pizzas} pizzas${vpz?" ("+vpz+(vpz>1?" veganas)":" vegana)"):""}</li>`+(emps?`<li>🥟 ${emps} empanadas${vem?" ("+vem+" veganas)":""}</li>`:"");
+ $("kCost").textContent="Estimado orientativo: "+nf(tot)+" (calculado con pizzas de "+nf(avgP)+" promedio). El valor final depende de los gustos.";
+ const w=$("when").value.trim();$("bizSend").href=waLink("Hola MIFA! Quería cotizar un pedido para "+P+" personas"+(w?", para "+w:"")+". Pensamos en "+pizzas+" pizzas"+(emps?" y "+emps+" empanadas":"")+(vpz||vem?", con opciones veganas":"")+". ¿Pueden hacer factura? Gracias!")}
+["rP","rM","rV"].forEach(i=>$(i).addEventListener("input",calc));$("when").addEventListener("input",calc);$("bizSend").target="_blank";$("bizSend").rel="noopener";calc();
+
+/* hours: Lun-Sáb 12-15:30 y 19-23:30, Dom 19-23:30 */
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const H={0:[[19,23.5]],1:[[12,15.5],[19,23.5]],2:[[12,15.5],[19,23.5]],3:[[12,15.5],[19,23.5]],4:[[12,15.5],[19,23.5]],5:[[12,15.5],[19,23.5]],6:[[12,15.5],[19,23.5]]};
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const fh=x=>Math.floor(x)+(x%1?":"+String(Math.round((x%1)*60)).padStart(2,"0"):"")+" h";
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60;let txt,on=false;
+ const cur=H[d].find(r=>t>=r[0]&&t<r[1]);
+ if(cur){on=true;txt="Abierto ahora · tomamos pedidos hasta las "+fh(cur[1])}
+ else{const nx=H[d].find(r=>t<r[0]);if(nx)txt="Cerrado · abre hoy a las "+fh(nx[0]);else txt="Cerrado · abre mañana a las "+fh(H[(d+1)%7][0][0])}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on));
+ $("cnote").textContent=(on?"Estamos tomando pedidos. ":"Ahora estamos cerrados: tu pedido queda para cuando abramos. ")+"El costo de envío se confirma por WhatsApp según la zona."}
+status();setInterval(status,60000);
+const tb=$("htable");[1,2,3,4,5,6,0].forEach(i=>{const tr=document.createElement("tr");if(i===nowBA().getDay())tr.className="td";tr.innerHTML=`<td>${DL[i]}</td><td>${H[i].map(r=>fh(r[0])+" a "+fh(r[1])).join(" · ")}</td>`;tb.appendChild(tr)});
+
+/* reviews */
+const RV=[["Julia M.","Organizó un almuerzo para su empresa: pizzas y empanadas deliciosas, llegaron en el horario pactado y le hicieron factura."],["Ailu V.","Destaca la variedad vegana; las empanadas de humita veganas, para ella, son espectaculares."],["Martín S.","Pidió la pizza vegana de pesto de rúcula y fainá: el queso vegano que hacen ellos, muy sabroso."],["Nico P.","Probaron casi todos los gustos y todos buenísimos, con la de pesto como favorita. Precio muy acorde a la calidad."],["Candelaria R.","Materia prima de calidad, rápido y accesible, en un lugar cálido y familiar. Fan de la napo y la humita."],["Carla F.","Pedido para un evento corporativo: llegó a horario y prolijo, con empanadas enormes y una masa muy rica."]];
+$("revs").innerHTML=RV.map(r=>`<article class="rc rv"><span class="st">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+bindWa(document);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
