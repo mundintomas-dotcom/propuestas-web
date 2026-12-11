@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mousa | Cocina árabe y armenia casera en Vicente López</title>
+<meta name="description" content="Mousa, cocina árabe y armenia casera en Av. Maipú 379, Vicente López. Shawarma, falafel, hummus, empanadas árabes y dulces. Delivery, take away y mini market. Pedidos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d3262b;--red2:#a91c20;--ink:#1a1412;--ink2:#2a211d;--cream:#f8f1e6;--sand:#efe3cf;--gold:#c99a3e;--mute:#7a6d62;--line:#e4d6bf;--wa:#25D366;--veg:#4f8a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Outfit,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.015em;line-height:1.05;font-weight:800}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.pat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23c99a3e' stroke-opacity='.22' stroke-width='1.2'%3E%3Cpath d='M28 6l6 16 16 6-16 6-6 16-6-16-16-6 16-6z'/%3E%3Crect x='17' y='17' width='22' height='22' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E")}
+.demobar{background:#000;color:#cfc3b6;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(248,241,230,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:block;width:150px;height:56px;border-radius:12px;overflow:hidden;background:#fff}
+.logo img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.menu{display:flex;gap:24px;font-weight:600;font-size:15px}
+.menu a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15.5px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-red{background:var(--red);color:#fff;box-shadow:0 12px 26px -14px var(--red)}
+.b-red:hover{background:var(--red2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-line{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.b-line:hover{background:rgba(255,255,255,.1)}
+.b-dark{background:var(--ink);color:#fff}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{position:relative;min-height:calc(100svh - 104px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,20,18,.15),rgba(26,20,18,.55) 45%,rgba(26,20,18,.94))}
+.hero .wrap{position:relative;z-index:2;padding:90px 0 60px}
+.tagl{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#f2d8a7}
+.tagl:before{content:"";width:28px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(46px,7.4vw,98px);margin:14px 0 16px;max-width:900px}
+.hero h1 em{font-style:italic;color:#ffb3a8;font-weight:600}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:560px;color:#eadfd2}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 24px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;backdrop-filter:blur(6px)}
+.pill.lt{background:#fff;border-color:var(--line);color:var(--ink);backdrop-filter:none}
+.dot{width:9px;height:9px;border-radius:50%;background:#9a8f85;flex:none}
+.dot.on{background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.22)}
+.stars{color:#f5b301;letter-spacing:1px}
+section{padding:96px 0}
+.sh{max-width:720px;margin-bottom:36px}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.sh h2{font-size:clamp(36px,5vw,62px)}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:12px}
+.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.t3{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:3/4;color:#fff;background:var(--ink)}
+.t3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.t3:hover img{transform:scale(1.05)}
+.t3:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,14,12,.92))}
+.t3 .bd{position:absolute;left:20px;right:20px;bottom:20px;z-index:2}
+.t3 .n{display:inline-block;background:var(--red);border-radius:999px;padding:4px 12px;font-weight:700;font-size:13px;margin-bottom:10px}
+.t3 h3{font-size:34px}
+.t3 p{color:#e8ddd0;font-size:15px;margin:6px 0 14px}
+.order{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;align-items:start}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:70px;z-index:20;background:var(--cream);padding:10px 0;margin-bottom:14px}
+.tabs::-webkit-scrollbar{display:none}
+.tb{white-space:nowrap;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:600;font-size:14.5px}
+.tb.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tb.vg.on{background:var(--veg);border-color:var(--veg)}
+.items{display:grid;gap:10px}
+.it{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 12px 10px 10px}
+.it .ph{width:84px;height:84px;border-radius:14px;overflow:hidden;background:var(--sand);display:grid;place-items:center;color:var(--gold)}
+.it .ph img{width:100%;height:100%;object-fit:cover}
+.it .ph svg{width:36px;height:36px}
+.it h4{font-family:Fraunces,serif;font-size:19px;font-weight:600;line-height:1.15;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.it p{font-size:14px;color:var(--mute);margin-top:3px}
+.tag{font-family:Outfit,sans-serif;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 8px}
+.tag.v{background:#e6f1df;color:var(--veg)}
+.tag.h{background:#fde4e1;color:var(--red)}
+.qty{display:flex;align-items:center;gap:6px;background:var(--cream);border-radius:999px;padding:4px}
+.qty button{width:34px;height:34px;border-radius:50%;background:#fff;font-weight:800;font-size:18px;color:var(--red)}
+.qty button.add{background:var(--red);color:#fff}
+.qty b{min-width:20px;text-align:center}
+.cart{position:sticky;top:86px;background:var(--ink);color:#fff;border-radius:24px;padding:22px}
+.cart h3{font-size:28px}
+.cl{margin:14px 0;display:grid;gap:8px;max-height:250px;overflow:auto}
+.cli{display:flex;justify-content:space-between;gap:10px;font-size:15px;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:8px}
+.cli b{color:#ffb3a8}
+.empty{color:#b8aca0;font-size:15px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(255,255,255,.08);border-radius:14px;padding:4px;margin:10px 0}
+.seg button{border-radius:10px;padding:10px;font-weight:600;font-size:14px;color:#d8ccbf}
+.seg button.on{background:#fff;color:var(--ink)}
+.fld{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:12px 14px;margin-bottom:8px;outline:0;color:#fff;font-size:15px}
+.fld::placeholder{color:#a99c90}
+.fld:focus{border-color:#ffb3a8}
+.cart .btn{width:100%}
+.small{font-size:12.5px;color:#b8aca0;margin-top:10px}
+.mbar{display:none}
+.mesa{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.mesa .sh p{color:#cbbfb2}
+.mesa .kick{color:#ffb3a8}
+.mg{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.ctr{display:flex;align-items:center;gap:18px;margin:22px 0}
+.ctr button{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.1);font-size:26px;font-weight:700}
+.ctr b{font-family:Fraunces,serif;font-size:64px;line-height:1;min-width:80px;text-align:center}
+.ctr span{color:#cbbfb2}
+.mopts{display:flex;gap:8px;flex-wrap:wrap}
+.mopts button{border:1.5px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 15px;font-weight:600;font-size:14.5px}
+.mopts button.on{background:#fff;color:var(--ink);border-color:#fff}
+.board{background:var(--cream);color:var(--ink);border-radius:28px;padding:26px;position:relative}
+.board h3{font-size:28px;margin-bottom:4px}
+.board ul{list-style:none;display:grid;gap:10px;margin:16px 0 20px}
+.board li{display:flex;gap:12px;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.board li b{font-family:Fraunces,serif;font-size:22px;color:var(--red);min-width:42px}
+.board .btn{width:100%}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:center}
+.pics{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
+.pics img{border-radius:20px;width:100%;height:100%;object-fit:cover}
+.pics img:first-child{grid-row:span 2;aspect-ratio:3/4.2}
+.pics img:not(:first-child){aspect-ratio:1/1}
+.story p{color:#4d4038;font-size:17px;margin-top:14px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:14px;color:var(--mute)}
+.feat b{display:block;color:var(--ink);font-size:16px}
+.mkt{background:var(--sand)}
+.kg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.kph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kph img{border-radius:20px;aspect-ratio:3/4;width:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14.5px}
+.enc{display:flex;gap:16px;align-items:center;background:#fff;border-radius:20px;padding:18px;border:1px solid var(--line);margin-top:6px}
+.enc .ic{width:52px;height:52px;border-radius:14px;background:#fde4e1;color:var(--red);display:grid;place-items:center;flex:none}
+.enc .ic svg{width:26px;height:26px}
+.enc b{display:block;font-size:17px}
+.enc span{color:var(--mute);font-size:14.5px}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:Fraunces,serif;font-size:88px;font-weight:800;color:var(--red);line-height:.9}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:15px}
+.kw b{color:var(--red);margin-left:5px}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-size:16px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px}
+.hcard h3{font-size:34px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hcard td:last-child{text-align:right;font-weight:600}
+.hcard tr.td td{color:var(--red);font-weight:700}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.b-ol{border:1.5px solid var(--line);background:#fff}
+.map{border-radius:26px;overflow:hidden;border:1px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--ink);color:#cbbfb2;padding:46px 0 110px;text-align:center}
+footer .logo{margin:0 auto 14px}
+footer .credit{margin-top:14px;font-size:13px;opacity:.8}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;font-weight:600;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .order,.mg,.story,.kg,.visit{grid-template-columns:minmax(0,1fr)}
+ .cart{position:static}
+ .rg{grid-template-columns:minmax(0,1fr)}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:65;background:var(--red);color:#fff;border-radius:16px;padding:12px 14px;align-items:center;justify-content:space-between;gap:12px;font-weight:600;box-shadow:0 16px 30px -12px rgba(0,0,0,.5);transform:translateY(150%);transition:transform .35s}
+ .mbar.show{transform:none}
+ body.hasc .fab{bottom:88px}
+}
+@media (max-width:620px){
+ section{padding:66px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .logo{width:120px;height:46px}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:150px 0 44px}
+ .cta .btn{flex:1 1 100%}
+ .top3{grid-template-columns:minmax(0,1fr);gap:12px}
+ .t3{aspect-ratio:16/11}
+ .it{grid-template-columns:68px minmax(0,1fr);row-gap:8px}
+ .it .ph{width:68px;height:68px}
+ .it .qty{grid-column:2;justify-self:start}
+ .feat{grid-template-columns:minmax(0,1fr)}
+ .board{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="star8" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M24 4l5.6 10.4L40 10l-4.4 10.4L46 24l-10.4 3.6L40 38l-10.4-4.4L24 44l-5.6-10.4L8 38l4.4-10.4L2 24l10.4-3.6L8 10l10.4 4.4z"/><circle cx="24" cy="24" r="6"/></g></symbol>
+<symbol id="pot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v3a8 8 0 0 1-16 0z"/><path d="M2 10h20M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2"/></g></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Mousa, cocina árabe y armenia</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Mousa"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLPsorDdclHNXZhxCeCSCTQqRlQR3x7WTgUE6TQP4KgS0UjUYG3-lJ6eDRPb8HTbJI_vaN2piJLxORXFsJdqMVVNkQsl0OsTkDUDrY1MtBYKfS3qDIrZ6ZUurC3qiUJ0XJjDKh=w600-h800-k-no" alt="Mousa, cocina árabe y armenia"></a>
+  <nav class="menu"><a href="#favoritos">Favoritos</a><a href="#carta">Carta</a><a href="#mesa">Para compartir</a><a href="#nosotros">Nosotros</a><a href="#visitanos">Horarios</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Mousa! Quería hacer un pedido." href="#"><svg><use href="#wa"/></svg><span>Pedir</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUCx41KxQTURUdlaIDk38-nt1SuV7h0wGfT1J_seg7UeWTdmY35z9RO2LZAjZebgVr-Ija5Irfiu5m1NO7SXXTZixp5V-_9Lo22iepkaC-OZALGbEHhgkaECeQrq-4xR-HjKVOuTK3wipl=w1800-h1400-k-no" alt="Shawarma al plato de Mousa" fetchpriority="high">
+ <div class="wrap">
+  <span class="tagl">Cocina árabe y armenia · Vicente López</span>
+  <h1>Comida casera, <em>como en la casa</em> de la familia.</h1>
+  <p>Shawarma, falafel, hummus, empanadas árabes y dulces hechos por nosotros. Comé en el local, llevá o pedí con delivery.</p>
+  <div class="cta"><a href="#carta" class="btn b-red">Armá tu pedido</a><a href="#mesa" class="btn b-line">Mesa para compartir</a></div>
+  <div class="meta"><span class="pill"><span class="stars">★★★★★</span> 4,7 · 383 reseñas</span><span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+</section>
+
+<section id="favoritos" class="pat">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Los más nombrados</span><h2>Lo que todos vienen a buscar</h2><p>Según las reseñas de Google: el shawarma aparece en 67, el falafel en 28 y el hummus en 19.</p></div>
+  <div class="top3">
+   <article class="t3 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMSQdE8YoSuzKZA6GQH8INRwnWq50A-4C3URKraNgN-LPvqVhfueDYcnUlVBY7E2oGXXizPrK2vOebwof_TqRdw5txth8Qz82prLoUyieHPQS8AGRwineulrk5LiSLMXW_LUg88LNQVq9A=w900-h1200-k-no" alt="Shawarma al pan"><div class="bd"><span class="n">67 reseñas</span><h3>Shawarma</h3><p>Lomo en hierbas, tomate, cebolla y salsa de ajo. Al pan o al plato.</p><button class="btn b-red b-sm" data-add="Shawarma al pan">+ Sumar al pedido</button></div></article>
+   <article class="t3 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjupAxGg_bKTdFwQhESQsTAuN6zSxqWGviYrucAihrzz8WSoY8Zz5-I894PxvUIiMj2qVFa8HMPbnPqOyHhJCFkEbk8PZCI8MEZnQsjFjy3khi0M-_MPxwHAs8L6vxjYHZJXRL205Q4ctb=w900-h1200-k-no" alt="Falafel"><div class="bd"><span class="n">28 reseñas</span><h3>Falafel</h3><p>Bocaditos de garbanzos y especias con salsa de tahine. 100% vegetal.</p><button class="btn b-red b-sm" data-add="Falafel al plato">+ Sumar al pedido</button></div></article>
+   <article class="t3 rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDroh3sK7UDfEaJso77dHtJS3NWYO0T3FUWvZL48M9n359_zQnszD4uSxmcDaCtiRpeBAtt3rRorakAU7mhxaySdXVOTKwAhRNrezbU9SwDE-e1exlZHP0T1D51ATvilWSsQWKSVP-AaE=w900-h1200-k-no" alt="Hummus"><div class="bd"><span class="n">19 reseñas</span><h3>Hummus</h3><p>Garbanzos, tahine y limón, suave y cremoso, con pan árabe.</p><button class="btn b-red b-sm" data-add="Hummus">+ Sumar al pedido</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="carta" style="padding-top:20px">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Nuestra carta</span><h2>Armá tu pedido</h2><p>Elegí de la carta y mandanos el pedido por WhatsApp. Te confirmamos el total y el tiempo de entrega.</p></div>
+  <div class="order">
+   <div><div class="tabs" id="tabs"></div><div class="items" id="items"></div></div>
+   <aside class="cart" id="cart">
+    <h3>Tu pedido</h3>
+    <div class="cl" id="cl"></div>
+    <div class="seg" id="mode"><button class="on" data-m="Retiro">Retiro en el local</button><button data-m="Delivery">Delivery</button></div>
+    <input class="fld" id="adr" placeholder="Dirección de entrega" style="display:none">
+    <input class="fld" id="nm" placeholder="Tu nombre">
+    <input class="fld" id="nt" placeholder="Aclaraciones (ej: sin cebolla, extra salsa)">
+    <a class="btn b-wa" id="send" href="#"><svg><use href="#wa"/></svg>Enviar pedido</a>
+    <p class="small" id="cnote">Te respondemos con el total y la demora.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="mesa pat" id="mesa">
+ <div class="wrap mg">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Para compartir</span><h2>Mesa árabe para el grupo</h2><p>Decinos cuántos son y qué les gusta, y te sugerimos una picada completa para probar un poco de todo.</p></div>
+   <div class="ctr"><button id="mMinus" aria-label="Menos">−</button><b id="mN">4</b><button id="mPlus" aria-label="Más">+</button><span>personas</span></div>
+   <div class="mopts" id="mOpt"><button class="on" data-o="mix">De todo un poco</button><button data-o="veg">Vegetariana</button><button data-o="carne">Más carne</button></div>
+  </div>
+  <div class="board rv">
+   <h3 id="mT">Mesa para 4</h3>
+   <span style="color:var(--mute)" id="mS">Sugerencia de la casa</span>
+   <ul id="mL"></ul>
+   <a class="btn b-wa" id="mSend" href="#"><svg><use href="#wa"/></svg>Pedir esta mesa</a>
+  </div>
+ </div>
+</section>
+
+<section id="nosotros">
+ <div class="wrap story">
+  <div class="pics rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_eMlQPtEpEWH19VXcqqocquv9uTr71pAC8dTL-lBqZMyUZWTy3k1uqIqco7seR3kCp68rQH8D0KxT8r630-MMI4nnIJHjvZm-EXhkb5DV91N0OGn16Ak4o2pa3KzllvisNLtp=w900-h1250-k-no" alt="Frente de Mousa en Av. Maipú 379">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TCUONxfV8OF1G6qU1T0If2E5XbSxXUu-UtqLLEbkAFi5TxLgp5GMdphl8V60adWH61IEX5_j-knetvS1tso4bXPJd3fsbv3G_MhVgAfdBsDZuWAK5rvnTe5hUh33FfVPdrkhxGkTkS_y0_=w700-h700-k-no" alt="Trompo de shawarma">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMA5RYICMdebgnG8wxrqNh0GEnHSh0XHXiAitHKEnfOdgBhvvYbiHSh_gNdNTDUdIXFMqs3naenHn1F5qw7okyzJuxRJp5mMHNCAxbWmJdxVkmy3WyxyTgh7QBNb8VlmYIGx0_bdB1Kvk=w700-h700-k-no" alt="Café armenio">
+  </div>
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Nosotros</span><h2>Atendido por sus dueños</h2></div>
+   <p>En Mousa cocinamos las recetas árabes y armenias de siempre, con ingredientes frescos y todo hecho en casa: desde el hummus y el pan hasta la baklawa.</p>
+   <p>Quienes nos visitan dicen que los recibimos como invitados en nuestra casa. Esa es la idea: que te vayas con ganas de volver y, si se puede, con un café armenio de regalo.</p>
+   <div class="feat"><div><b>Todo casero</b>Salsas, masas y dulces propios</div><div><b>Porciones abundantes</b>Lo más repetido en las reseñas</div><div><b>Por encargo</b>Platos especiales para tu reunión</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="mkt pat" id="market">
+ <div class="wrap kg">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Mini Deli Market</span><h2>Llevate Mousa a tu casa</h2><p>Además del restaurante, tenemos heladeras con comida lista para llevar y productos para cocinar árabe en casa.</p></div>
+   <div class="chips"><span>Tahine</span><span>Cous cous</span><span>Premezcla de falafel</span><span>Pan árabe</span><span>Aceitunas negras</span><span>Labneh casero</span><span>Dulces árabes</span><span>Platos listos para calentar</span></div>
+   <div class="enc"><span class="ic"><svg><use href="#pot"/></svg></span><span><b>¿Una reunión especial?</b>Preparamos platos por encargo, como cordero con arroz. Pedilo con anticipación.</span></div>
+   <a class="btn b-dark" style="margin-top:16px" data-wa="Hola Mousa! Quería consultar por un encargo para una reunión." href="#"><svg><use href="#wa"/></svg>Consultar un encargo</a>
+  </div>
+  <div class="kph rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdPLoyhYqImOp8LFnYFy4wRRIlGurnJNnQc3pa2OLPJ6Zr_5qOdROpdPOSinoC6p6WUP_qs9W8PHtQWv03wNSFFZ8UsyrdyFbevl4b-6bi9z49JlfRMI8oV3ObS5fh9XlcJGtgGg=w700-h930-k-no" alt="Heladeras del mini market">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RHBHQycC2mDbf2pbNSYqmjhOJ1veSVP9WpZr67x9-wE-3SwcdEkZdnawQZPYnbiysybPwJzvt4kD5ibdzmQTKLP3H2qf0W3iwTpeuy-YtkeMSMB3y0zkTSAPA5GUOym_hTPr7n6uJOsqs2=w700-h930-k-no" alt="Salón de Mousa">
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>383 opiniones en Google</h2></div><div class="score"><span class="n">4,7</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">en Google Maps</span></span></div></div>
+  <div class="kw rv"><span>shawarma<b>67</b></span><span>falafel<b>28</b></span><span>sabor<b>23</b></span><span>humus<b>19</b></span><span>empanadas<b>7</b></span><span>casa<b>6</b></span><span>yogurt<b>5</b></span></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Av. Maipú 379</h3>
+   <span style="color:var(--mute)">Vicente López · Salón, take away y delivery</span><br>
+   <span class="pill lt" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola Mousa! Quería hacer un pedido." href="#"><svg><use href="#wa"/></svg>11 5588-3805</a>
+    <a class="btn b-ol b-sm" href="tel:+541148737549">Llamar 4873-7549</a>
+    <a class="btn b-ol b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Mousa+Av.+Maip%C3%BA+379+Vicente+L%C3%B3pez" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Mousa" src="https://www.google.com/maps?q=Mousa%20comida%20arabe%20armenia%2C%20Av.%20Maip%C3%BA%20379%2C%20Vicente%20L%C3%B3pez&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer class="pat">
+ <div class="wrap">
+  <span class="logo"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLPsorDdclHNXZhxCeCSCTQqRlQR3x7WTgUE6TQP4KgS0UjUYG3-lJ6eDRPb8HTbJI_vaN2piJLxORXFsJdqMVVNkQsl0OsTkDUDrY1MtBYKfS3qDIrZ6ZUurC3qiUJ0XJjDKh=w600-h800-k-no" alt="Mousa"></span>
+  <p>Especialidades caseras en comidas y dulces árabes · Av. Maipú 379, Vicente López · Lunes a sábados de 11 a 22:30 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><span id="mbN">0 productos</span><a class="btn b-sm" style="background:#fff;color:var(--ink)" href="#cart">Ver pedido</a></div>
+<a class="fab" data-wa="Hola Mousa! Quería hacer un pedido." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491155883805";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1800)};
+const G=id=>"https://lh3.googleusercontent.com/gps-cs-s/"+id+"=w300-h300-k-no";
+const P={
+ hum:"ANWiy9RJ8kFC4ZbH3GyIXPNLlqsKC1gfzQCL4KfdRPoTT_TfzIL-506Kz2gu07JWC6j1WkHj46g2DRfdyoYb3xPL_rmIJ0xSwnbBWnfsNC75IEQ0U-4qM7AyK1jOZZ8FQtUKHXE2pEn4GpI2Oo7Q",
+ ens:"ANWiy9Q9Vgsy1ZtQSfThQr_lKW72gUIzm1gdFp1KYq0KaVk85r4rgGS550ZwV5__iqJfU14N3qz81f0rVTIRBn308PclW98BW9ifNzL-9X1gXQLWIBw6g8z3ElrloY0oqEFO126PMtR-LtUPe-lH",
+ per:"ANWiy9Rxz8lDExs2D4LNieo8T4lRvMhdM720GNwJ8fYwo-7iZSgUx1AJtiuyJed2a6teUijZGoVZStoZecTdvwn38SbQCB0yb32e_rjhDjHaid0nhwES74QdGK6ft1o_ULfVD1BuzxJ44w",
+ fal:"ANWiy9RjupAxGg_bKTdFwQhESQsTAuN6zSxqWGviYrucAihrzz8WSoY8Zz5-I894PxvUIiMj2qVFa8HMPbnPqOyHhJCFkEbk8PZCI8MEZnQsjFjy3khi0M-_MPxwHAs8L6vxjYHZJXRL205Q4ctb",
+ shp:"ANWiy9QMSQdE8YoSuzKZA6GQH8INRwnWq50A-4C3URKraNgN-LPvqVhfueDYcnUlVBY7E2oGXXizPrK2vOebwof_TqRdw5txth8Qz82prLoUyieHPQS8AGRwineulrk5LiSLMXW_LUg88LNQVq9A",
+ shl:"ANWiy9RUCx41KxQTURUdlaIDk38-nt1SuV7h0wGfT1J_seg7UeWTdmY35z9RO2LZAjZebgVr-Ija5Irfiu5m1NO7SXXTZixp5V-_9Lo22iepkaC-OZALGbEHhgkaECeQrq-4xR-HjKVOuTK3wipl",
+ par:"ANWiy9QyrgsnGvCgXW0-6w-QlAzUEfpqcOyO3tOSaEFBT-2yxU6ythbXeX5snB0j17fky6pjsNC62T3spyxeKCf9ltgMDtWCj8QkfYCRw5qHwaydXVuarE8A8lJVN9AvToG2tWZJuSE0KoM4NYCF",
+ fat:"ANWiy9REHsQejCPJ7IgRxe3KawdEUMcokWTPYErpGKba2UeluoiZzXLEFq1Sb_4XW9M2ECl_PLQyqvAVcC_yQH38rl0TkO9H45mWfGT1CxIho_NaaNjuchdw47ua7up3k7MJiUh4jgvj_sy68r44",
+ sam:"ANWiy9Qt37QxE2bIPnLHGShuPNOZoubgKF-RNP9Epa_e56Usf0IijWWK0JI2_jtZqRqZBQEGs1DnVRyDmkFrS40Z3EIuPuJuIpzTDSBtyoslt8Hi-rDz8fcDLABusPI8VEDgwCYWIG0",
+ bak:"ANWiy9RmRLjY1RmLahTk9wSdvQqfEDZE70koz_brd2HxryUqWOiWTawnH9JaDtayxZJBtjWFVnkOOG15IoaQwUkNKPqQ3yw3NAf5tv8pFTV95jLSmG6fw4pzi4MRH4oKBItshJApkITNqA",
+ ded:"ANWiy9Q6tj7TsAapau_XdpAyYNlqeM76II7QFHjhqx_G8Sm_SRhpCUJ-VfKCob1sdjN9ZVfYqsVevTpCmMt4MGW82FjqDk4i45WEEdbWInbQb_Bjn4sQgGzMzqJyO2ZNO-mE9dL_T_eB",
+ caf:"ANWiy9SMA5RYICMdebgnG8wxrqNh0GEnHSh0XHXiAitHKEnfOdgBhvvYbiHSh_gNdNTDUdIXFMqs3naenHn1F5qw7okyzJuxRJp5mMHNCAxbWmJdxVkmy3WyxyTgh7QBNb8VlmYIGx0_bdB1Kvk"
+};
+/* [nombre, descripción, veg, hit, foto] */
+const M={
+ "Platos fríos":[["Hummus","Pasta de garbanzos, tahine y limón",1,1,"hum"],["Mutabel","Pasta de berenjenas ahumadas, tahine y limón",1,0,""],["Muhamara","Puré de pimientos rojos con ajo y nueces",1,0,""],["Laban o Labneh","Yogur natural casero árabe",1,0,""],["Ensalada Tabboule","Perejil, tomate, cebolla, trigo y limón",1,0,"ens"],["Ensalada Belén","Berenjenas, morrones fritos y pasas de uva",1,0,""],["Aceitunas negras premium","Condimentadas con especias",1,0,""]],
+ "Especialidades":[["Shawarma al pan","Lomo en hierbas, tomate, cebolla y salsa de ajo",0,1,"shp"],["Shawarma al plato","Lomo en hierbas con tomate, cebolla y salsa",0,1,"shl"],["Gyro shawarma de bondiola","Bondiola especiada en pan árabe",0,0,""],["Falafel al pan","Bocaditos de garbanzos y especias con tahine",1,1,"fal"],["Falafel al plato","Bocaditos de garbanzos y especias con tahine",1,0,"fal"],["Arroz a la persa","Arroz con pollo, pasas, castañas de cajú y azafrán",0,0,"per"],["Enyadara","Trigo con lentejas y cebollas fritas",1,0,""],["Hojas de parra","Rellenas de carne picada y arroz (12 u.)",0,0,"par"],["Repollo relleno","Hojas de repollo con carne y arroz (5 u.)",0,0,""],["Keppe frito","Carne y trigo relleno de carne (2 u.)",0,0,""],["Keppe al horno","Carne y trigo relleno de carne",0,0,""],["Musaka vegetariana","Lasaña de berenjenas en salsa de tomate",1,0,""],["Subereg","Lasaña de quesos en masa filo",1,0,""]],
+ "Empanadas árabes":[["Fatay","Empanada árabe de carne, cerrada",0,1,"fat"],["Lahmajun","Empanada árabe de carne, abierta",0,0,""],["Sambusak","Empanada de queso en masa filo (2 u.)",1,0,"sam"],["Bollos de verdura","Rellenos de acelga y espinaca",1,0,""],["Knishes de papa","Rellenos de papa y cebolla (4 u.)",1,0,""],["Pan árabe","Casero (7 u.)",1,0,""]],
+ "Dulces y café":[["Baklawa","Hojaldre relleno de nueces (2 u.)",1,1,"bak"],["Deditos","Arrollados de hojaldre rellenos",1,0,"ded"],["Mamoul","Masa seca rellena de nueces",1,0,""],["Halawa","Dulce de sésamo",1,0,""],["Strudel","Hojaldre relleno de manzana",1,0,""],["Café armenio","Servido en su jarrita tradicional",1,0,"caf"]]
+};
+const cart={};let tab="Especialidades",veg=false;
+const TABS=Object.keys(M);
+function qty(k){const n=cart[k]||0;return n?`<div class="qty"><button data-d="${k}" aria-label="Quitar">−</button><b>${n}</b><button data-i="${k}" aria-label="Agregar">+</button></div>`:`<div class="qty"><button class="add" data-i="${k}" aria-label="Agregar">+</button></div>`}
+function rTabs(){$("tabs").innerHTML=TABS.map(t=>`<button class="tb${t===tab?" on":""}" data-t="${t}">${t}</button>`).join("")+`<button class="tb vg${veg?" on":""}" id="vg">Vegetariano</button>`}
+function rItems(){const L=M[tab].filter(x=>!veg||x[2]);$("items").innerHTML=L.length?L.map(x=>`<div class="it"><div class="ph">${x[4]?`<img loading="lazy" src="${G(P[x[4]])}" alt="${x[0]}">`:`<svg><use href="#star8"/></svg>`}</div><div><h4>${x[0]}${x[3]?'<span class="tag h">Favorito</span>':""}${x[2]?'<span class="tag v">Veggie</span>':""}</h4><p>${x[1]}</p></div>${qty(x[0])}</div>`).join(""):'<p style="color:var(--mute)">No hay opciones vegetarianas en esta sección.</p>'}
+function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function rCart(){const ks=Object.keys(cart),n=count();
+ $("cl").innerHTML=ks.length?ks.map(k=>`<div class="cli"><span>${k}</span><b>× ${cart[k]}</b></div>`).join(""):'<p class="empty">Todavía no sumaste nada.</p>';
+ $("mbN").textContent=n+(n===1?" producto en tu pedido":" productos en tu pedido");$("mbar").classList.toggle("show",n>0);document.body.classList.toggle("hasc",n>0);upd()}
+function add(k,d){cart[k]=(cart[k]||0)+d;if(cart[k]<=0)delete cart[k];rItems();rCart()}
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tb");if(!b)return;if(b.id==="vg")veg=!veg;else tab=b.dataset.t;rTabs();rItems()});
+$("items").addEventListener("click",e=>{const i=e.target.closest("[data-i]"),d=e.target.closest("[data-d]");if(i){add(i.dataset.i,1);if(cart[i.dataset.i]===1)toast("Sumaste "+i.dataset.i)}if(d)add(d.dataset.d,-1)});
+document.querySelectorAll("[data-add]").forEach(b=>b.addEventListener("click",()=>{add(b.dataset.add,1);toast("Sumaste "+b.dataset.add)}));
+let mode="Retiro";
+$("mode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;$("mode").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));$("adr").style.display=mode==="Delivery"?"block":"none";upd()});
+["adr","nm","nt"].forEach(i=>$(i).addEventListener("input",upd));
+function upd(){const ks=Object.keys(cart),nm=$("nm").value.trim(),nt=$("nt").value.trim();
+ let m="Hola Mousa! "+(nm?"Soy "+nm+". ":"")+"Quería hacer este pedido:\n"+ks.map(k=>"• "+cart[k]+"× "+k).join("\n");
+ m+="\n"+(mode==="Delivery"?"Delivery a: "+($("adr").value.trim()||"(dirección)"):"Retiro en el local");if(nt)m+="\nAclaraciones: "+nt;
+ $("send").href=waLink(m+"\n¿Me confirman el total? Gracias!")}
+$("send").target="_blank";$("send").rel="noopener";
+$("send").addEventListener("click",e=>{if(!count()){e.preventDefault();toast("Sumá algo de la carta primero")}else if(mode==="Delivery"&&!$("adr").value.trim()){e.preventDefault();toast("Escribí la dirección de entrega");$("adr").focus()}});
+rTabs();rItems();rCart();
+
+/* mesa para compartir */
+let mn=4,mo="mix";
+const MS={mix:{t:"De todo un poco",p:[["Hummus",.25],["Mutabel",.25],["Ensalada Tabboule",.25],["Falafel al plato",.25],["Shawarma al plato",.5],["Fatay",1],["Sambusak",.5],["Baklawa",.5]]},
+ veg:{t:"Mesa vegetariana",p:[["Hummus",.34],["Mutabel",.25],["Muhamara",.25],["Ensalada Tabboule",.34],["Falafel al plato",.5],["Sambusak",.5],["Bollos de verdura",1],["Baklawa",.5]]},
+ carne:{t:"Para los que aman la carne",p:[["Hummus",.25],["Shawarma al plato",.75],["Keppe frito",.5],["Hojas de parra",.17],["Fatay",1],["Lahmajun",.5],["Baklawa",.5]]}};
+function mesa(){const s=MS[mo];$("mN").textContent=mn;$("mT").textContent="Mesa para "+mn;$("mS").textContent=s.t+" · sugerencia de la casa";
+ const L=s.p.map(x=>[x[0],Math.max(1,Math.round(x[1]*mn))]);
+ $("mL").innerHTML=L.map(x=>`<li><b>${x[1]}</b><span>${x[0]}</span></li>`).join("")+'<li><b>☕</b><span>Café armenio para cerrar</span></li>';
+ $("mSend").href=waLink("Hola Mousa! Somos "+mn+" personas y queremos pedir una mesa para compartir ("+s.t.toLowerCase()+"):\n"+L.map(x=>"• "+x[1]+"× "+x[0]).join("\n")+"\n¿Nos confirman el total? Gracias!")}
+$("mPlus").addEventListener("click",()=>{if(mn<20){mn++;mesa()}});$("mMinus").addEventListener("click",()=>{if(mn>2){mn--;mesa()}});
+$("mOpt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;mo=b.dataset.o;$("mOpt").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));mesa()});
+$("mSend").target="_blank";$("mSend").rel="noopener";mesa();
+
+/* reseñas */
+const RV=[["Jonatan C.","Todo fresco y muy auténtico, y los atendieron como si fueran invitados de la casa."],["Rocio","Para ella, puede ser el shawarma más rico de Buenos Aires. Y la baklawa con café, increíble."],["Florencia S.","Cenaron en el local atendidos por sus dueños: sabores que remiten a Medio Oriente de verdad."],["Alejandra Z.","Los shawarmas de lomo y de falafel, increíbles; la salsa de yogur y el hummus, aparte."],["Nataly S.","Encargaron cordero con arroz para una reunión, aunque no estaba en la carta, y se lo prepararon."],["Gero B.","Comida fresca y de calidad, con una relación precio-calidad excelente para ir en grupo."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios: lun a sáb 11 a 22:30 */
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60;let txt,on=false;
+ if(d!==0&&t>=11&&t<22.5){on=true;txt="Abierto ahora · hasta las 22:30 h"}
+ else if(d!==0&&t<11)txt="Cerrado · abre hoy a las 11 h";
+ else txt="Cerrado · abre "+(d===6||d===0?(d===0?"mañana":"el lunes"):"mañana")+" a las 11 h";
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on));
+ $("cnote").textContent=on?"Te respondemos con el total y la demora.":"Ahora estamos cerrados: te respondemos apenas abrimos."}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${i?"11 a 22:30 h":"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
