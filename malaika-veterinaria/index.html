@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malaika Veterinaria | Clínica, cirugía, ecografías y peluquería · Av. Maipú 608, Vicente López</title>
+<meta name="description" content="Malaika Veterinaria en Av. Maipú 608, Vicente López: clínica, cirugía, ecografías, internación, nutrición, odontología, peluquería y pet shop. 4,8 en Google. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#b8613f;--terra2:#94492c;--wood:#8a5a3b;--sand:#f3e9dc;--sand2:#e8d8c3;--cream:#fdf9f4;--ink:#2b2420;--mute:#75685e;--line:#eadfd1;--sage:#7d8f6a;--wa:#25D366;--red:#d2453a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:"DM Serif Text",Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--ink);color:#cfc4b8;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+.emer{background:var(--terra);color:#fff;font-size:14px;font-weight:600;text-align:center;padding:9px 14px}
+.emer a{text-decoration:underline;font-weight:800}
+header{position:sticky;top:0;z-index:50;background:rgba(253,249,244,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;padding:8px 14px;border-radius:10px;background:repeating-linear-gradient(90deg,#8a5a3b 0 9px,#7d5134 9px 10px);color:#fff}
+.logo svg{width:26px;height:26px;color:#f4c9b4}
+.logo b{display:block;font-weight:800;letter-spacing:.2em;font-size:15px;line-height:1}
+.logo small{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;opacity:.9}
+.menu{display:flex;gap:24px;font-weight:600;font-size:15px}
+.menu a:hover{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-terra{background:var(--terra);color:#fff}
+.b-terra:hover{background:var(--terra2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-ghost{border:1.5px solid var(--ink)}
+.b-ghost:hover{background:var(--ink);color:#fff}
+.b-light{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.b-light:hover{background:rgba(255,255,255,.12)}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{position:relative;min-height:calc(100svh - 140px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,22,18,.88) 0%,rgba(30,22,18,.55) 50%,rgba(30,22,18,.1)),linear-gradient(0deg,rgba(30,22,18,.6),transparent 40%)}
+.hero .wrap{position:relative;z-index:2;padding:80px 0 60px}
+.eye{display:inline-block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#f4c9b4}
+.hero h1{font-size:clamp(48px,7vw,96px);margin:14px 0 18px;max-width:780px}
+.hero h1 i{color:#f4c9b4}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:540px;color:#eadfd2}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;backdrop-filter:blur(6px)}
+.pill.lt{background:#fff;color:var(--ink);border-color:var(--line);backdrop-filter:none}
+.dot{width:9px;height:9px;border-radius:50%;background:#a99d92;flex:none}
+.dot.on{background:#3fca7c;box-shadow:0 0 0 4px rgba(63,202,124,.22)}
+.stars{color:#f2b134;letter-spacing:1px}
+.mural{position:absolute;right:24px;bottom:24px;z-index:2;font-size:12px;color:#eadfd2;background:rgba(0,0,0,.35);padding:5px 10px;border-radius:999px}
+section{padding:96px 0}
+.sh{max-width:700px;margin-bottom:38px}
+.kick{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:10px}
+.sh h2{font-size:clamp(38px,5vw,62px)}
+.sh h2 i{color:var(--terra)}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:12px}
+.name{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:44px;align-items:center}
+.name .big{font-family:"DM Serif Text",serif;font-size:clamp(70px,10vw,140px);line-height:.9;color:var(--terra)}
+.name .big small{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:15px;color:var(--mute);letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-top:14px}
+.name p{font-size:18px;color:var(--mute)}
+.name p b{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.stats div{background:var(--sand);border-radius:18px;padding:16px}
+.stats b{display:block;font-family:"DM Serif Text",serif;font-size:32px;color:var(--terra);line-height:1}
+.stats span{font-size:13.5px;color:var(--mute)}
+.svcw{background:var(--sand)}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sv{background:#fff;border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:8px;text-align:left;border:1.5px solid transparent;transition:border-color .2s,transform .2s}
+.sv:hover{border-color:var(--terra);transform:translateY(-3px)}
+.sv .ic{width:46px;height:46px;border-radius:14px;background:var(--sand);display:grid;place-items:center;font-size:23px}
+.sv h3{font-size:22px}
+.sv p{font-size:14px;color:var(--mute)}
+.sv .go{margin-top:auto;font-weight:800;font-size:13.5px;color:var(--terra)}
+.cats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.catimg{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.4;background:var(--sand2)}
+.catimg img{width:100%;height:100%;object-fit:cover}
+.catimg span{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:16px;padding:10px 14px;font-weight:800;font-size:14px}
+.promise{display:grid;gap:12px;margin:22px 0 26px}
+.promise div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.promise i{font-style:normal;font-size:22px;flex:none}
+.promise b{display:block}
+.promise span{font-size:14.5px;color:var(--mute)}
+.age{background:var(--ink);color:#fff}
+.age .sh p{color:#c9bdb1}
+.age .kick{color:#f4c9b4}
+.ag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.abox{background:#3a302a;border-radius:28px;padding:28px}
+.lbl{display:block;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:16px 0 8px}
+.age .lbl{color:#b9ab9e}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--line);border-radius:999px;padding:9px 15px;font-weight:700;font-size:14.5px;background:#fff;transition:all .15s}
+.age .op{background:transparent;border-color:#5a4d44;color:#eadfd2}
+.op.on{background:var(--terra)!important;border-color:var(--terra)!important;color:#fff!important}
+input[type=range]{width:100%;accent-color:var(--terra)}
+.ares{text-align:center}
+.ares .n{font-family:"DM Serif Text",serif;font-size:clamp(90px,12vw,150px);line-height:.9;color:#f4c9b4}
+.ares .u{font-size:18px;color:#c9bdb1}
+.ares .stg{display:inline-block;margin:18px 0 10px;background:var(--terra);border-radius:999px;padding:6px 16px;font-weight:800}
+.ares p{color:#c9bdb1;max-width:420px;margin:0 auto 20px}
+.book{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:0;border-radius:32px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.bimg{position:relative;min-height:480px;background:var(--sand2)}
+.bimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bimg .hrs{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(253,249,244,.95);border-radius:20px;padding:16px;display:grid;gap:6px;font-size:14.5px}
+.bimg .hrs div{display:flex;justify-content:space-between;gap:10px}
+.bimg .hrs b{font-weight:800}
+.bform{padding:36px}
+.bform h2{font-size:44px;margin-bottom:4px}
+.days{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dy{flex:none;width:62px;border:1.5px solid var(--line);border-radius:16px;padding:8px 0;text-align:center;background:#fff}
+.dy small{display:block;font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--mute)}
+.dy b{font-family:"DM Serif Text",serif;font-size:24px;font-weight:400}
+.dy.on{background:var(--terra);border-color:var(--terra);color:#fff}
+.dy.on small{color:#fde4d8}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;outline:0;font-size:15px;background:var(--cream)}
+.inp:focus{border-color:var(--terra)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{margin:16px 0 12px;background:var(--sand);border-radius:16px;padding:13px 15px;font-size:14.5px}
+.bform .btn{width:100%}
+.team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.tph{border-radius:30px;overflow:hidden;aspect-ratio:4/4.6;background:var(--sand2)}
+.tph img{width:100%;height:100%;object-fit:cover}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.pp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center}
+.mono{width:50px;height:50px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-family:"DM Serif Text",serif;font-size:22px;flex:none;position:relative}
+.mono.s{background:var(--sage)}.mono.w{background:var(--wood)}
+.mono:after{content:"Foto";position:absolute;bottom:-5px;right:-7px;background:#fff;color:var(--mute);border:1px solid var(--line);border-radius:999px;font:700 9px "Plus Jakarta Sans",sans-serif;padding:1px 5px}
+.pp b{display:block}
+.pp span{font-size:13.5px;color:var(--mute)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
+.gal img{border-radius:20px;aspect-ratio:1/1;width:100%;object-fit:cover}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:"DM Serif Text",serif;font-size:90px;line-height:.85;color:var(--terra)}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14.5px}
+.kw b{color:var(--terra);margin-left:5px}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-family:"DM Serif Text",serif;font-size:20px;line-height:1.35}
+.rc .pet{align-self:flex-start;background:var(--sand);color:var(--terra2);font-weight:800;font-size:12.5px;padding:3px 10px;border-radius:999px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px}
+.hcard h3{font-size:36px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hcard td:last-child{text-align:right;font-weight:700}
+.hcard tr.td td{color:var(--terra);font-weight:800}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.map{border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--ink);color:#b9ab9e;padding:48px 0 110px;text-align:center}
+footer .logo{display:inline-flex;margin-bottom:14px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:88px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;font-weight:700;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .name,.cats,.ag,.book,.team,.visit{grid-template-columns:minmax(0,1fr)}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rg{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bimg{min-height:360px}
+}
+@media (max-width:620px){
+ section{padding:66px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .logo small{display:none}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:150px 0 50px}
+ .hero:after{background:linear-gradient(180deg,rgba(30,22,18,.2),rgba(30,22,18,.9) 60%)}
+ .mural{display:none}
+ .cta .btn{flex:1 1 100%}
+ .svc{gap:10px}
+ .sv{padding:14px}
+ .sv p{display:none}
+ .sv h3{font-size:18px}
+ .stats b{font-size:26px}
+ .row2,.people{grid-template-columns:minmax(0,1fr)}
+ .bform{padding:22px}
+ .abox{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="lg" viewBox="0 0 32 32"><g fill="currentColor"><path d="M4 27 13 8l5 10-5 9z"/><path d="M13 27l6-11 9 11z" opacity=".75"/><path d="M18 18l4-7 3 6z" opacity=".55"/></g></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Malaika Veterinaria</div>
+<div class="emer">¿Una emergencia? <a data-wa="Hola Malaika! Tengo una EMERGENCIA con mi mascota. ¿Pueden atendernos?" href="#">Escribinos ahora</a> y te decimos cómo seguir.</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Malaika Veterinaria"><svg><use href="#lg"/></svg><span><b>MALAIKA</b><small>Veterinaria</small></span></a>
+  <nav class="menu"><a href="#servicios">Servicios</a><a href="#gatos">Gatos</a><a href="#edad">Su edad</a><a href="#turno">Turnos</a><a href="#equipo">Equipo</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Malaika! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qw7zue7lZHNyCbAVTexi2ea31NkEKzPTx-Q-h7IYOc4bHr382QaQl0F5Y1oLVhWtafS2_-Gb9hAnivZITTzhxejJWFR_ytg5aWnVHhZjEZmvcJ7v-xVM0WrlJWbih_OK28Pa6jHAF-TQ6M=w1600-h2000-k-no" alt="Frente de Malaika Veterinaria con su mural" fetchpriority="high">
+ <div class="wrap">
+  <span class="eye">Veterinaria en Vicente López</span>
+  <h1>Cuidamos a los tuyos <i>como ángeles.</i></h1>
+  <p>Clínica, cirugía, ecografías, internación, nutrición, odontología y peluquería, con un equipo que te explica todo y trata a cada paciente con amor y paciencia.</p>
+  <div class="cta"><a href="#turno" class="btn b-terra">Pedir un turno</a><a href="#servicios" class="btn b-light">Ver servicios</a></div>
+  <div class="meta"><span class="pill"><span class="stars">★★★★★</span> 4,8 · 175 reseñas</span><span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+ <span class="mural">Mural de nuestra fachada · @indigoars</span>
+</section>
+
+<section>
+ <div class="wrap name">
+  <div class="rv"><div class="big">Malaika<small>significa “ángel” en suajili</small></div></div>
+  <div class="rv">
+   <p>Así queremos que se sientan tus mascotas cuando vienen: <b>cuidadas, tranquilas y queridas</b>. Por eso nos tomamos el tiempo de explicarte cada paso, intentamos estresarlas lo menos posible y te acompañamos también en los momentos difíciles.</p>
+   <div class="stats"><div><b>4,8★</b><span>en Google</span></div><div><b>175</b><span>reseñas</span></div><div><b>6</b><span>días por semana</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="svcw" id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Todo en un mismo lugar</h2><p>Tocá un servicio y te armamos el pedido de turno.</p></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section id="gatos">
+ <div class="wrap cats">
+  <div class="catimg rv"><img loading="lazy" src="https://images.unsplash.com/photo-1596272875729-ed2ff7d6d9c5?w=900&h=1000&fit=crop&auto=format&q=75" alt="Gato tranquilo en brazos"><span>🐱 Amigos de los gatos</span></div>
+  <div class="rv">
+   <span class="kick">Consulta felina</span>
+   <h2 style="font-size:clamp(36px,4.6vw,56px)">¿Tu gato odia ir al veterinario? <i style="color:var(--terra)">Acá no.</i></h2>
+   <p style="color:var(--mute);font-size:17px;margin-top:12px">Muchas de nuestras reseñas son de gatos ariscos que se fueron tranquilos. Así los atendemos:</p>
+   <div class="promise">
+    <div><i>🤲</i><span><b>Manejo suave y sin apuro</b>Los revisamos con calma, respetando sus tiempos y su espacio.</span></div>
+    <div><i>🧺</i><span><b>Dejalo en su transportadora</b>Le damos tiempo para que salga solo y se adapte al consultorio.</span></div>
+    <div><i>💬</i><span><b>Respondemos todas tus dudas</b>Antes y después de la consulta, también por WhatsApp.</span></div>
+   </div>
+   <a class="btn b-terra" data-wa="Hola Malaika! Quería un turno para mi gato." href="#"><svg><use href="#wa"/></svg>Turno para mi gato</a>
+  </div>
+ </div>
+</section>
+
+<section class="age" id="edad">
+ <div class="wrap ag">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Calculadora</span><h2>¿Cuántos años tiene en “años humanos”?</h2><p>Los perros y gatos envejecen más rápido que nosotros, y no todos al mismo ritmo. Mirá en qué etapa está y cada cuánto conviene hacerle un chequeo.</p></div>
+   <div class="abox" style="margin-top:24px">
+    <span class="lbl">¿Quién es?</span>
+    <div class="ops" id="aSp"><button class="op" data-v="gato">🐱 Gato</button><button class="op on" data-v="chico">🐶 Perro chico</button><button class="op" data-v="mediano">🐕 Perro mediano</button><button class="op" data-v="grande">🦮 Perro grande</button></div>
+    <span class="lbl">Edad <b id="aYv" style="color:#f4c9b4">5 años</b></span>
+    <input type="range" id="aY" min="1" max="20" value="5">
+    <div class="row2" style="margin-top:14px"><input class="inp" id="aName" placeholder="Su nombre"></div>
+   </div>
+  </div>
+  <div class="ares rv">
+   <div class="n" id="aN">36</div><div class="u">años humanos</div>
+   <span class="stg" id="aS">Adulto</span>
+   <p id="aD"></p>
+   <a class="btn b-terra" id="aSend" href="#"><svg><use href="#wa"/></svg>Pedir su chequeo</a>
+  </div>
+ </div>
+</section>
+
+<section id="turno">
+ <div class="wrap">
+  <div class="book rv">
+   <div class="bimg"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6soZ1ToBWJEJoguhP0EA6MP5KzNKuKLeAavtO3HFM5nEI5dXo7QPfMuXHgcbYxDvEMjQv2SUOOcLzOa2TQdVlotO5dVtNcgdZdW80kox76Ib6v1AsRcf9UHnzgWGuzWxjXfrbog=w900-h1200-k-no" alt="Consulta en Malaika"><div class="hrs"><div><b>Lunes a viernes</b><span>9 a 13 h · 15 a 19 h</span></div><div><b>Sábados</b><span>9 a 13 h</span></div><div><b>Domingos</b><span>Cerrado</span></div></div></div>
+   <div class="bform">
+    <span class="kick">Turnos</span><h2>Pedí tu turno</h2>
+    <span class="lbl">¿Quién viene?</span>
+    <div class="ops" id="bSp"><button class="op on" data-v="Perro">🐶 Perro</button><button class="op" data-v="Gato">🐱 Gato</button><button class="op" data-v="Otro">🐾 Otro</button></div>
+    <span class="lbl">Motivo</span>
+    <div class="ops" id="bWhy"></div>
+    <span class="lbl">Día</span>
+    <div class="days" id="bDay"></div>
+    <span class="lbl">Franja</span>
+    <div class="ops" id="bSlot"><button class="op on" data-v="Mañana (9 a 13 h)">Mañana</button><button class="op" data-v="Tarde (15 a 19 h)">Tarde</button></div>
+    <div class="row2" style="margin-top:14px"><input class="inp" id="bPet" placeholder="Nombre de tu mascota"><input class="inp" id="bYou" placeholder="Tu nombre"></div>
+    <div class="sum" id="bSum"></div>
+    <a class="btn b-wa" id="bSend" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="equipo" style="padding-top:0">
+ <div class="wrap">
+  <div class="team">
+   <div class="tph rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SxBuA-bSOvMYkl3wqgRL97wxvcpAYFQOb834kvtnevTOnU3lSSVx0AeQ_NAztmJcoUycjpHzJtiBpTdnCcOmyNw4KH0BtwkAT_KkeLu_HwZW2_CgSmy9VICabaJ4s2CwDvj2igUQ=w1000-h1150-k-no" alt="El equipo de Malaika con sus perros"></div>
+   <div class="rv">
+    <div class="sh" style="margin-bottom:0"><span class="kick">El equipo</span><h2>Las <i>vetes</i> de Malaika</h2><p>Un equipo de veterinarias, asistentes y especialistas en ecografía que trabaja en conjunto: si hace falta una segunda mirada, está en la misma casa.</p></div>
+    <div class="people">
+     <div class="pp"><span class="mono">P</span><span><b>Pilar (Pili)</b><span>Clínica y nutrición</span></span></div>
+     <div class="pp"><span class="mono s">S</span><span><b>Dra. Sofía</b><span>Cirugía</span></span></div>
+     <div class="pp"><span class="mono w">F</span><span><b>Flor</b><span>Clínica</span></span></div>
+     <div class="pp"><span class="mono">A</span><span><b>Alfon</b><span>Clínica</span></span></div>
+    </div>
+   </div>
+  </div>
+  <div class="gal">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhfpZ7mplM7z-aPTquu2YP1VUM59Ov82gtwY9YCLcRnQNRJeM_jfPexrr3nN1mfVwzUt8Je8jOQp02y4ymfCyVIDsnXx5sJpiETX0n-7cciSDOfPUt29GtrChFCm4xEDKe8zTVsx4A__QG=w600-h600-k-no" alt="Paciente en la camilla">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qn_fhcTxKxQsZAzUe4_U4bvWPzX_okZEy1G8cbjMBT_PvjDgRTTmOrghXv3Vz_AuG42qxQiEYKdj7zm-GzCrr5C7pAt2MSHYcGornbGRNKQCMRK1L9-X0w5RGjZUdot7X1bs3zEW7yrKtC=w600-h600-k-no" alt="Paciente en internación">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMUHGTyqdy8h9h-MZUA85mzdRVs3ibPfi44oGO-VrCctjM2_rM4Ng6Nqdvehpocmu1ZwgCFpM2iTZCATo0WcA-Y4HJU3GtXbbQVOzhHmAHlbYk1Q7frA_KbiK7Uk5ffmY_lczjOQ=w600-h600-k-no" alt="Entrada de la veterinaria">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S8yHQ31NHcU03bX4_YOCTnjFTfcCBP17W1JDwFFwacyXcgW303bv1cFlP6iy1xZe4KXPaHQwHvzPQmADvIUoVeD9biUjrFwOlx0p5_kbW0t5wdp_jRPl6Fz7ZNDcLoxxVNpCLPlSOacNBF=w600-h600-k-no" alt="Revisión de un paciente">
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>Familias <i>felices</i></h2></div><div class="score"><span class="n">4,8</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">175 reseñas en Google</span></span></div></div>
+  <div class="kw rv"><span>felices<b>14</b></span><span>paciencia<b>12</b></span><span>genias<b>11</b></span><span>tratamiento<b>9</b></span><span>dedicación<b>7</b></span><span>vocación<b>6</b></span><span>dieta<b>5</b></span></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Av. Maipú 608</h3>
+   <span style="color:var(--mute)">Vicente López · Veterinaria y pet shop</span><br>
+   <span class="pill lt" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola Malaika! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>11 7366-9664</a>
+    <a class="btn b-ghost b-sm" href="https://www.instagram.com/veterinaria.malaika/" target="_blank" rel="noopener">@veterinaria.malaika</a>
+    <a class="btn b-ghost b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Malaika+Veterinaria+Av.+Maip%C3%BA+608+Vicente+L%C3%B3pez" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Malaika" src="https://www.google.com/maps?q=Malaika%20Veterinaria%2C%20Av.%20Maip%C3%BA%20608%2C%20Vicente%20L%C3%B3pez&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span class="logo"><svg><use href="#lg"/></svg><span><b>MALAIKA</b><small>Veterinaria</small></span></span>
+  <p>Av. Maipú 608, Vicente López · Lun a vie 9 a 13 y 15 a 19 h · Sáb 9 a 13 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Malaika! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491173669664";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MF=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+
+/* servicios */
+const SV=[["🩺","Clínica","Consultas, controles y seguimiento, con historia de cada paciente.","Consulta clínica"],["💉","Vacunas","Planes para cachorros, gatitos y refuerzos anuales.","Vacunas"],["✂️","Cirugía","Castraciones y cirugías, con la Dra. Sofía.","Consulta por cirugía"],["🔬","Ecografías y estudios","Ecografista y estudios complementarios en el lugar.","Ecografía / estudios"],["🏥","Internación","Seguimiento de cerca cuando tu mascota lo necesita.","Consulta"],["🥣","Nutrición","Dietas a medida con seguimiento, para perros y gatos.","Consulta de nutrición"],["🦷","Odontología","Limpiezas dentales para una boca sana.","Limpieza dental"],["🛁","Peluquería","Baño y corte con mucha paciencia.","Peluquería"],["🧓","Mascotas mayores","Controles y tratamientos para acompañar cada etapa.","Chequeo de mascota mayor"],["🏠","A domicilio","Cuando tu mascota no puede venir, vamos.","Atención a domicilio"],["🐱","Gatos","Consulta felina tranquila y sin estrés.","Consulta clínica"],["🛍️","Pet shop","Alimentos, camas, collares y accesorios.","Consulta por pet shop"]];
+$("svc").innerHTML=SV.map((s,i)=>`<button class="sv rv" data-i="${i}"><span class="ic">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p><span class="go">Pedir turno →</span></button>`).join("");
+
+/* turnos */
+const WHY=["Consulta clínica","Vacunas","Consulta por cirugía","Ecografía / estudios","Consulta de nutrición","Limpieza dental","Peluquería","Chequeo de mascota mayor","Atención a domicilio"];
+const st={sp:"Perro",why:"Consulta clínica",slot:"Mañana (9 a 13 h)",day:null};
+$("bWhy").innerHTML=WHY.map(w=>`<button class="op${w===st.why?" on":""}" data-v="${w}">${w}</button>`).join("");
+const days=[];{const d=nowBA();d.setHours(12);let i=0;while(days.length<8&&i<14){const x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()!==0)days.push(x);i++}}
+st.day=days[0];const today=nowBA().getDate();
+$("bDay").innerHTML=days.map((d,i)=>`<button class="dy${i===0?" on":""}" data-i="${i}"><small>${d.getDate()===today?"Hoy":DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+function pick(id,key,f){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st[key]=f?f(b):b.dataset.v;upd()})}
+pick("bSp","sp");pick("bWhy","why");pick("bSlot","slot");pick("bDay","day",b=>days[+b.dataset.i]);
+["bPet","bYou"].forEach(i=>$(i).addEventListener("input",upd));
+const dstr=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MF[d.getMonth()];
+function upd(){if(st.day.getDay()===6&&st.slot.startsWith("Tarde")){st.slot="Mañana (9 a 13 h)";$("bSlot").querySelectorAll("button").forEach((x,i)=>x.classList.toggle("on",i===0));toast("Los sábados atendemos solo a la mañana")}
+ const n=$("bPet").value.trim(),y=$("bYou").value.trim();
+ $("bSum").innerHTML="<b>"+st.why+"</b> para "+(n?"<b>"+n.replace(/</g,"")+"</b>":"tu "+st.sp.toLowerCase())+" · "+dstr(st.day)+" · "+st.slot.split(" (")[0].toLowerCase();
+ $("bSend").href=waLink("Hola Malaika! "+(y?"Soy "+y+". ":"")+"Quería pedir un turno:\n• Mascota: "+st.sp+(n?" ("+n+")":"")+"\n• Motivo: "+st.why+"\n• Día: "+dstr(st.day)+"\n• Franja: "+st.slot+"\n¿Tienen lugar? Gracias!")}
+upd();
+$("svc").addEventListener("click",e=>{const b=e.target.closest(".sv");if(!b)return;const s=SV[+b.dataset.i];st.why=s[3];
+ if(s[1]==="Gatos"){st.sp="Gato";$("bSp").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v==="Gato"))}
+ $("bWhy").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v===st.why));upd();$("turno").scrollIntoView({behavior:"smooth"});toast("Elegiste: "+s[1])});
+
+/* edad humana */
+let asp="chico";
+const FIRST={gato:[15,24],chico:[15,24],mediano:[15,24],grande:[14,22]},PER={gato:4,chico:4,mediano:5,grande:6.5};
+const SEN={gato:10,chico:10,mediano:8,grande:7};
+function human(y){const f=FIRST[asp];if(y<=1)return f[0];if(y===2)return f[1];return Math.round(f[1]+(y-2)*PER[asp])}
+$("aSp").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;asp=b.dataset.v;$("aSp").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));age()});
+["aY","aName"].forEach(i=>$(i).addEventListener("input",age));
+function age(){const y=+$("aY").value,h=human(y),n=$("aName").value.trim().replace(/</g,"");$("aYv").textContent=y+(y===1?" año":" años");$("aN").textContent=h;
+ let stg,d;
+ if(y<2){stg="Joven";d="Está en plena etapa de crecimiento: es clave completar vacunas, desparasitar y evaluar la castración."}
+ else if(y<SEN[asp]){stg="Adulto";d="Etapa de mantenimiento: un chequeo anual con vacunas al día, control de peso y revisión dental."}
+ else{stg="Senior";d="Ya es una mascota mayor: te recomendamos chequeos cada 6 meses, con análisis y seguimiento de su alimentación."}
+ $("aS").textContent=stg;$("aD").textContent=(n?n+": ":"")+d;
+ $("aSend").href=waLink("Hola Malaika! "+(n?"Mi "+(asp==="gato"?"gato":"perro")+" "+n:"Mi "+(asp==="gato"?"gato":"perro"))+" tiene "+y+(y===1?" año":" años")+" (unos "+h+" años humanos, etapa "+stg.toLowerCase()+"). Quería pedir un chequeo. Gracias!")}
+age();
+
+/* reseñas */
+const RV=[["Paola V.","Poncho","Lo llevaron por recomendación y la Dra. Sofía le hizo una cirugía. En todo momento lo notaron tranquilo."],["Agustina P.","Gatita arisca","Buscaba un lugar donde su gata se sintiera cómoda: en Malaika, al revés de siempre, se fue tranquila."],["Candela S.","Sus dos perros","Pili les formuló una dieta excelente y les hace un seguimiento minucioso."],["Nati O.","Emergencias","Las recomienda para todo Vicente López: tienen emergencias y todas las doctoras son unas genias."],["Lucas B.","Cayetano","Lo llevó a una limpieza dental y quedó feliz con el resultado y con el cariño con que lo atendieron."],["Noelia R.","Sus 6 gatos","Llevó a sus seis gatos y destaca el trato con amor y paciencia, y que quedó conforme con los precios."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><span class="pet">${r[1]}</span><p>${r[2]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios */
+const H={1:[[9,13],[15,19]],2:[[9,13],[15,19]],3:[[9,13],[15,19]],4:[[9,13],[15,19]],5:[[9,13],[15,19]],6:[[9,13]],0:null};
+const fh=x=>x+" h";
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ const cur=h&&h.find(r=>t>=r[0]&&t<r[1]);
+ if(cur){on=true;txt="Abierto ahora · hasta las "+fh(cur[1])}
+ else{const nx=h&&h.find(r=>t<r[0]);if(nx)txt="Cerrado · abre hoy a las "+fh(nx[0]);else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+fh(H[k][0][0])}}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?H[i].map(r=>fh(r[0]).replace(" h","")+" a "+fh(r[1])).join(" · "):"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+["bSend","aSend"].forEach(i=>{$(i).target="_blank";$(i).rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
