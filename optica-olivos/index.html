@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Óptica Olivos | Anteojos, lentes de contacto y sol en Av. Maipú 2517</title>
+<meta name="description" content="Óptica Olivos: anteojos recetados, multifocales, anteojos de sol y lentes de contacto. Primeras marcas, promos en efectivo y cuotas. 5 estrellas en Google. Cotizá por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#17304f;--navy2:#0f2238;--sky:#d7ebf5;--sky2:#9fcde3;--teal:#3f8fae;--cream:#fbf8f3;--sand:#f1ebe1;--mute:#66707c;--line:#e3e6ea;--coral:#e8735a;--wa:#25D366;--gold:#f2b632}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--navy2);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--navy2);color:#b9c6d4;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--navy)}
+.logo svg{width:44px;height:22px}
+.logo b{display:block;font-weight:800;letter-spacing:.16em;font-size:15px;line-height:1.1}
+.logo small{display:block;font-family:"DM Serif Display",serif;font-style:italic;font-size:13px;color:var(--teal)}
+.menu{display:flex;gap:26px;font-weight:600;font-size:15px}
+.menu a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-navy{background:var(--navy);color:#fff}
+.b-navy:hover{background:var(--navy2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-ghost{background:#fff;border:1.5px solid var(--line)}
+.b-ghost:hover{border-color:var(--navy)}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{padding:54px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-12%;top:-10%;width:60%;height:120%;background:var(--sky);border-radius:0 0 0 46%;z-index:-1}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#b8bec6;flex:none}
+.dot.on{background:#1fa463;box-shadow:0 0 0 4px rgba(31,164,99,.18)}
+.hero h1{font-size:clamp(50px,7vw,96px);margin:18px 0 18px}
+.hero h1 i{color:var(--teal)}
+.hero p{font-size:clamp(17px,1.6vw,19.5px);color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.proof{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.proof div{display:flex;align-items:center;gap:10px}
+.proof .n{font-family:"DM Serif Display",serif;font-size:40px;line-height:1}
+.stars{color:var(--gold);letter-spacing:1px}
+.proof small{display:block;color:var(--mute);font-size:13px}
+.hp{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:end}
+.hp img{border-radius:26px;width:100%;object-fit:cover}
+.hp .a{aspect-ratio:3/4}
+.hp .b{aspect-ratio:3/4.4;margin-bottom:40px}
+.hp .tag{position:absolute;left:-22px;top:28px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 20px 40px -22px rgba(15,34,56,.45);font-weight:700;font-size:14px;display:flex;gap:10px;align-items:center}
+.hp .tag svg{width:26px;height:14px;color:var(--teal)}
+.promos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:-30px;position:relative;z-index:2}
+.pr{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px;box-shadow:0 20px 40px -34px rgba(15,34,56,.5)}
+.pr .k{display:inline-block;align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);background:#fdebe6;border-radius:999px;padding:4px 10px}
+.pr h3{font-size:30px}
+.pr p{color:var(--mute);font-size:14.5px}
+section{padding:96px 0}
+.sh{max-width:700px;margin-bottom:38px}
+.kick{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.sh h2{font-size:clamp(38px,5vw,62px)}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:12px}
+.cot{background:var(--navy);color:#fff;border-radius:34px;padding:52px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;position:relative;overflow:hidden}
+.cot .sh p{color:#b9c8d8}
+.cot .kick{color:var(--sky2)}
+.cot .steps{display:grid;gap:14px;margin-top:24px}
+.cot .steps div{display:flex;gap:12px;align-items:center;color:#d8e3ee}
+.cot .steps b{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:none}
+.form{background:#fff;color:var(--navy2);border-radius:24px;padding:24px}
+.lbl{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:16px 0 8px}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:600;font-size:14.5px;background:#fff;transition:all .15s}
+.op:hover{border-color:var(--navy)}
+.op.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;outline:0;font-size:15px;background:#f7f9fb}
+.inp:focus{border-color:var(--teal);background:#fff}
+.sum{margin:16px 0 12px;background:var(--sky);border-radius:14px;padding:13px 15px;font-size:14.5px}
+.form .btn{width:100%}
+.small{font-size:12.5px;color:var(--mute);margin-top:10px}
+.face{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.shapes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.shp{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:14px 6px 10px;text-align:center;font-weight:700;font-size:13.5px;transition:all .15s}
+.shp svg{display:block;width:44px;height:54px;margin:0 auto 6px;color:var(--navy)}
+.shp.on{border-color:var(--navy);background:var(--navy);color:#fff}
+.shp.on svg{color:#fff}
+.fres{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px}
+.fres h3{font-size:34px}
+.fres p{color:var(--mute);margin:8px 0 18px}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.fr{background:var(--sky);border-radius:16px;padding:16px 8px 10px;text-align:center;font-weight:700;font-size:13.5px}
+.fr svg{display:block;width:100%;height:40px;color:var(--navy);margin-bottom:6px}
+.brands{background:var(--sand)}
+.bw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.bw span{background:#fff;border:1px solid var(--line);border-radius:16px;height:84px;display:grid;place-items:center;text-align:center;padding:8px;font-weight:800;letter-spacing:.06em;font-size:15px;color:var(--navy)}
+.bw span:nth-child(3n){font-family:"DM Serif Display",serif;font-weight:400;font-size:21px;letter-spacing:0}
+.bw span:nth-child(4n){letter-spacing:.26em;font-weight:600;font-size:13px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.sv .ph{aspect-ratio:16/10;overflow:hidden;background:var(--sky)}
+.sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.sv:hover .ph img{transform:scale(1.05)}
+.sv .bd{padding:18px 20px 20px}
+.sv h3{font-size:25px}
+.sv p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.team{background:var(--navy);color:#fff}
+.team .sh p{color:#b9c8d8}
+.team .kick{color:var(--sky2)}
+.tg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.tph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tph img{border-radius:22px;aspect-ratio:3/4;width:100%;object-fit:cover}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.pp{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center}
+.mono{width:48px;height:48px;border-radius:50%;background:var(--sky);color:var(--navy);display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:22px;flex:none;position:relative}
+.mono:after{content:"Foto";position:absolute;bottom:-5px;right:-7px;background:var(--navy);color:#b9c8d8;border:1px solid rgba(255,255,255,.3);border-radius:999px;font:700 9px Manrope,sans-serif;padding:1px 5px}
+.pp b{display:block}
+.pp span{font-size:13.5px;color:#b9c8d8}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:"DM Serif Display",serif;font-size:92px;line-height:.85;color:var(--navy)}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14.5px}
+.kw b{color:var(--teal);margin-left:5px}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-size:15.5px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--navy2)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px}
+.hcard h3{font-size:36px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hcard td:last-child{text-align:right;font-weight:600}
+.hcard tr.td td{color:var(--teal);font-weight:800}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.map{border-radius:26px;overflow:hidden;border:1px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--navy2);color:#9fb1c4;padding:48px 0 110px;text-align:center}
+footer .logo{justify-content:center;color:#fff;margin-bottom:12px}
+footer .logo small{color:var(--sky2)}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--navy);color:#fff;font-weight:600;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hg,.cot,.face,.tg,.visit{grid-template-columns:minmax(0,1fr)}
+ .promos{grid-template-columns:minmax(0,1fr);margin-top:0}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bw{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .rg{grid-template-columns:minmax(0,1fr)}
+ .cot{padding:32px 22px;border-radius:28px}
+ .hero:before{width:100%;right:-30%;height:60%;top:auto;bottom:0}
+}
+@media (max-width:620px){
+ section{padding:68px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{padding:30px 0 50px}
+ .cta .btn{flex:1 1 100%}
+ .hp .tag{left:8px;top:10px}
+ .svc{grid-template-columns:minmax(0,1fr)}
+ .bw{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .bw span{height:70px;font-size:13px}
+ .bw span:nth-child(3n){font-size:17px}
+ .shapes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .people{grid-template-columns:minmax(0,1fr)}
+ .fres{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="gl" viewBox="0 0 44 22"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="12" r="8"/><circle cx="33" cy="12" r="8"/><path d="M19 11c1.6-1.6 4.4-1.6 6 0M3 10 1 5M41 10l2-5"/></g></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Óptica Olivos</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Óptica Olivos"><svg><use href="#gl"/></svg><span><b>ÓPTICA OLIVOS</b><small>Estilo en tus ojos</small></span></a>
+  <nav class="menu"><a href="#cotizar">Cotizar</a><a href="#armazon">Tu armazón</a><a href="#marcas">Marcas</a><a href="#servicios">Servicios</a><a href="#visitanos">Horarios</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Óptica Olivos! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Consultar</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hg">
+  <div>
+   <span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span>
+   <h1>Estilo <i>en tus ojos.</i></h1>
+   <p>Anteojos recetados, multifocales, anteojos de sol y lentes de contacto de primeras marcas. Te asesoramos con paciencia hasta que encuentres el tuyo, en Av. Maipú 2517, Olivos.</p>
+   <div class="cta"><a href="#cotizar" class="btn b-navy">Cotizá con tu receta</a><a href="#armazon" class="btn b-ghost">¿Qué armazón me queda?</a></div>
+   <div class="proof"><div><span class="n">5,0</span><span><span class="stars">★★★★★</span><small>227 reseñas en Google</small></span></div><div><span class="n">+13</span><span><b style="font-size:14px">años</b><small>en el barrio</small></span></div></div>
+  </div>
+  <div class="hp">
+   <img class="a" src="https://images.unsplash.com/photo-1662848586769-314289d4c8b7?w=900&h=1200&fit=crop&auto=format&q=75" alt="Mujer con anteojos de receta" fetchpriority="high">
+   <img class="b" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ry81zUMnFy8I4TrdYzqVY48M6Mq2weaMqHQVUElulhAjCKXt1AD0UBELSoGSzHPQX5suTWxdejUgYA7854PQL-Nn-lGfkz1EPdYg0BFPT8e-brXftmgInV0VsIlQIIw89S0EurmJNM2kLG=w800-h1170-k-no" alt="El local de Óptica Olivos">
+   <div class="tag"><svg><use href="#gl"/></svg>Cientos de modelos para probarte</div>
+  </div>
+ </div>
+</section>
+
+<div class="wrap promos">
+ <div class="pr rv"><span class="k">Promo</span><h3>2x1 en Crizal</h3><p>Cristales con antirreflejo Crizal: más claridad y más protección, dos al precio de uno.</p></div>
+ <div class="pr rv"><span class="k">Lentes de contacto</span><h3>Acuvue Oasys 2+2</h3><p>Comprás dos cajas y te llevás dos de regalo. Con 10% extra en efectivo o hasta 3 cuotas sin interés.</p></div>
+ <div class="pr rv"><span class="k">Formas de pago</span><h3>Efectivo o cuotas</h3><p>Descuentos pagando en efectivo y opciones en cuotas con tarjeta. Te armamos el presupuesto a tu medida.</p></div>
+</div>
+
+<section id="cotizar">
+ <div class="wrap">
+  <div class="cot rv">
+   <div>
+    <div class="sh" style="margin-bottom:0"><span class="kick">Presupuesto sin cargo</span><h2>Cotizá tus anteojos desde tu casa</h2><p>Contanos qué necesitás y mandanos una foto de tu receta por WhatsApp. Te respondemos con opciones para tu presupuesto, sin presiones.</p></div>
+    <div class="steps"><div><b>1</b>Elegí qué necesitás</div><div><b>2</b>Enviá el pedido y la foto de tu receta</div><div><b>3</b>Te pasamos opciones y precios</div></div>
+   </div>
+   <div class="form">
+    <span class="lbl">¿Qué necesitás?</span>
+    <div class="ops" id="cTipo"><button class="op on" data-v="Anteojos de receta">Anteojos de receta</button><button class="op" data-v="Multifocales">Multifocales</button><button class="op" data-v="Anteojos de sol">Anteojos de sol</button><button class="op" data-v="Sol con aumento">Sol con aumento</button><button class="op" data-v="Lentes de contacto">Lentes de contacto</button></div>
+    <span class="lbl">Cristales</span>
+    <div class="ops" id="cCris"><button class="op on" data-v="Antirreflejo Crizal">Antirreflejo Crizal</button><button class="op" data-v="Filtro de luz azul">Filtro luz azul</button><button class="op" data-v="Fotocromáticos">Fotocromáticos</button><button class="op" data-v="Que me asesoren">Que me asesoren</button></div>
+    <span class="lbl">Armazón</span>
+    <div class="ops" id="cArm"><button class="op on" data-v="Quiero elegir uno nuevo">Quiero uno nuevo</button><button class="op" data-v="Ya tengo armazón">Ya tengo armazón</button></div>
+    <span class="lbl">Pago</span>
+    <div class="ops" id="cPago"><button class="op on" data-v="Efectivo">Efectivo</button><button class="op" data-v="Tarjeta en cuotas">Tarjeta en cuotas</button></div>
+    <span class="lbl">Tu nombre</span>
+    <input class="inp" id="cName" placeholder="Nombre y apellido">
+    <div class="sum" id="cSum"></div>
+    <a class="btn b-wa" id="cSend" href="#"><svg><use href="#wa"/></svg>Pedir presupuesto</a>
+    <p class="small">Después de enviar, adjuntá la foto de tu receta en el chat.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="armazon" style="padding-top:0">
+ <div class="wrap face">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:24px"><span class="kick">Guía de estilo</span><h2>¿Qué armazón te queda mejor?</h2><p>Elegí la forma de tu cara y te mostramos qué estilos la favorecen. Después vení a probártelos: te ayudamos a decidir.</p></div>
+   <div class="shapes" id="shapes"></div>
+  </div>
+  <div class="fres rv">
+   <h3 id="fT">Cara ovalada</h3>
+   <p id="fD"></p>
+   <div class="frames" id="fF"></div>
+   <a class="btn b-navy" id="fSend" href="#" style="width:100%"><svg><use href="#wa"/></svg>Quiero ver estos modelos</a>
+  </div>
+ </div>
+</section>
+
+<section class="brands" id="marcas">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Primeras marcas</span><h2>Trabajamos con las marcas que buscás</h2><p>Diseño, calidad y tu estilo: armazones recetados y anteojos de sol para todos los gustos y presupuestos.</p></div>
+  <div class="bw rv"><span>RAY-BAN</span><span>VOGUE</span><span>Armani Exchange</span><span>REEF</span><span>OPTITECH</span><span>Union Pacific</span><span>TIFFANY</span><span>RUSTY</span><span>VULK</span><span>Jellvet</span><span>USUAL</span><span>ACUVUE</span></div>
+ </div>
+</section>
+
+<section id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Todo para ver bien, y verte bien</h2></div>
+  <div class="svc">
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1761896883591-0f3e5c9bfba7?w=800&h=500&fit=crop&auto=format&q=75" alt="Armazones de receta"></div><div class="bd"><h3>Anteojos de receta</h3><p>Armazones de primeras marcas con cristales a medida de tu receta.</p></div></article>
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1517948430535-1e2469d314fe?w=800&h=500&fit=crop&auto=format&q=75" alt="Multifocales"></div><div class="bd"><h3>Multifocales</h3><p>Lentes progresivos como Varilux, con un armazón que los acompañe.</p></div></article>
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RUob2BS_4do8ISQMUQ48tNo2tUZ5EhR0ZtCnijx550F3PeToo4dRAak8OSw_QIZ3aua1oLM0nTsKDW33HNZHCUibBtppbeeNTnQnF8eUvJbZmibFpP1xXQCX0RqtqKEJSQuftnzsQ0V5O-=w800-h500-k-no" alt="Anteojos de sol"></div><div class="bd"><h3>Anteojos de sol</h3><p>Las últimas tendencias, también con aumento.</p></div></article>
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TSAMaA2dVjyf3DdqJm8UwT3KdVwp7AMuyAyI-7L5l9Z4O9-KEUwdsbq-zdl2S2jnwYdy7ZQD8oKEnlzieFYdYONGeamRH9MeEjJC2jSvDv2bJZrRVDPfxb6PZlcjjGl1k7pIBQPLExx7Yi=w800-h500-k-no" alt="Lentes de contacto"></div><div class="bd"><h3>Lentes de contacto</h3><p>Acuvue y otras marcas, más soluciones y gotas para el cuidado diario.</p></div></article>
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=800&h=500&fit=crop&auto=format&q=75" alt="Cristales con tratamiento"></div><div class="bd"><h3>Cristales con tratamiento</h3><p>Antirreflejo Crizal, filtro de luz azul y fotocromáticos.</p></div></article>
+   <article class="sv rv"><div class="ph"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SSqKyHhATLnqc7IPSsldydQ4LADnkVOU_hGX2WMVTreMvdegP0k7cECFN_iwZ5SFu7ligOulw4FxQk0QqFJbu6ypI1o6BNxYR_e1-znYtLYvMAdczUpxQdbZq3A8_lx3C4OdYDL68N3TK9=w800-h500-k-no" alt="Ajustes y reparaciones"></div><div class="bd"><h3>Ajustes y reparaciones</h3><p>¿Se te torció una patilla o se aflojó un tornillo? Pasá y lo resolvemos en el momento.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="team">
+ <div class="wrap tg">
+  <div class="tph rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SRWe7yshjDOZ7eIbtNK_7FFsQM1dkyDduFzvBvSIYasJgHD5g9C8KyTxdMZxcTTlJcDu_XUg245Kd_N0ewXmhg3UAob0CAQgYEpHaSZoU8pd3saouHREXcLFWmy0St9TWOvnbTM6QkgX1t=w700-h930-k-no" alt="Vitrinas de Óptica Olivos">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9StmPoCMFBwZb-RSScy-36-8q0azZ_2OB_wqNBpNbGgMSkPv_2o9yof_TAYGtlit064nvfyN3W6CpEDEambKfDYHSTJUYUkDah254CRaWirgi-JQ24qE2RilFYVp50rvwjyQx4uwDsZ76Y=w700-h930-k-no" alt="Atención en el mostrador">
+  </div>
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Nuestro equipo</span><h2>Te atendemos como en casa</h2><p>En las reseñas se repite: paciencia para mostrarte modelos, opciones para cada presupuesto y soluciones en el momento.</p></div>
+   <div class="people">
+    <div class="pp"><span class="mono">L</span><span><b>Lucrecia</b><span>Asesoramiento y armazones</span></span></div>
+    <div class="pp"><span class="mono">M</span><span><b>Maribel</b><span>Atención y ajustes</span></span></div>
+    <div class="pp"><span class="mono">E</span><span><b>Eleonora</b><span>Atención y reparaciones</span></span></div>
+    <div class="pp"><span class="mono">B</span><span><b>Benja</b><span>Atención al cliente</span></span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>5 estrellas, 227 veces</h2></div><div class="score"><span class="n">5,0</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">en Google Maps</span></span></div></div>
+  <div class="kw rv"><span>precios<b>18</b></span><span>profesionales<b>13</b></span><span>genias<b>9</b></span><span>paciencia<b>8</b></span><span>cordiales<b>3</b></span><span>eficiencia<b>3</b></span></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Av. Maipú 2517, Olivos</h3>
+   <span class="pill" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola Óptica Olivos! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>11 6435-0868</a>
+    <a class="btn b-ghost b-sm" href="https://www.instagram.com/optica.olivos.ok/" target="_blank" rel="noopener">@optica.olivos.ok</a>
+    <a class="btn b-ghost b-sm" href="https://www.google.com/maps/dir/?api=1&destination=%C3%93ptica+Olivos+Av.+Maip%C3%BA+2517+Olivos" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Óptica Olivos" src="https://www.google.com/maps?q=%C3%93ptica%20Olivos%2C%20Av.%20Maip%C3%BA%202517%2C%20Olivos&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="logo"><svg><use href="#gl"/></svg><span><b>ÓPTICA OLIVOS</b><small>Estilo en tus ojos</small></span></div>
+  <p>Av. Maipú 2517, Olivos · Lunes a viernes de 9 a 20 h · Sábados de 9:30 a 14:30 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Óptica Olivos! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491164350868";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+
+/* cotizador */
+const st={tipo:"Anteojos de receta",cris:"Antirreflejo Crizal",arm:"Quiero elegir uno nuevo",pago:"Efectivo"};
+function pick(id,key){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st[key]=b.dataset.v;cot()})}
+pick("cTipo","tipo");pick("cCris","cris");pick("cArm","arm");pick("cPago","pago");$("cName").addEventListener("input",cot);
+function cot(){const lc=st.tipo==="Lentes de contacto";$("cCris").parentElement;
+ ["cCris","cArm"].forEach(i=>{$(i).style.opacity=lc?.35:1;$(i).style.pointerEvents=lc?"none":"auto"});
+ const n=$("cName").value.trim();
+ $("cSum").innerHTML="<b>"+st.tipo+"</b>"+(lc?"":" · "+st.cris.toLowerCase()+" · "+st.arm.toLowerCase())+" · pago en "+st.pago.toLowerCase();
+ $("cSend").href=waLink("Hola Óptica Olivos! "+(n?"Soy "+n+". ":"")+"Quería un presupuesto:\n• "+st.tipo+(lc?"":"\n• Cristales: "+st.cris+"\n• Armazón: "+st.arm)+"\n• Pago: "+st.pago+"\nLes mando la foto de mi receta. Gracias!")}
+cot();
+
+/* guía de armazones */
+const FACE={
+ ovalada:["Cara ovalada","Tenés las proporciones más equilibradas: te quedan casi todos los estilos. Animate a jugar con formas y colores.",["aviador","cuadrado","redondo"],"M22 4c10 0 16 9 16 23s-7 23-16 23S6 41 6 27 12 4 22 4z"],
+ redonda:["Cara redonda","Buscá armazones con ángulos, que estilizan y alargan el rostro. Evitá los muy redondos y pequeños.",["cuadrado","rectangular","cat-eye"],"M22 8c10 0 17 8 17 19s-7 21-17 21S5 38 5 27 12 8 22 8z"],
+ cuadrada:["Cara cuadrada","Los armazones redondeados u ovalados suavizan la mandíbula marcada. Los finos y al aire también suman.",["redondo","ovalado","aviador"],"M8 6h28l2 22c0 12-6 20-16 20S6 40 6 28z"],
+ corazon:["Cara corazón","Equilibrá la frente más ancha con armazones livianos abajo: al aire, aviadores o redondos finos.",["aviador","redondo","ovalado"],"M6 8c6-4 26-4 32 0 0 14-6 38-16 40C12 46 6 22 6 8z"],
+ alargada:["Cara alargada","Te favorecen armazones anchos y con altura, que acortan visualmente el rostro, como los cuadrados grandes.",["cuadrado","redondo","cat-eye"],"M22 2c9 0 14 8 14 25s-5 25-14 25S8 44 8 27 13 2 22 2z"]
+};
+const FR={
+ aviador:["Aviador",'<path d="M6 8h28c-1 12-5 16-11 16S9 18 6 8zM42 8h28c-3 10-7 16-13 16S43 20 42 8zM34 9c2-2 6-2 8 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>'],
+ cuadrado:["Cuadrado",'<rect x="5" y="7" width="29" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="42" y="7" width="29" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M34 13c2-2 6-2 8 0" fill="none" stroke="currentColor" stroke-width="2.4"/>'],
+ redondo:["Redondo",'<circle cx="20" cy="18" r="13" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="56" cy="18" r="13" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M33 15c2-2 8-2 10 0" fill="none" stroke="currentColor" stroke-width="2.4"/>'],
+ rectangular:["Rectangular",'<rect x="4" y="10" width="31" height="15" rx="4" fill="none" stroke="currentColor" stroke-width="2.6"/><rect x="41" y="10" width="31" height="15" rx="4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M35 14c2-1 4-1 6 0" fill="none" stroke="currentColor" stroke-width="2.4"/>'],
+ "cat-eye":["Cat-eye",'<path d="M3 6l31 4c0 9-5 15-13 15S5 18 3 6zM73 6l-31 4c0 9 5 15 13 15s16-7 18-19z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M34 12c2-1 6-1 8 0" fill="none" stroke="currentColor" stroke-width="2.4"/>'],
+ ovalado:["Ovalado",'<ellipse cx="20" cy="18" rx="15" ry="11" fill="none" stroke="currentColor" stroke-width="2.6"/><ellipse cx="56" cy="18" rx="15" ry="11" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M35 15c2-2 4-2 6 0" fill="none" stroke="currentColor" stroke-width="2.4"/>']
+};
+let fc="ovalada";
+$("shapes").innerHTML=Object.keys(FACE).map(k=>`<button class="shp${k===fc?" on":""}" data-f="${k}"><svg viewBox="0 0 44 54"><path d="${FACE[k][3]}" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>${FACE[k][0].replace("Cara ","")}</button>`).join("");
+function face(){const f=FACE[fc];$("fT").textContent=f[0];$("fD").textContent=f[1];
+ $("fF").innerHTML=f[2].map(k=>`<div class="fr"><svg viewBox="0 0 76 32">${FR[k][1]}</svg>${FR[k][0]}</div>`).join("");
+ $("fSend").href=waLink("Hola Óptica Olivos! Tengo la "+f[0].toLowerCase()+" y me interesan armazones "+f[2].map(k=>FR[k][0].toLowerCase()).join(", ")+". ¿Qué modelos tienen?")}
+$("shapes").addEventListener("click",e=>{const b=e.target.closest(".shp");if(!b)return;fc=b.dataset.f;$("shapes").querySelectorAll(".shp").forEach(x=>x.classList.toggle("on",x===b));face()});
+face();
+
+/* reseñas */
+const RV=[["Susana P.","Es clienta hace trece años: la reciben con cariño, le muestran modelos con paciencia y la ayudan a encontrar lo que mejor le queda."],["Fernando M.","Lucre le recomendó unos armazones espectaculares para sus Varilux, y quedaron perfectos."],["Ramón R.","Le ofrecieron varias alternativas que se ajustaban a su presupuesto, sin presionarlo, y con marcas reconocidas."],["Quintana DJ","Fue apurado con un problema en sus lentes y se lo resolvieron en menos de un minuto, sin cobrarle."],["Marcela B.","La ayudaron a elegir armazón y cristales, con buenas promociones en efectivo y con tarjeta en cuotas."],["Luis F.","Para él, los mejores precios: en otras ópticas el mismo producto es bastante más caro."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios */
+const H={1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9.5,14.5],0:null};
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const fh=x=>Math.floor(x)+(x%1?":30":"")+" h";
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+fh(h[1])}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+fh(h[0]);
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+fh(H[k][0])}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?fh(H[i][0])+" a "+fh(H[i][1]):"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa)});
+document.querySelectorAll("a[data-wa],#cSend,#fSend").forEach(a=>{a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
