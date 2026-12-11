@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAGANA | Peluquería especializada en rulos y pelo con textura · Vicente López</title>
+<meta name="description" content="PAGANA, peluquería especializada en pelo con textura (ondulado, rizado y afro) en Av. Maipú 1078, Vicente López. Diseño de corte, color a medida, protocolos de cuidado y cejas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#bfc08a;--sage2:#8f9160;--sage3:#e7e8cf;--rust:#8a3a1e;--rust2:#6d2c15;--bone:#f5f2ea;--ink:#191814;--mute:#6c6a5f;--line:#e2ddcf;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--bone);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.01em}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--ink);color:#c9c6b8;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(245,242,234,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:44px;height:44px;background:var(--sage);display:grid;place-items:center;font-family:"Instrument Serif",serif;font-size:32px;color:var(--rust);line-height:1;padding-bottom:3px}
+.logo b{font-weight:800;letter-spacing:.3em;font-size:15px}
+.menu{display:flex;gap:26px;font-weight:600;font-size:15px}
+.menu a:hover{color:var(--rust)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-rust{background:var(--rust);color:#fff}
+.b-rust:hover{background:var(--rust2)}
+.b-ink{background:var(--ink);color:#fff}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-ghost{border:1.5px solid var(--ink)}
+.b-ghost:hover{background:var(--ink);color:#fff}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:0}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:calc(100svh - 104px)}
+.hl{padding:60px 50px 60px max(20px,calc((100vw - 1200px)/2));display:flex;flex-direction:column;justify-content:center}
+.tagline{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust)}
+.tagline:before{content:"";width:30px;height:2px;background:var(--rust)}
+.hero h1{font-size:clamp(56px,8vw,118px);margin:16px 0 20px}
+.hero h1 i{color:var(--rust)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;font-size:15px}
+.stars{color:#c78a1c;letter-spacing:1px}
+.dot{width:9px;height:9px;border-radius:50%;background:#b7b3a4;display:inline-block;margin-right:7px}
+.dot.on{background:#2f9e5a;box-shadow:0 0 0 4px rgba(47,158,90,.18)}
+.hr{position:relative;background:var(--sage)}
+.hr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hr .tex{position:absolute;left:-40px;bottom:40px;background:var(--bone);padding:16px 18px;box-shadow:0 24px 40px -24px rgba(0,0,0,.4);display:grid;gap:6px;font-weight:700;font-size:14px}
+.hr .tex span{display:flex;gap:10px;align-items:center}
+.hr .tex i{width:22px;height:10px;border-top:2px solid var(--rust);border-radius:50%}
+.strip{background:var(--rust);color:#f5e9df;padding:14px 0;overflow:hidden;white-space:nowrap}
+.strip .tr{display:inline-flex;gap:30px;animation:mq 34s linear infinite;font-family:"Instrument Serif",serif;font-size:26px;font-style:italic}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0}
+.sh{max-width:720px;margin-bottom:40px}
+.kick{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin-bottom:10px}
+.sh h2{font-size:clamp(44px,6vw,76px)}
+.sh h2 i{color:var(--rust)}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:14px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hw{background:#fff;border:1px solid var(--line);padding:28px}
+.hw b{font-family:"Instrument Serif",serif;font-size:58px;color:var(--sage2);line-height:1;display:block}
+.hw h3{font-size:30px;margin:8px 0 8px}
+.hw p{color:var(--mute)}
+.tex-sec{background:var(--sage3)}
+.ttabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.tt{background:#fff;border:1.5px solid var(--line);padding:14px;text-align:left;transition:all .15s}
+.tt small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--sage2)}
+.tt b{font-family:"Instrument Serif",serif;font-size:28px;font-weight:400}
+.tt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tt.on small{color:var(--sage)}
+.tpanel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;background:#fff;border:1px solid var(--line)}
+.tpanel .ph{position:relative;min-height:420px;background:var(--sage)}
+.tpanel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tpanel .bd{padding:36px}
+.tpanel h3{font-size:46px}
+.tpanel .lead{color:var(--mute);margin:10px 0 18px;font-size:16.5px}
+.tips{display:grid;gap:10px;margin-bottom:22px}
+.tips div{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+.tips div:before{content:"";width:8px;height:8px;background:var(--rust);margin-top:8px;flex:none}
+.rec{border-top:1px solid var(--line);padding-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.rec span{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-right:6px}
+.rec button{background:var(--sage3);padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.rec button.on{background:var(--rust);color:#fff}
+.menuw{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+.mtabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:70px;z-index:20;background:var(--bone);padding:10px 0;margin-bottom:12px}
+.mtabs::-webkit-scrollbar{display:none}
+.mt{white-space:nowrap;border:1.5px solid var(--line);background:#fff;padding:9px 15px;font-weight:700;font-size:14px;border-radius:999px}
+.mt.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.items{display:grid;gap:10px}
+.it{background:#fff;border:1px solid var(--line);padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center}
+.it h4{font-family:"Instrument Serif",serif;font-size:26px;font-weight:400;line-height:1.1}
+.it .pr{font-weight:800;font-size:18px;text-align:right;white-space:nowrap}
+.it .pr small{display:block;font-weight:600;font-size:12px;color:var(--mute)}
+.it p{grid-column:1;color:var(--mute);font-size:14.5px}
+.it .tg{display:flex;gap:6px;flex-wrap:wrap;grid-column:1}
+.it .tg span{font-size:12px;font-weight:700;background:var(--sage3);padding:3px 9px;border-radius:999px}
+.it .tg span.ph{background:#f6e3da;color:var(--rust)}
+.it .add{grid-column:2;grid-row:2/span 2;justify-self:end;align-self:end;border:1.5px solid var(--ink);padding:8px 14px;border-radius:999px;font-weight:700;font-size:13.5px}
+.it .add.on{background:var(--ink);color:#fff}
+.cart{position:sticky;top:86px;background:var(--ink);color:#fff;padding:24px}
+.cart h3{font-size:36px}
+.cl{margin:14px 0;display:grid;gap:8px;max-height:240px;overflow:auto}
+.cli{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:8px}
+.cli b{white-space:nowrap}
+.empty{color:#a9a597;font-size:14.5px}
+.tot{display:grid;gap:4px;margin:6px 0 14px}
+.tot div{display:flex;justify-content:space-between;font-size:14.5px;color:#c9c6b8}
+.tot div.big{color:#fff;font-size:15px}
+.tot div.big b{font-family:"Instrument Serif",serif;font-size:40px;font-weight:400}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(255,255,255,.08);padding:4px;border-radius:999px;margin-bottom:10px}
+.seg button{padding:9px;border-radius:999px;font-weight:700;font-size:13.5px;color:#c9c6b8}
+.seg button.on{background:var(--sage);color:var(--ink)}
+.fld{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:12px 14px;outline:0;color:#fff;font-size:15px;margin-bottom:8px}
+.fld::placeholder{color:#a9a597}
+.cart .btn{width:100%;margin-top:4px}
+.small{font-size:12.5px;color:#a9a597;margin-top:10px}
+.mbar{display:none}
+.colorc{background:var(--rust);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;padding:44px}
+.colorc h2{font-size:clamp(38px,4.5vw,58px)}
+.colorc p{color:#f0d9cd;margin-top:10px;max-width:620px}
+.team{background:var(--ink);color:#fff}
+.team .sh p{color:#b5b1a3}
+.team .kick{color:var(--sage)}
+.tgal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:10px;margin-bottom:30px}
+.tgal img{width:100%;height:100%;object-fit:cover}
+.tgal img:first-child{grid-row:span 2}
+.people{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.pp{border:1px solid #33322c;padding:18px 12px;text-align:center}
+.mono{width:62px;height:62px;margin:0 auto 10px;background:var(--sage);color:var(--rust);display:grid;place-items:center;font-family:"Instrument Serif",serif;font-size:32px;position:relative}
+.mono:after{content:"Foto";position:absolute;bottom:-6px;right:-8px;background:var(--ink);color:#aaa;border:1px solid #555;border-radius:999px;font:700 9px Figtree,sans-serif;padding:1px 5px}
+.pp b{display:block;font-family:"Instrument Serif",serif;font-size:26px;font-weight:400}
+.pp span{font-size:13px;color:#b5b1a3}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:"Instrument Serif",serif;font-size:104px;line-height:.8;color:var(--rust)}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.kw span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14.5px}
+.kw b{color:var(--rust);margin-left:5px}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-family:"Instrument Serif",serif;font-size:23px;line-height:1.25}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:1px solid var(--line);padding:30px}
+.hcard h3{font-size:44px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hcard td:last-child{text-align:right;font-weight:600}
+.hcard tr.td td{color:var(--rust);font-weight:800}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.map{border:1px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block;filter:sepia(.25) saturate(.8)}
+footer{background:var(--ink);color:#a9a597;padding:50px 0 110px;text-align:center}
+footer .logo{justify-content:center;color:#fff;margin-bottom:14px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;font-weight:600;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hg,.tpanel,.menuw,.visit{grid-template-columns:minmax(0,1fr)}
+ .hl{padding:50px 20px 40px}
+ .hr{min-height:440px}
+ .hr .tex{left:16px;bottom:16px}
+ .how,.rg{grid-template-columns:minmax(0,1fr)}
+ .ttabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tpanel .ph{min-height:300px}
+ .cart{position:static}
+ .colorc{grid-template-columns:minmax(0,1fr);padding:30px 22px}
+ .people{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tgal{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+ .tgal img:first-child{grid-column:span 2;grid-row:auto}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:65;background:var(--rust);color:#fff;border-radius:16px;padding:12px 14px;align-items:center;justify-content:space-between;gap:12px;font-weight:700;box-shadow:0 16px 30px -12px rgba(0,0,0,.5);transform:translateY(150%);transition:transform .35s}
+ .mbar.show{transform:none}
+ body.hasc .fab{bottom:88px}
+}
+@media (max-width:620px){
+ section{padding:70px 0}
+ .wrap{width:min(1200px,100% - 32px)}
+ .logo b{font-size:13px;letter-spacing:.24em}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .cta .btn{flex:1 1 100%}
+ .hr{min-height:380px}
+ .tpanel .bd{padding:22px}
+ .tpanel h3{font-size:38px}
+ .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .it{grid-template-columns:minmax(0,1fr)}
+ .it .pr{text-align:left}
+ .it .add{grid-column:1;grid-row:auto;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para PAGANA</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="PAGANA"><span class="mark">P.</span><b>PAGANA</b></a>
+  <nav class="menu"><a href="#textura">Tu textura</a><a href="#servicios">Servicios</a><a href="#color">Color</a><a href="#equipo">Equipo</a><a href="#visitanos">Horarios</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola PAGANA! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="hg">
+  <div class="hl">
+   <span class="tagline">Especialistas en pelo con textura</span>
+   <h1>Tus rulos, <i>como nunca</i> los viste.</h1>
+   <p>Peluquería en Vicente López para pelo ondulado, rizado y afro. Cada visita empieza con un diagnóstico: diseñamos el corte según tu textura y tu rutina, y te vas sabiendo cómo cuidarlo en casa.</p>
+   <div class="cta"><a href="#servicios" class="btn b-rust">Ver servicios y precios</a><a href="#textura" class="btn b-ghost">¿Cuál es mi textura?</a></div>
+   <div class="meta"><span><span class="stars">★★★★★</span> <b>4,9</b> · 214 reseñas en Google</span><span><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+  </div>
+  <div class="hr">
+   <img src="https://images.unsplash.com/photo-1712641966810-611ff1503c6d?w=1200&h=1500&fit=crop&auto=format&q=75" alt="Pelo rizado definido" fetchpriority="high">
+   <div class="tex"><span><i></i>Ondulado</span><span><i></i>Rizado</span><span><i></i>Afro</span><span><i></i>Lacio también</span></div>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="tr" id="strip"></div></div>
+
+<section>
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Cómo trabajamos</span><h2>Un corte pensado <i>para tu pelo</i>, no para el espejo del salón</h2></div>
+  <div class="how">
+   <div class="hw rv"><b>01</b><h3>Diagnóstico</h3><p>Miramos tu pelo, cómo crece y cómo te peinás, y escuchamos lo que querés.</p></div>
+   <div class="hw rv"><b>02</b><h3>Diseño</h3><p>Cortamos según tu textura y tu forma de llevarlo, para que funcione en tu día a día.</p></div>
+   <div class="hw rv"><b>03</b><h3>Tu rutina</h3><p>Te mostramos cómo finalizarlo y qué productos usar, para que en casa quede igual.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="tex-sec" id="textura">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Guía de texturas</span><h2>¿Cuál es <i>tu</i> textura?</h2><p>Elegí la que más se parece a tu pelo y te contamos cómo la trabajamos y qué servicios te recomendamos.</p></div>
+  <div class="ttabs rv" id="ttabs"></div>
+  <div class="tpanel rv">
+   <div class="ph"><img id="tImg" src="" alt=""></div>
+   <div class="bd">
+    <h3 id="tT"></h3>
+    <p class="lead" id="tD"></p>
+    <div class="tips" id="tTips"></div>
+    <div class="rec" id="tRec"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios y precios</span><h2>Armá tu turno</h2><p>Sumá los servicios que querés y mirá el total estimado. 10% de descuento en efectivo y 3 cuotas sin interés desde $100.000.</p></div>
+  <div class="menuw">
+   <div><div class="mtabs" id="mtabs"></div><div class="items" id="items"></div></div>
+   <aside class="cart" id="cart">
+    <h3>Tu turno</h3>
+    <div class="cl" id="cl"></div>
+    <div class="tot"><div><span>Subtotal</span><span id="sub">$ 0</span></div><div id="cuotas"><span>Tarjeta</span><span>—</span></div><div class="big"><span>Efectivo (-10%)</span><b id="tot">$ 0</b></div></div>
+    <div class="seg" id="pro"><button class="on" data-v="Sin preferencia">Sin preferencia</button><button data-v="Con alguien del equipo">Elijo profesional</button></div>
+    <input class="fld" id="pName" placeholder="¿Con quién? (Gino, Alfie, Sandra…)" style="display:none">
+    <input class="fld" id="nm" placeholder="Tu nombre">
+    <a class="btn b-wa" id="send" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+    <a class="btn b-ghost" style="border-color:#fff;color:#fff;margin-top:8px" href="http://paganapeluqueria.site.agendapro.com/ar" target="_blank" rel="noopener">Reservar en la agenda online</a>
+    <p class="small">Los servicios marcados con “desde” varían según largo y cantidad de pelo. Precios sujetos a cambios.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="color">
+ <div class="wrap">
+  <div class="colorc rv">
+   <div><span class="kick" style="color:var(--sage)">Consulta de color sin cargo</span><h2>¿Querés un cambio y no sabés qué hacerte?</h2><p>Sandra, nuestra colorista, mira tu pelo, te cuenta qué se puede hacer y te arma un presupuesto a medida. Es el primer paso para iluminaciones, contouring, mechas, tinturas y correcciones. Sin compromiso.</p></div>
+   <a class="btn b-wa" data-wa="Hola PAGANA! Quería una consulta de color. Les mando una foto de mi pelo." href="#"><svg><use href="#wa"/></svg>Mandar foto de mi pelo</a>
+  </div>
+ </div>
+</section>
+
+<section class="team" id="equipo">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">El equipo</span><h2>Gente que <i>sabe de rulos</i></h2><p>Lo que más se repite en las reseñas: que escuchan lo que querés, te explican cada paso y te enseñan a cuidar tu pelo.</p></div>
+  <div class="tgal rv">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6xzzqqwV5gRJhaSLuCDVV_MvIMUP8txaHff9n46A237CO20dTIihUsxmEGfOt7YtzW1FOQNXTbYbeXovE6o7JUzwaOJrj6XHUIQvYvNDcrkE64cB902nMsrSrjuPcbhetR7UGiA=w1200-h900-k-no" alt="El salón de PAGANA">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ru7LpnFfbRD5uiar7XkuFBwlPovEHg8bxI0bvVl2cDIc1IUQTFUehu5u8NUthpSz0JByxUlBg1fZ5gzndA34QbfS7MtPu48G7Ph7Z4uPkOoNv42LP12hvQlW8e0-hnxPzxT9R5=w600-h800-k-no" alt="Trabajando en el salón">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3qWlaNjiNoRB9aKFhnIoqwdMcWcZNIlZhsEU1TTmw4X8zk5Cumpz6yaMp38eHjGgJeGuXcrMYNCYHKDu1CovH0cLLyZmBAJZK3Bp1_e-6qJEnRTBaeoapb3HCV760NFydbMTo=w600-h800-k-no" alt="Interior de PAGANA">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R83dQrlwu9BRPLlvtdaaYiMt5hktu3eUSc_ikghugyV9cAw3QCxovM8nqoyYqOvxwBAiLrA4BQjIpu65zp6UPBsiNT2s5q5nWbfwiPlt3OeiGDaAYAQLQlNfyKQFFgjOw9egrV=w600-h800-k-no" alt="Salón luminoso">
+   <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rm_QmZ-zi6osSO2ZPwTbTaPObfRkx4dk7L2CzIBfJC7Zkb0tjg6iSsNTyvIwmICFUuMCrTaxYeX-x6itKvvXuJp2UYn2dfFgF3d6YfpEGkIuYh_asEwGzCShaugaiSYZUObrAVxZJNy3gl=w600-h800-k-no" alt="Equipo de PAGANA trabajando">
+  </div>
+  <div class="people">
+   <div class="pp rv"><div class="mono">G</div><b>Gino</b><span>Corte y definición de rulos</span></div>
+   <div class="pp rv"><div class="mono">S</div><b>Sandra</b><span>Colorista</span></div>
+   <div class="pp rv"><div class="mono">A</div><b>Alfie</b><span>Diseño de corte</span></div>
+   <div class="pp rv"><div class="mono">L</div><b>Lucho</b><span>Diseño de corte</span></div>
+   <div class="pp rv"><div class="mono">J</div><b>Juli</b><span>Diseño de corte</span></div>
+   <div class="pp rv"><div class="mono">E</div><b>Ema</b><span>Estilista</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>Salieron <i>felices</i></h2></div><div class="score"><span class="n">4,9</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">214 reseñas en Google</span></span></div></div>
+  <div class="kw rv"><span>rulos<b>33</b></span><span>onda<b>21</b></span><span>feliz<b>15</b></span><span>el corte<b>11</b></span><span>ambiente<b>7</b></span><span>cómoda<b>7</b></span><span>colorista<b>6</b></span></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Av. Maipú 1078</h3>
+   <span style="color:var(--mute)">Vicente López</span><br><br>
+   <span><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola PAGANA! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>11 2286-6228</a>
+    <a class="btn b-ghost b-sm" href="https://www.google.com/maps/dir/?api=1&destination=PAGANA+Av.+Maip%C3%BA+1078+Vicente+L%C3%B3pez" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa PAGANA" src="https://www.google.com/maps?q=PAGANA%20peluquer%C3%ADa%2C%20Av.%20Maip%C3%BA%201078%2C%20Vicente%20L%C3%B3pez&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="logo"><span class="mark">P.</span><b>PAGANA</b></div>
+  <p>Cortamos todas las texturas · Av. Maipú 1078, Vicente López · Mar a vie 10:30 a 19 h · Sáb 10 a 17 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><span id="mbT">$ 0</span><a class="btn b-sm" style="background:#fff;color:var(--ink)" href="#cart">Ver turno</a></div>
+<a class="fab" data-wa="Hola PAGANA! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491122866228";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1800)};
+const nf=n=>"$ "+Math.round(n).toLocaleString("es-AR");
+const U=(id,w,h)=>"https://images.unsplash.com/photo-"+id+"?w="+w+"&h="+h+"&fit=crop&auto=format&q=75";
+
+const ST=["Ondulado","Rizado","Afro","Lacio","Diseño de corte","Color a medida","Protocolos de cuidado","Definición de rulos","Cejas"];
+const one=ST.map(s=>s+" ·").join(" ");$("strip").innerHTML="<span>"+one+" "+one+" "+one+" "+one+"</span>";
+
+/* servicios [nombre, precio, desde, foto previa, duración, descripción] */
+const M={
+ "Cortes":[["Diseño de corte mujer",75000,0,0,"1 h 10 min","Todas las texturas. Diagnóstico, visagismo, lavado, corte, styling y tu rutina para casa."],["Diseño de corte hombre",45000,0,0,"50 min","Todas las texturas, con diagnóstico, lavado, corte y styling."],["Barba (adicional)",15000,0,0,"15 min","Arreglo y perfilado, junto con tu corte."],["Rapado",25000,0,0,"20 min","A máquina, prolijo y parejo."],["Corte de puntas",30000,0,0,"",""],["Corte de flequillo",30000,0,0,"",""]],
+ "Rulos y peinados":[["Definición de rulos",50000,1,0,"30 min","Para mantener tus rulos definidos e hidratados entre cortes. Te enseñamos a repetirlo en casa. Hasta largo/XL $90.000."],["Peinado con cambio de textura",50000,1,0,"45 min","Brushing, planchita u ondas para un evento. Hasta largo/XL $75.000."]],
+ "Color":[["Consulta de color",0,0,0,"15 min","Sin cargo: Sandra ve tu pelo y te arma un presupuesto."],["Raíz",120000,0,0,"1 h 30 min","Cubrimos crecimiento y canas con tu mismo tono."],["Raíz Express · Color 10",135000,0,0,"50 min","Actúa en 10 minutos: salís unos 40 minutos antes."],["Baño de luz",70000,0,0,"45 min","Mantiene el color fresco y le devuelve el brillo."],["Mechas con tintura",120000,1,1,"1 h 55 min","Profundidad y dimensión sin decolorar. Hasta $210.000 en pelo XL."],["Tintura completa",135000,1,1,"1 h 50 min","De raíz a puntas. Hasta $240.000 en pelo XL con volumen."],["Contorno / Contouring",185000,1,1,"2 h 50 min","Luz alrededor del rostro, sin iluminación completa."],["Decoloración completa (corto)",170000,0,1,"3 h","Cambio total en pelo corto, con baño de luz o color fantasía."],["Corrección de color",0,0,1,"55 min","Con presupuesto: Sandra arma un plan cuidando la fibra."]],
+ "Tratamientos":[["Máscara cosmética",55000,0,0,"35 min","Hidrata y devuelve el brillo a un pelo sano."],["Protocolo Hidratante y Antifrizz",95000,0,0,"1 h","Morphosis Ultimate Care, para pelo seco y con frizz."],["Protocolo de Fuerza",95000,0,0,"1 h","Morphosis Repair, para pelo tratado o elástico."],["Protocolo Hidronutritivo",105000,0,0,"1 h","Morphosis Sublimis Oil con ampolla, para pelo opaco."],["Reparación Intensiva Absolut Repair",120000,0,0,"1 h","Absolut Repair Molecular."],["Protocolo Metal Detox",120000,0,0,"1 h","Limpia y protege la fibra antes de decolorar."],["Reparación Intensiva K18",140000,0,0,"1 h","Para pelo muy dañado."]],
+ "Cejas":[["Perfilado de cejas",30000,0,0,"30 min","Diseño personalizado, solo con pinza."],["Laminado de cejas",42000,0,0,"30 min","Más definidas y con volumen, sin tintes. Kit de cuidado de regalo."],["Perfilado + laminado",68000,0,0,"1 h","El combo completo. Dura de 3 a 6 semanas."]]
+};
+const ALL={};Object.values(M).flat().forEach(s=>ALL[s[0]]=s);
+const TABS=Object.keys(M);let tab="Cortes";const picked=[];
+function rTabs(){$("mtabs").innerHTML=TABS.map(t=>`<button class="mt${t===tab?" on":""}" data-t="${t}">${t}</button>`).join("")}
+function price(s){return s[1]===0?(s[0]==="Consulta de color"?"Gratis":"Presupuesto"):(s[2]?"<small>desde</small>":"")+nf(s[1])}
+function rItems(){$("items").innerHTML=M[tab].map(s=>`<div class="it"><h4>${s[0]}</h4><div class="pr">${price(s)}</div>${s[5]?`<p>${s[5]}</p>`:""}<div class="tg">${s[4]?`<span>${s[4]}</span>`:""}${s[3]?'<span class="ph">Antes mandanos una foto</span>':""}</div><button class="add${picked.includes(s[0])?" on":""}" data-s="${s[0]}">${picked.includes(s[0])?"Agregado ✓":"+ Agregar"}</button></div>`).join("")}
+function togg(n){const i=picked.indexOf(n);if(i>=0)picked.splice(i,1);else{picked.push(n);toast("Agregaste "+n)}rItems();rCart();rRec()}
+$("mtabs").addEventListener("click",e=>{const b=e.target.closest(".mt");if(!b)return;tab=b.dataset.t;rTabs();rItems()});
+$("items").addEventListener("click",e=>{const b=e.target.closest(".add");if(b)togg(b.dataset.s)});
+let pro="Sin preferencia";
+$("pro").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pro=b.dataset.v;$("pro").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));$("pName").style.display=pro==="Sin preferencia"?"none":"block";upd()});
+["pName","nm"].forEach(i=>$(i).addEventListener("input",upd));
+function sum(){return picked.reduce((a,n)=>a+ALL[n][1],0)}
+function rCart(){const s=sum();
+ $("cl").innerHTML=picked.length?picked.map(n=>`<div class="cli"><span>${n}</span><b>${ALL[n][1]?(ALL[n][2]?"desde ":"")+nf(ALL[n][1]):(n==="Consulta de color"?"Gratis":"A presupuestar")}</b></div>`).join(""):'<p class="empty">Todavía no agregaste servicios.</p>';
+ $("sub").textContent=nf(s);$("tot").textContent=nf(s*.9);
+ $("cuotas").innerHTML=s>=100000?"<span>Tarjeta</span><span>3 cuotas de "+nf(s/3)+" sin interés</span>":"<span>Tarjeta</span><span>"+nf(s)+"</span>";
+ $("mbT").textContent=picked.length+(picked.length===1?" servicio · ":" servicios · ")+nf(s*.9)+" efectivo";$("mbar").classList.toggle("show",picked.length>0);document.body.classList.toggle("hasc",picked.length>0);upd()}
+function upd(){const nm=$("nm").value.trim(),pn=$("pName").value.trim();const foto=picked.some(n=>ALL[n][3]);
+ $("send").href=waLink("Hola PAGANA! "+(nm?"Soy "+nm+". ":"")+"Quería pedir un turno para:\n"+picked.map(n=>"• "+n).join("\n")+"\nProfesional: "+(pro==="Sin preferencia"?"sin preferencia":(pn||"a elegir"))+"\nTotal estimado: "+nf(sum())+(foto?"\nLes mando una foto de mi pelo para el presupuesto.":"")+"\n¿Qué días tienen? Gracias!")}
+$("send").target="_blank";$("send").rel="noopener";
+$("send").addEventListener("click",e=>{if(!picked.length){e.preventDefault();toast("Agregá al menos un servicio")}});
+rTabs();rItems();rCart();
+
+/* texturas */
+const TX=[
+ {k:"Tipo 1",n:"Lacio",img:"1544717304-a2db4a7b16ee",d:"Pelo sin curvatura, que cae recto desde la raíz. También lo cortamos: el diseño se adapta a cómo cae y cómo te peinás.",t:["Cortes con movimiento para darle cuerpo","Máscara o protocolo si está opaco o sin brillo","Brushing u ondas para un evento"],r:["Diseño de corte mujer","Máscara cosmética","Peinado con cambio de textura"]},
+ {k:"Tipo 2",n:"Ondulado",img:"1564141696939-9eb6e957ccfc",d:"Forma una S suave, con raíz más lisa y ondas hacia las puntas. Suele tender al frizz y a perder la onda si se corta como un pelo lacio.",t:["Cortamos respetando cómo se forma la onda","Un protocolo antifrizz le da definición","Te enseñamos a armar la onda sin calor"],r:["Diseño de corte mujer","Protocolo Hidratante y Antifrizz","Definición de rulos"]},
+ {k:"Tipo 3",n:"Rizado",img:"1665923148259-3340e61d3ff2",d:"Rulos con forma de espiral o tirabuzón bien marcados. Necesitan hidratación y un corte que distribuya el volumen.",t:["Diagnóstico de cómo se arma cada rulo","Corte para que el volumen quede parejo","Rutina y productos para definir en casa"],r:["Diseño de corte mujer","Definición de rulos","Protocolo Hidronutritivo"]},
+ {k:"Tipo 4",n:"Afro",img:"1707162740878-087394a935c7",d:"Rizos muy cerrados, en zigzag o espiral pequeña, con mucho volumen. Es la textura más frágil: pide mucha nutrición y cuidado.",t:["Corte que respeta la forma natural","Protocolos de fuerza y nutrición","Te asesoramos sobre productos para tu rizo"],r:["Diseño de corte mujer","Protocolo de Fuerza","Definición de rulos"]}
+];
+let tx=2;
+$("ttabs").innerHTML=TX.map((x,i)=>`<button class="tt${i===tx?" on":""}" data-i="${i}"><small>${x.k.toUpperCase()}</small><b>${x.n}</b></button>`).join("");
+function rTex(){const x=TX[tx];$("tImg").src=U(x.img,900,1100);$("tImg").alt="Pelo "+x.n.toLowerCase();$("tT").textContent="Pelo "+x.n.toLowerCase();$("tD").textContent=x.d;
+ $("tTips").innerHTML=x.t.map(s=>`<div>${s}</div>`).join("");rRec()}
+function rRec(){const x=TX[tx];$("tRec").innerHTML="<span>Te recomendamos</span>"+x.r.map(n=>`<button class="${picked.includes(n)?"on":""}" data-s="${n}">${picked.includes(n)?"✓ ":"+ "}${n}</button>`).join("")}
+$("ttabs").addEventListener("click",e=>{const b=e.target.closest(".tt");if(!b)return;tx=+b.dataset.i;$("ttabs").querySelectorAll(".tt").forEach(t=>t.classList.toggle("on",t===b));rTex()});
+$("tRec").addEventListener("click",e=>{const b=e.target.closest("button");if(b)togg(b.dataset.s)});
+rTex();
+
+/* reseñas */
+const RV=[["Lucía P.","Tienen especialistas en rulos, así que saben cómo tratar tu pelo. Alfie y Gino cortan espectacular, y Sandra es una genia del color."],["Naty F.","Llegó con miedo y el pelo frágil por una mala experiencia; Gino le explicó cómo volver a sus rulos naturales sin maltratarlo."],["Mar S.","Es difícil conseguir servicio de rulos y ondas en zona norte: para ella esta pelu vale oro."],["Florencia M.","Sandra trabajó su pelo con rulos, la asesoró en cada detalle y el corte y el color quedaron hermosos."],["Julieta O.","El sistema de reservas, los recordatorios y la información previa son impecables: piensan en cada detalle."],["Laura G.","Volvió con Alfie porque el corte, además de quedar bien, sigue creciendo bien los meses siguientes."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios */
+const H={2:[10.5,19],3:[10.5,19],4:[10.5,19],5:[10.5,19],6:[10,17],0:null,1:null};
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const fh=x=>Math.floor(x)+(x%1?":30":"")+" h";
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+fh(h[1])}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+fh(h[0]);
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+fh(H[k][0])}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?fh(H[i][0])+" a "+fh(H[i][1]):"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
