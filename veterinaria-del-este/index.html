@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veterinaria Del Este | Clínica veterinaria en Florida, Vicente López</title>
+<meta name="description" content="Veterinaria Del Este: clínica, cirugía, laboratorio, vacunas, chip, peluquería y atención a domicilio en Florida, Vicente López. 4,9 en Google con más de 500 reseñas. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--v:#7448d6;--v2:#5a33b8;--v3:#efe9fc;--v4:#f7f4fe;--ink:#1d1630;--mute:#6b6480;--line:#e6e0f2;--bg:#fbfaf7;--wood:#d9b98a;--wa:#25D366;--red:#e0483d;--ok:#1fa463}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3,.bg{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.02em;line-height:1.05}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--ink);color:#cfc8e2;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:40px;height:40px;color:var(--v)}
+.logo b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:20px;font-weight:800;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.menu{display:flex;gap:26px;font-weight:600;font-size:15px}
+.menu a:hover{color:var(--v)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15.5px;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-v{background:var(--v);color:#fff;box-shadow:0 12px 26px -14px var(--v)}
+.b-v:hover{background:var(--v2)}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-ghost{background:#fff;border:1.5px solid var(--line)}
+.b-ghost:hover{border-color:var(--v)}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{padding:56px 0 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--v3),transparent 68%);z-index:-1}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#b9b2c8;flex:none}
+.dot.on{background:var(--ok);box-shadow:0 0 0 4px rgba(31,164,99,.18)}
+.hero h1{font-size:clamp(44px,6.2vw,80px);font-weight:800;margin:18px 0 18px}
+.hero h1 em{font-style:normal;color:var(--v)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19.5px);color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 26px}
+.proof{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.gbadge{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.gbadge .n{font-family:"Bricolage Grotesque",sans-serif;font-size:30px;font-weight:800;line-height:1}
+.stars{color:#f5a623;letter-spacing:1px;font-size:15px}
+.gbadge small{display:block;color:var(--mute);font-size:13px}
+.hp{position:relative}
+.hp .main{border-radius:30px;overflow:hidden;aspect-ratio:4/3.2;box-shadow:0 40px 70px -40px rgba(60,30,120,.55);background:var(--v3)}
+.hp .main img{width:100%;height:100%;object-fit:cover}
+.hp .tag{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(40,20,90,.35);display:flex;gap:12px;align-items:center;max-width:270px}
+.hp .tag .ic{width:42px;height:42px;border-radius:12px;background:var(--v3);color:var(--v);display:grid;place-items:center;flex:none}
+.hp .tag .ic svg{width:22px;height:22px}
+.hp .tag b{display:block;font-size:15px}
+.hp .tag span{font-size:13px;color:var(--mute)}
+.hp .chip2{position:absolute;right:-10px;top:24px;background:var(--v);color:#fff;border-radius:16px;padding:12px 16px;font-weight:700;font-size:14px;box-shadow:0 20px 40px -20px var(--v)}
+.hp .chip2 b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:26px;line-height:1}
+.strip{background:var(--v);color:#fff;padding:16px 0;overflow:hidden;white-space:nowrap}
+.strip .tr{display:inline-flex;gap:34px;animation:mq 32s linear infinite;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;align-items:center}
+.strip svg{width:18px;height:18px;opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.sh{max-width:700px;margin-bottom:38px}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--v);margin-bottom:12px}
+.sh h2{font-size:clamp(36px,4.8vw,58px);font-weight:800}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:12px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;cursor:pointer;text-align:left}
+.sv:hover{transform:translateY(-4px);box-shadow:0 24px 40px -26px rgba(60,30,120,.45)}
+.sv .ph{aspect-ratio:4/3;background:var(--v3);overflow:hidden}
+.sv .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.sv:hover .ph img{transform:scale(1.06)}
+.sv .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sv h3{font-size:21px;font-weight:700}
+.sv p{font-size:14.5px;color:var(--mute)}
+.sv .go{margin-top:auto;padding-top:8px;font-weight:700;font-size:14px;color:var(--v)}
+.sv.big{grid-column:span 2}
+.sv.big .ph{aspect-ratio:16/8}
+.book{background:var(--ink);color:#fff;border-radius:36px;padding:56px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:46px;position:relative;overflow:hidden}
+.book:after{content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(116,72,214,.55),transparent 70%)}
+.book .sh p{color:#bdb5d4}
+.book .kick{color:#c4b0ff}
+.steps{display:grid;gap:12px;margin-top:22px}
+.steps div{display:flex;gap:12px;align-items:center;color:#d8d1ec}
+.steps b{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:14px;flex:none}
+.form{background:#fff;color:var(--ink);border-radius:26px;padding:24px;position:relative;z-index:2}
+.lbl{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:16px 0 8px}
+.lbl:first-child{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:600;font-size:14.5px;display:inline-flex;align-items:center;gap:7px;background:#fff;transition:all .15s}
+.op:hover{border-color:var(--v)}
+.op.on{background:var(--v);border-color:var(--v);color:#fff}
+.op svg{width:18px;height:18px}
+.days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.days::-webkit-scrollbar{display:none}
+.dy{flex:none;border:1.5px solid var(--line);border-radius:16px;padding:10px 0;width:66px;text-align:center;background:#fff}
+.dy small{display:block;font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase}
+.dy b{font-family:"Bricolage Grotesque",sans-serif;font-size:22px}
+.dy.on{background:var(--v);border-color:var(--v);color:#fff}
+.dy.on small{color:#e4dbff}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;outline:0;font-size:15px;background:var(--v4)}
+.inp:focus{border-color:var(--v);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{margin-top:18px;background:var(--v4);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--mute)}
+.sum b{color:var(--ink)}
+.form .btn{width:100%;margin-top:14px}
+.urg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.ucard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px}
+.ucard.red{background:#fff3f2;border-color:#f6cfcb}
+.ucard h3{font-size:28px;font-weight:800;margin-bottom:6px}
+.ucard p{color:var(--mute)}
+.chk{display:grid;gap:8px;margin:18px 0}
+.ck{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid #f1dcd9;border-radius:14px;padding:12px 14px;font-weight:600;text-align:left;transition:all .15s}
+.ck i{width:22px;height:22px;border-radius:7px;border:2px solid #e9b7b1;flex:none;display:grid;place-items:center;font-style:normal;color:#fff;font-size:14px}
+.ck.on{border-color:var(--red)}
+.ck.on i{background:var(--red);border-color:var(--red)}
+.ures{font-size:14.5px;color:#8a3a33;margin-bottom:14px;min-height:22px}
+.note{font-size:12.5px;color:var(--mute);margin-top:12px}
+.rem .vac{display:flex;align-items:center;gap:16px;background:var(--v4);border-radius:18px;padding:16px;margin:16px 0}
+.rem .vac .cal{width:66px;flex:none;border-radius:14px;overflow:hidden;text-align:center;background:#fff;border:1px solid var(--line)}
+.rem .vac .cal small{display:block;background:var(--v);color:#fff;font-weight:700;font-size:12px;padding:3px 0;text-transform:uppercase}
+.rem .vac .cal b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:28px;padding:4px 0}
+.rem .vac p{font-size:14.5px}
+.team{background:var(--v4)}
+.tg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.tph{border-radius:28px;overflow:hidden;aspect-ratio:16/11;background:var(--v3)}
+.tph img{width:100%;height:100%;object-fit:cover}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.pp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center}
+.mono{width:50px;height:50px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;flex:none;position:relative}
+.mono:after{content:"Foto";position:absolute;bottom:-5px;right:-6px;background:#fff;color:var(--mute);border:1px solid var(--line);border-radius:999px;font:600 9px "DM Sans",sans-serif;padding:1px 5px}
+.pp b{display:block;font-size:16px}
+.pp span{font-size:13.5px;color:var(--mute)}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.vals div{background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.vals b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:26px;color:var(--v);line-height:1.1}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
+.big4{display:flex;align-items:center;gap:14px}
+.big4 .n{font-family:"Bricolage Grotesque",sans-serif;font-size:84px;font-weight:800;color:var(--v);line-height:.9}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.kw button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14.5px}
+.kw button b{color:var(--v);margin-left:4px}
+.kw button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.kw button.on b{color:#c4b0ff}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-size:15.5px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.rc .pet{display:inline-block;background:var(--v3);color:var(--v2);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;align-self:flex-start}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px}
+.hcard h3{font-size:30px;font-weight:800}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hcard td:last-child{text-align:right;font-weight:600}
+.hcard tr.today td{color:var(--v);font-weight:700}
+.ct{display:grid;gap:10px}
+.ct a{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px}
+.ct a span.i{width:38px;height:38px;border-radius:12px;background:var(--v3);color:var(--v);display:grid;place-items:center;flex:none}
+.ct a span.i svg{width:19px;height:19px}
+.map{border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:420px}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+footer{background:var(--ink);color:#bdb5d4;padding:48px 0 110px}
+.fg{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo b{color:#fff}
+footer .logo svg{color:#a98bff}
+footer .credit{margin-top:18px;font-size:13px;text-align:center;opacity:.8}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;font-weight:600;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hg,.book,.urg,.tg,.visit{grid-template-columns:minmax(0,1fr)}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rg{grid-template-columns:minmax(0,1fr)}
+ .book{padding:34px 22px;border-radius:28px}
+}
+@media (max-width:620px){
+ section{padding:68px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{padding:30px 0 56px}
+ .cta .btn{flex:1 1 100%}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .sv{border-radius:18px}
+ .sv .bd{padding:12px}
+ .sv h3{font-size:17px}
+ .sv p{display:none}
+ .sv .go{font-size:13px}
+ .sv.big .ph{aspect-ratio:16/9}
+ .hp .tag{left:10px;bottom:12px}
+ .hp .chip2{right:10px;top:12px}
+ .people,.vals{grid-template-columns:minmax(0,1fr)}
+ .vals{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .vals div{padding:10px}
+ .vals b{font-size:21px}
+ .row2{grid-template-columns:minmax(0,1fr)}
+ .ucard{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="lg" viewBox="0 0 48 48"><g fill="currentColor"><path d="M17 3h12a2 2 0 0 1 2 2v12H21a4 4 0 0 1-4-4z"/><path d="M45 17v12a2 2 0 0 1-2 2H31V21a4 4 0 0 1 4-4z"/><path d="M31 45H19a2 2 0 0 1-2-2V31h10a4 4 0 0 1 4 4z"/><path d="M3 31V19a2 2 0 0 1 2-2h12v10a4 4 0 0 1-4 4z"/></g></symbol>
+<symbol id="paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6" cy="9.5" rx="2.1" ry="2.7"/><ellipse cx="10" cy="5.6" rx="2.1" ry="2.8"/><ellipse cx="14.4" cy="5.6" rx="2.1" ry="2.8"/><ellipse cx="18.3" cy="9.5" rx="2.1" ry="2.7"/><path d="M12.2 10.8c-2.6 0-6.2 4.4-6.2 7.2 0 1.8 1.4 2.6 3 2.6 1.3 0 2.1-.7 3.2-.7s1.9.7 3.2.7c1.6 0 3-.8 3-2.6 0-2.8-3.6-7.2-6.2-7.2z"/></g></symbol>
+<symbol id="cat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M5 4l3 4.2c1.2-.4 2.6-.6 4-.6s2.8.2 4 .6L19 4v8c0 4.4-3.1 8-7 8s-7-3.6-7-8z M9.5 13h.01M14.5 13h.01M11 16.2l1 .8 1-.8"/></symbol>
+<symbol id="dog" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M8 5c-2.5 0-5 1.5-5 5 0 1.5.8 2.5 2 2.5L6.5 9M16 5c2.5 0 5 1.5 5 5 0 1.5-.8 2.5-2 2.5L17.5 9M7 9c0-2.2 2.2-4 5-4s5 1.8 5 4v5c0 3.3-2.2 6-5 6s-5-2.7-5-6z M10 12h.01M14 12h.01M11 15.5h2l-1 1.2z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></g></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></g></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Veterinaria Del Este</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Veterinaria Del Este"><svg><use href="#lg"/></svg><span><small>Veterinaria</small><b>Del Este</b></span></a>
+  <nav class="menu"><a href="#servicios">Servicios</a><a href="#turno">Turnos</a><a href="#urgencias">Urgencias</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Del Este! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hg">
+  <div>
+   <span class="eyebrow"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span>
+   <h1>Cuidamos a tu mascota <em>como a la nuestra.</em></h1>
+   <p class="lead">Clínica veterinaria en Florida, Vicente López. Consultas, cirugía, laboratorio, vacunas, peluquería y atención a domicilio, con un equipo que te explica todo y precios justos.</p>
+   <div class="cta"><a href="#turno" class="btn b-v">Pedir turno</a><a href="#urgencias" class="btn b-ghost">¿Es una urgencia?</a></div>
+   <div class="proof">
+    <div class="gbadge"><span class="n">4,9</span><span><span class="stars">★★★★★</span><small>517 reseñas en Google</small></span></div>
+    <div class="gbadge"><span class="n">L–S</span><span><b style="font-size:14px">Abierto 6 días</b><small>de 9 a 20 h · sáb. 9 a 19 h</small></span></div>
+   </div>
+  </div>
+  <div class="hp">
+   <div class="main"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RzqS2fdYC7FXI-YEMHyq5Fs-V9DPoyEAe7UIDG2x4HixAVPq_WtT-9eTbtxRut13miukenaKQ8VJdeJhyNjlaCqvzvx_FHJ7zPX1XByj2NGxQIsbGmU1pbH2SKkuC8_3we9FFk=w1440-h1100-k-no" alt="El equipo de Veterinaria Del Este frente al local" fetchpriority="high"></div>
+   <div class="chip2"><b>+500</b>familias nos recomiendan</div>
+   <div class="tag"><span class="ic"><svg><use href="#bell"/></svg></span><span><b>Te avisamos las vacunas</b><span>Recordatorio por WhatsApp cuando se acerca la fecha</span></span></div>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="tr" id="strip"></div></div>
+
+<section id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Todo lo que necesita, en un solo lugar</h2><p>Tocá un servicio y te armamos el mensaje para pedir turno.</p></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section id="turno" style="padding-top:0">
+ <div class="wrap">
+  <div class="book rv">
+   <div>
+    <div class="sh" style="margin-bottom:0"><span class="kick">Turnos online</span><h2>Pedí tu turno en 30 segundos</h2><p>Elegí qué necesita tu mascota y cuándo te queda cómodo. Te llega armado a nuestro WhatsApp y te confirmamos el horario.</p></div>
+    <div class="steps"><div><b>1</b>Contanos quién viene y por qué</div><div><b>2</b>Elegí día y franja horaria</div><div><b>3</b>Enviá y te confirmamos por WhatsApp</div></div>
+   </div>
+   <div class="form">
+    <span class="lbl">¿Quién viene?</span>
+    <div class="opts" id="fPet"><button class="op on" data-v="Perro"><svg><use href="#dog"/></svg>Perro</button><button class="op" data-v="Gato"><svg><use href="#cat"/></svg>Gato</button><button class="op" data-v="Otro"><svg><use href="#paw"/></svg>Otro</button></div>
+    <span class="lbl">Motivo</span>
+    <div class="opts" id="fWhy"></div>
+    <span class="lbl">Día</span>
+    <div class="days" id="fDay"></div>
+    <span class="lbl">Franja</span>
+    <div class="opts" id="fSlot"><button class="op on" data-v="Mañana (9 a 13 h)">Mañana</button><button class="op" data-v="Mediodía (13 a 16 h)">Mediodía</button><button class="op" data-v="Tarde (16 a 20 h)">Tarde</button></div>
+    <div class="row2" style="margin-top:16px"><input class="inp" id="fName" placeholder="Nombre de tu mascota"><input class="inp" id="fYou" placeholder="Tu nombre"></div>
+    <div class="sum" id="fSum"></div>
+    <a class="btn b-wa" id="fSend" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="urgencias" style="padding-top:0">
+ <div class="wrap urg">
+  <div class="ucard red rv">
+   <span class="kick" style="color:var(--red)">¿Es una urgencia?</span>
+   <h3>Marcá lo que le pasa</h3>
+   <p>Si ves alguna de estas señales, escribinos ya y te decimos cómo seguir. Durante nuestro horario atendemos urgencias.</p>
+   <div class="chk" id="uChk"></div>
+   <div class="ures" id="uRes"></div>
+   <a class="btn b-wa" id="uSend" href="#" style="width:100%"><svg><use href="#wa"/></svg>Avisar que vamos para allá</a>
+   <p class="note">Esta lista es orientativa y no reemplaza la consulta. Ante la duda, consultanos.</p>
+  </div>
+  <div class="ucard rem rv">
+   <span class="kick">Plan sanitario</span>
+   <h3>Que no se te pase ninguna vacuna</h3>
+   <p>Registramos la historia clínica de cada paciente y te avisamos por WhatsApp cuando se acerca el próximo refuerzo.</p>
+   <span class="lbl" style="margin-top:18px">¿Cuándo fue su última vacuna?</span>
+   <div class="row2"><input class="inp" id="vName" placeholder="Nombre de tu mascota"><input class="inp" id="vDate" type="month"></div>
+   <div class="vac"><div class="cal"><small id="vM">—</small><b id="vY">—</b></div><p id="vTxt">Ingresá la fecha y te mostramos cuándo le toca el refuerzo anual.</p></div>
+   <a class="btn b-v" id="vSend" href="#" style="width:100%"><svg><use href="#bell"/></svg>Quiero el recordatorio</a>
+  </div>
+ </div>
+</section>
+
+<section class="team" id="equipo">
+ <div class="wrap tg">
+  <div class="rv">
+   <div class="tph"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhEemKTVfodgUuN7nNYhHw4ZY8413O361Nys_Uwi_S-LizTT_ZaCwv0RJbYKl0vFKJk7yXg7JDeBXX3qCWfhi6IR4FVfQAz6qxhMQsN0kXaGg_9ezNZxTFRYyluL5gBuJfSB0=w1200-h900-k-no" alt="Sala de espera de Veterinaria Del Este"></div>
+   <div class="vals"><div><b>4,9★</b>en Google</div><div><b>517</b>reseñas</div><div><b>6</b>días por semana</div></div>
+  </div>
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Nuestro equipo</span><h2>Profesionales, y sobre todo, humanos</h2><p>En las reseñas se repite lo mismo: te explicamos todo con tiempo, acompañamos a la familia y no abusamos en los precios.</p></div>
+   <div class="people">
+    <div class="pp"><span class="mono">A</span><span><b>Agustín</b><span>Médico veterinario · Cirugía</span></span></div>
+    <div class="pp"><span class="mono">J</span><span><b>Javier</b><span>Médico veterinario · Clínica y urgencias</span></span></div>
+    <div class="pp"><span class="mono">J</span><span><b>Juan</b><span>Médico veterinario · Clínica</span></span></div>
+    <div class="pp"><span class="mono">C</span><span><b>Caro</b><span>Peluquería</span></span></div>
+   </div>
+   <p class="note">Y las chicas de recepción, que responden cada consulta por WhatsApp.</p>
+  </div>
+ </div>
+</section>
+
+<section id="opiniones">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Opiniones</span><h2>Lo que cuentan las familias</h2></div><div class="big4"><span class="n">4,9</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">517 reseñas en Google</span></span></div></div>
+  <div class="kw rv" id="kw"></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Laprida 2192, Florida</h3>
+   <span class="eyebrow" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="ct">
+    <a data-wa="Hola Del Este! Quería hacer una consulta." href="#"><span class="i"><svg><use href="#wa"/></svg></span>11 5419-0273</a>
+    <a href="mailto:delesteveterinaria@gmail.com"><span class="i"><svg><use href="#mail"/></svg></span>delesteveterinaria@gmail.com</a>
+    <a href="https://www.instagram.com/delesteveterinaria/" target="_blank" rel="noopener"><span class="i"><svg><use href="#ig"/></svg></span>@delesteveterinaria</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Veterinaria+Del+Este+Laprida+2192+Vicente+L%C3%B3pez" target="_blank" rel="noopener"><span class="i"><svg><use href="#pin"/></svg></span>Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Veterinaria Del Este" src="https://www.google.com/maps?q=Veterinaria%20Del%20Este%2C%20Francisco%20Narciso%20de%20Laprida%202192%2C%20Vicente%20L%C3%B3pez&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <a href="#" class="logo"><svg><use href="#lg"/></svg><span><small style="color:#9e95b8">Veterinaria</small><b>Del Este</b></span></a>
+   <span>Francisco N. de Laprida 2192, Florida, Vicente López · Lun a vie 9 a 20 h · Sáb 9 a 19 h</span>
+  </div>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Del Este! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491154190273";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const U=(id,w,h)=>"https://images.unsplash.com/photo-"+id+"?w="+(w||800)+"&h="+(h||600)+"&fit=crop&auto=format&q=75";
+const L=id=>"https://lh3.googleusercontent.com/gps-cs-s/"+id+"=w1000-h750-k-no";
+
+const ST=["Clínica","Cirugía","Laboratorio","Vacunas","Chip de identificación","Peluquería","A domicilio","Plan sanitario"];
+const one=ST.map(s=>`<span>${s}</span><svg><use href="#lg"/></svg>`).join("");$("strip").innerHTML=one+one+one;
+
+const SV=[
+ {t:"Clínica general",d:"Consultas, controles y seguimiento con historia clínica de cada paciente.",img:U("1770836037793-95bdbf190f71",1200,600),m:"Consulta clínica",big:1},
+ {t:"Cirugía",d:"Castraciones y cirugías programadas, con seguimiento y novedades durante la recuperación.",img:U("1654895716780-b4664497420d"),m:"Consulta por cirugía"},
+ {t:"Vacunas y plan sanitario",d:"Vacunas, desparasitación y recordatorio por WhatsApp del próximo refuerzo.",img:U("1770836037275-38b44e4b101f"),m:"Vacunas"},
+ {t:"Laboratorio",d:"Análisis clínicos para diagnósticos más rápidos y precisos.",img:U("1733783506192-653df6185a7d"),m:"Análisis de laboratorio"},
+ {t:"Chip de identificación",d:"Colocación de microchip con toda la documentación al día.",img:U("1725409796872-8b41e8eca929"),m:"Chip de identificación"},
+ {t:"Peluquería",d:"Baño y corte con paciencia, también para gatos con nudos.",img:U("1772437883387-8076cf660c65"),m:"Peluquería"},
+ {t:"Atención a domicilio",d:"Si tu mascota no puede venir, vamos nosotros.",img:U("1596272875729-ed2ff7d6d9c5"),m:"Atención a domicilio"},
+ {t:"Farmacia y alimentos",d:"Medicamentos, antiparasitarios y alimentos balanceados en el local.",img:L("ANWiy9SpTAY5kBSz4Ou37UQ7OEO_O4M_TY7-nHO411j9elJ9ZCHfgDrLOAR04pOpC_fckBtUPclZX-RCHCrHBiEzKBB9Qo5Mn50maVuIXH01lEOqkNq6onvlU-0zu_4UF4QzCCNUlJty-g"),m:"Consulta por farmacia / alimento",big:1}
+];
+$("svc").innerHTML=SV.map((s,i)=>`<button class="sv rv${s.big?" big":""}" data-i="${i}"><div class="ph"><img loading="lazy" src="${s.img}" alt="${s.t}"></div><div class="bd"><h3>${s.t}</h3><p>${s.d}</p><span class="go">Pedir turno →</span></div></button>`).join("");
+
+/* booking */
+const WHY=["Consulta clínica","Vacunas","Control","Consulta por cirugía","Chip de identificación","Análisis de laboratorio","Peluquería","Atención a domicilio","Consulta por farmacia / alimento"];
+const st={pet:"Perro",why:"Consulta clínica",day:null,slot:"Mañana (9 a 13 h)"};
+$("fWhy").innerHTML=WHY.slice(0,8).map(w=>`<button class="op${w===st.why?" on":""}" data-v="${w}">${w}</button>`).join("");
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MN=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"],MF=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const days=[];{const d=nowBA();d.setHours(12);let i=0;while(days.length<8&&i<14){const x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()!==0)days.push(x);i++}}
+st.day=days[0];
+$("fDay").innerHTML=days.map((d,i)=>`<button class="dy${i===0?" on":""}" data-i="${i}"><small>${i===0&&d.getDate()===nowBA().getDate()?"Hoy":DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+function pick(box,attr,cb){box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));cb(b.dataset[attr]);upd()})}
+pick($("fPet"),"v",v=>st.pet=v);pick($("fWhy"),"v",v=>st.why=v);pick($("fSlot"),"v",v=>st.slot=v);pick($("fDay"),"i",v=>st.day=days[+v]);
+["fName","fYou"].forEach(i=>$(i).addEventListener("input",upd));
+const dstr=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MF[d.getMonth()];
+function upd(){const n=$("fName").value.trim(),y=$("fYou").value.trim();
+ $("fSum").innerHTML=`<b>${st.why}</b> para ${n?"<b>"+n.replace(/</g,"")+"</b>":"tu "+st.pet.toLowerCase()} · ${dstr(st.day)} · ${st.slot.split(" (")[0].toLowerCase()}`;
+ $("fSend").href=waLink("Hola Del Este! "+(y?"Soy "+y+". ":"")+"Quería pedir un turno:\n• Mascota: "+st.pet+(n?" ("+n+")":"")+"\n• Motivo: "+st.why+"\n• Día: "+dstr(st.day)+"\n• Franja: "+st.slot+"\n¿Tienen lugar? Gracias!")}
+upd();
+$("svc").addEventListener("click",e=>{const b=e.target.closest(".sv");if(!b)return;const m=SV[+b.dataset.i].m;st.why=m;
+ let btn=[...$("fWhy").children].find(x=>x.dataset.v===m);if(!btn){$("fWhy").insertAdjacentHTML("beforeend",`<button class="op" data-v="${m}">${m}</button>`);btn=$("fWhy").lastElementChild}
+ $("fWhy").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===btn));upd();$("turno").scrollIntoView({behavior:"smooth"});toast("Elegiste: "+m)});
+
+/* urgency */
+const UR=["No come ni toma agua hace más de un día","Vómitos o diarrea que no paran","Le cuesta respirar","Tuvo un golpe, caída o accidente","Comió algo tóxico o un medicamento","Convulsiona o está muy decaído","Herida que sangra","Gato que no puede orinar"];
+const sel=new Set();
+$("uChk").innerHTML=UR.map((u,i)=>`<button class="ck" data-i="${i}"><i>✓</i>${u}</button>`).join("");
+$("uChk").addEventListener("click",e=>{const b=e.target.closest(".ck");if(!b)return;const i=+b.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);b.classList.toggle("on");uu()});
+function open(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60;return d!==0&&t>=9&&t<(d===6?19:20)}
+function uu(){const L2=[...sel].map(i=>UR[i]);
+ $("uRes").textContent=L2.length?(open()?"Estamos atendiendo: avisanos y vení directo.":"Ahora estamos cerrados: si es grave, andá a la guardia 24 h más cercana y escribinos igual."):"";
+ $("uSend").href=waLink("Hola Del Este! Es una URGENCIA."+(L2.length?" Mi mascota: "+L2.join(", ").toLowerCase()+".":"")+" ¿Podemos ir ahora?")}
+uu();
+
+/* vaccine reminder */
+function vv(){const v=$("vDate").value,n=$("vName").value.trim();let msg="Hola Del Este! Quiero que me avisen cuando le toque la próxima vacuna a "+(n||"mi mascota")+".";
+ if(v){const [y,m]=v.split("-").map(Number);const nx=new Date(y+1,m-1,1);$("vM").textContent=MN[nx.getMonth()];$("vY").textContent=nx.getFullYear();
+  const past=nx<nowBA();$("vTxt").innerHTML=(past?"<b>Ya le correspondería el refuerzo anual.</b> Pedí turno y la ponemos al día.":"El próximo refuerzo anual de "+(n?"<b>"+n.replace(/</g,"")+"</b>":"tu mascota")+" sería en <b>"+MF[nx.getMonth()]+" "+nx.getFullYear()+"</b>. Te avisamos antes.");
+  msg+=" La última fue en "+MF[m-1]+" "+y+"."}
+ $("vSend").href=waLink(msg)}
+["vDate","vName"].forEach(i=>$(i).addEventListener("input",vv));vv();
+
+/* reviews */
+const RV=[
+ {n:"Ruth M.",p:"Mía, 14 años",k:["humanos","explican"],t:"Operaron a su perrita de 14 años con una cardiopatía. Le explicaron todo en detalle y el Dr. Agustín le mandó un video cuando Mía se despertaba de la cirugía."},
+ {n:"Paula F.",p:"Perras grandes",k:["dedicación","humanos"],t:"Llegó por las opiniones y confirmó todo: Agustín y Javier atienden con calidez y dedicación, y acompañan también a la familia."},
+ {n:"Carina Q.",p:"Umma, Milo y Chano",k:["precios","humanos"],t:"Javi, Agus y Juan son súper empáticos además de muy profesionales. Y destaca que no abusan con los precios."},
+ {n:"Eliana V.",p:"Akira",k:["urgencias"],t:"Tuvo una urgencia un sábado casi al cierre y la atendió Javier. El perro respondió perfecto al tratamiento y ya está dado de alta."},
+ {n:"Mario F.",p:"Vacunas",k:["vacunas"],t:"Le sorprendió que le recordaran por WhatsApp que se acercaba el vencimiento de las vacunas."},
+ {n:"Fernanda E.",p:"Gatita con nudos",k:["peluquería"],t:"Agradece la paciencia y el cariño de Caro en peluquería con su gatita llena de nudos."},
+ {n:"Mechi G.",p:"2 gatitos",k:["vacunas","recepción"],t:"Les colocaron el chip a sus dos gatos. Muy amables desde la consulta por WhatsApp para ver si tenían stock hasta la atención."},
+ {n:"jota J.",p:"Rescatista",k:["precios","humanos"],t:"Lleva a sus dos perros y a todos los que rescata: buena atención, buenos precios y gran calidad humana."},
+ {n:"Eugenia C.",p:"Su gatita",k:["recepción","explican"],t:"Las chicas de recepción siempre responden cualquier duda, y los doctores son muy profesionales y respetuosos."}
+];
+const KW=[["todas","Todas",517],["precios","Precios",29],["humanos","Muy humanos",0],["urgencias","Urgencias",0],["vacunas","Vacunas y chip",0],["peluquería","Peluquería",0],["recepción","Recepción",4]];
+let kf="todas";
+function rk(){$("kw").innerHTML=KW.map(k=>`<button class="${k[0]===kf?"on":""}" data-k="${k[0]}">${k[1]}${k[2]?"<b>"+k[2]+"</b>":""}</button>`).join("");
+ $("rg").innerHTML=RV.filter(r=>kf==="todas"||r.k.includes(kf)).map(r=>`<article class="rc"><span class="stars">★★★★★</span><span class="pet">${r.p}</span><p>${r.t}</p><div class="who"><b>${r.n}</b> · Resumen de reseña de Google</div></article>`).join("")}
+$("kw").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;kf=b.dataset.k;rk()});rk();
+
+/* hours */
+const H={1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,19],0:null};
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+h[1]+" h"}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+h[0]+" h";
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":DL[k].toLowerCase())+" a las "+H[k][0]+" h"}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on));uu()}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"today":""}"><td>${DL[i]}</td><td>${H[i]?H[i][0]+" a "+H[i][1]+" h":"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa)});
+document.querySelectorAll("a[href^='https://wa.me']").forEach(a=>{a.target="_blank";a.rel="noopener"});
+["fSend","uSend","vSend"].forEach(i=>{$(i).target="_blank";$(i).rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
