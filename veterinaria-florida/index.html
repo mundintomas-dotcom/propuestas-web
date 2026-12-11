@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veterinaria Florida | Dra. Paula y Dr. Nicolás · Hipólito Yrigoyen 2773</title>
+<meta name="description" content="Veterinaria Florida: consultas, cirugías, vacunas, análisis clínicos y atención a domicilio en Florida, Vicente López. 4,8 en Google. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pur:#6a3fa3;--pur2:#4e2c7c;--lav:#efe8f8;--lav2:#d9c9ef;--cream:#fffaf3;--peach:#f6b49a;--coral:#e4572e;--ink:#2a1f3d;--mute:#6f6782;--line:#ece4f4;--wa:#25D366;--mint:#2bb48a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:Fredoka,sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--ink);color:#cfc6e0;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,243,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:52px;height:52px}
+.logo b{font-family:Fredoka,sans-serif;font-size:21px;font-weight:700;color:var(--pur);line-height:1}
+.logo small{display:block;font-size:12px;font-weight:700;color:var(--mute)}
+.menu{display:flex;gap:24px;font-weight:700;font-size:15px}
+.menu a:hover{color:var(--pur)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:16px;padding:14px 22px;font-weight:800;font-size:15.5px;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-pur{background:var(--pur);color:#fff;box-shadow:0 8px 0 var(--pur2)}
+.b-pur:hover{background:#7a4cb8}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 8px 0 #1a9e4b}
+.b-ghost{background:#fff;border:2px solid var(--line)}
+.b-ghost:hover{border-color:var(--pur)}
+.b-sm{padding:10px 16px;font-size:14px;box-shadow:none}
+.paws{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='%236a3fa3' fill-opacity='.06'%3E%3Cellipse cx='20' cy='22' rx='3.4' ry='4.2'/%3E%3Cellipse cx='27' cy='17' rx='3.4' ry='4.4'/%3E%3Cellipse cx='35' cy='17' rx='3.4' ry='4.4'/%3E%3Cellipse cx='42' cy='22' rx='3.4' ry='4.2'/%3E%3Cpath d='M31 25c-4 0-10 7-10 11 0 3 2 4 5 4 2 0 3-1 5-1s3 1 5 1c3 0 5-1 5-4 0-4-6-11-10-11z'/%3E%3Cg transform='translate(42 44) rotate(25)'%3E%3Cellipse cx='0' cy='0' rx='3' ry='3.8'/%3E%3Cellipse cx='7' cy='-5' rx='3' ry='4'/%3E%3Cellipse cx='15' cy='-5' rx='3' ry='4'/%3E%3Cellipse cx='22' cy='0' rx='3' ry='3.8'/%3E%3Cpath d='M11 3c-4 0-9 6-9 10 0 3 2 4 4 4s3-1 5-1 3 1 5 1 4-1 4-4c0-4-5-10-9-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero{padding:50px 0 70px}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:46px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 14px 6px 8px;font-size:14px;font-weight:800}
+.dot{width:10px;height:10px;border-radius:50%;background:#bdb6c9;flex:none}
+.dot.on{background:var(--mint);box-shadow:0 0 0 4px rgba(43,180,138,.2)}
+.hero h1{font-size:clamp(46px,6.4vw,84px);margin:18px 0 18px;color:var(--ink)}
+.hero h1 span{color:var(--pur);position:relative;white-space:nowrap}
+.hero h1 span:after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--peach);z-index:-1;border-radius:6px}
+.hero p{font-size:clamp(17px,1.6vw,19.5px);color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 28px}
+.docs{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.av{display:flex}
+.av span{width:46px;height:46px;border-radius:50%;background:var(--pur);color:#fff;display:grid;place-items:center;font-family:Fredoka,sans-serif;font-weight:700;font-size:19px;border:3px solid var(--cream)}
+.av span+span{margin-left:-12px;background:var(--coral)}
+.docs b{display:block;font-size:15px}
+.docs small{color:var(--mute);font-size:13.5px}
+.stars{color:#f2a900;letter-spacing:1px}
+.hp{position:relative}
+.blob{border-radius:46% 54% 42% 58% / 52% 44% 56% 48%;overflow:hidden;aspect-ratio:1/1;background:var(--lav2);box-shadow:0 30px 60px -30px rgba(74,40,120,.5)}
+.blob img{width:100%;height:100%;object-fit:cover}
+.hp .card{position:absolute;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 18px 40px -22px rgba(42,31,61,.45);font-weight:800;font-size:14px;display:flex;gap:10px;align-items:center}
+.hp .card i{font-style:normal;font-size:22px}
+.hp .c1{left:-14px;top:30px}
+.hp .c2{right:-8px;bottom:40px}
+.hp .c2 b{font-family:Fredoka,sans-serif;font-size:28px;color:var(--pur);display:block;line-height:1}
+section{padding:90px 0}
+.sh{max-width:700px;margin-bottom:36px}
+.kick{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:10px}
+.sh h2{font-size:clamp(36px,4.8vw,56px)}
+.sh p{color:var(--mute);font-size:17.5px;margin-top:12px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sv{background:#fff;border:2px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .25s,border-color .25s;text-align:left;display:flex;flex-direction:column}
+.sv:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--lav2)}
+.sv .ph{aspect-ratio:16/10;background:var(--lav);overflow:hidden}
+.sv .ph img{width:100%;height:100%;object-fit:cover}
+.sv .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sv h3{font-size:24px}
+.sv p{color:var(--mute);font-size:14.5px}
+.sv .go{margin-top:auto;padding-top:6px;color:var(--pur);font-weight:800;font-size:14px}
+.plan{background:var(--lav)}
+.pg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.pbox{background:#fff;border-radius:28px;padding:26px;border:2px solid var(--lav2)}
+.lbl{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:16px 0 8px}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:2px solid var(--line);border-radius:14px;padding:9px 14px;font-weight:800;font-size:14.5px;background:#fff;transition:all .15s}
+.op:hover{border-color:var(--pur)}
+.op.on{background:var(--pur);border-color:var(--pur);color:#fff}
+.inp{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px 14px;outline:0;font-size:15px;background:#fff}
+.inp:focus{border-color:var(--pur)}
+.tl{position:relative;margin-top:6px}
+.tl:before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:3px;background:var(--lav2);border-radius:3px}
+.st{position:relative;display:flex;gap:16px;align-items:flex-start;padding:10px 0}
+.st .n{width:41px;height:41px;border-radius:50%;background:#fff;border:3px solid var(--lav2);display:grid;place-items:center;font-size:18px;flex:none;z-index:1}
+.st.past .n{background:var(--lav2);border-color:var(--lav2)}
+.st.next .n{background:var(--coral);border-color:var(--coral);color:#fff}
+.st b{display:block;font-size:16.5px}
+.st small{color:var(--mute);font-size:14px}
+.st .dt{display:inline-block;margin-top:4px;font-size:12.5px;font-weight:800;background:var(--lav);color:var(--pur);padding:2px 9px;border-radius:999px}
+.st.next .dt{background:#fde3da;color:var(--coral)}
+.note{font-size:12.5px;color:var(--mute);margin-top:12px}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;background:var(--pur);border-radius:32px;overflow:hidden;color:#fff}
+.book .l{padding:44px}
+.book .l .kick{color:var(--peach)}
+.book .l p{color:#ddd0f0}
+.hrs{margin-top:22px;display:grid;gap:10px}
+.hrs div{background:rgba(255,255,255,.1);border-radius:16px;padding:12px 16px;display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.hrs span{color:#ddd0f0;font-weight:600}
+.book .r{background:#fff;color:var(--ink);padding:30px;margin:12px;border-radius:24px}
+.days{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dy{flex:none;width:62px;border:2px solid var(--line);border-radius:16px;padding:8px 0;text-align:center;background:#fff}
+.dy small{display:block;font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--mute)}
+.dy b{font-family:Fredoka,sans-serif;font-size:22px}
+.dy.on{background:var(--pur);border-color:var(--pur);color:#fff}
+.dy.on small{color:var(--lav2)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{margin:16px 0 12px;background:var(--lav);border-radius:16px;padding:13px 15px;font-size:14.5px}
+.book .r .btn{width:100%}
+.docsec .dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:stretch}
+.dc{background:#fff;border:2px solid var(--line);border-radius:28px;padding:26px;text-align:center}
+.mono{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;background:var(--pur);color:#fff;display:grid;place-items:center;font-family:Fredoka,sans-serif;font-size:42px;font-weight:700;position:relative}
+.mono.c{background:var(--coral)}
+.mono:after{content:"Foto";position:absolute;bottom:2px;right:-4px;background:#fff;color:var(--mute);border:2px solid var(--line);border-radius:999px;font:800 10px Nunito,sans-serif;padding:1px 7px}
+.dc h3{font-size:28px}
+.dc p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.clinic{border-radius:28px;overflow:hidden;position:relative;min-height:300px;background:var(--lav2)}
+.clinic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clinic span{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:14px;padding:8px 12px;font-weight:800;font-size:13.5px}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:24px}
+.score{display:flex;align-items:center;gap:14px}
+.score .n{font-family:Fredoka,sans-serif;font-size:84px;font-weight:700;color:var(--pur);line-height:.9}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:2px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-size:15.5px}
+.rc .pet{align-self:flex-start;background:var(--lav);color:var(--pur);font-weight:800;font-size:12.5px;padding:3px 10px;border-radius:999px}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink)}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}
+.hcard{background:#fff;border:2px solid var(--line);border-radius:28px;padding:28px}
+.hcard h3{font-size:32px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:9px 0;border-bottom:2px dashed var(--line);font-size:15px}
+.hcard td:last-child{text-align:right;font-weight:700}
+.hcard tr.td td{color:var(--pur);font-weight:800}
+.rowb{display:flex;flex-wrap:wrap;gap:10px}
+.map{border-radius:28px;overflow:hidden;border:2px solid var(--line);min-height:400px}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--ink);color:#b9b0c9;padding:46px 0 110px;text-align:center}
+footer .logo{justify-content:center;margin-bottom:12px}
+footer .logo b{color:#fff}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:86px;transform:translate(-50%,-20px);background:var(--pur);color:#fff;font-weight:800;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hg,.pg,.book,.visit{grid-template-columns:minmax(0,1fr)}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .docsec .dg{grid-template-columns:1fr 1fr}
+ .clinic{grid-column:span 2}
+ .rg{grid-template-columns:minmax(0,1fr)}
+ .book .l{padding:32px 24px 10px}
+}
+@media (max-width:620px){
+ section{padding:64px 0}
+ .wrap{width:min(1160px,100% - 32px)}
+ .logo small{display:none}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{padding:30px 0 56px}
+ .cta .btn{flex:1 1 100%}
+ .hp .c1{left:6px;top:6px}
+ .hp .c2{right:6px;bottom:10px}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .sv{border-radius:20px}
+ .sv .bd{padding:12px}
+ .sv h3{font-size:18px}
+ .sv p{display:none}
+ .sv .go{font-size:13px}
+ .docsec .dg{grid-template-columns:minmax(0,1fr)}
+ .clinic{grid-column:auto}
+ .row2{grid-template-columns:minmax(0,1fr)}
+ .book .r{padding:20px;margin:8px}
+ .pbox{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+<symbol id="lg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#6a3fa3"/><circle cx="32" cy="32" r="27" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="1 5.5" stroke-linecap="round"/><path d="M32 16c-9 0-16 6.5-16 15.5S23 46 32 46z" fill="#fff"/><path d="M32 16c9 0 16 6.5 16 15.5S41 46 32 46z" fill="#d9c9ef"/><path d="M19 20c-5-1-8 4-6 10 1 3 4 3 6 1z" fill="#f6b49a"/><path d="M42 21l6-7 1 11z" fill="#d9c9ef" stroke="#4e2c7c" stroke-width="1.2" stroke-linejoin="round"/><circle cx="26" cy="29" r="2" fill="#2a1f3d"/><path d="M36 29.5c1.2-1.6 3.2-1.6 4.4 0" stroke="#2a1f3d" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="32" cy="35" rx="3" ry="2.2" fill="#2a1f3d"/><path d="M27 38.5c2 2.5 4 2.5 5 0 1 2.5 3 2.5 5 0" stroke="#2a1f3d" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M38 35h8M38 37.5l7 2" stroke="#4e2c7c" stroke-width="1" stroke-linecap="round"/><path d="M32 16v30" stroke="#4e2c7c" stroke-width=".8" opacity=".5"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Veterinaria Florida</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Veterinaria Florida"><svg><use href="#lg"/></svg><span><b>Veterinaria Florida</b><small>Consultorio veterinario</small></span></a>
+  <nav class="menu"><a href="#servicios">Servicios</a><a href="#cachorros">Cachorros y gatitos</a><a href="#turno">Turnos</a><a href="#equipo">Equipo</a><a href="#visitanos">Contacto</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Veterinaria Florida! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Turnos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero paws">
+ <div class="wrap hg">
+  <div>
+   <span class="pill"><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span>
+   <h1>Tu veterinaria de barrio, <span>con tiempo</span> para cada paciente.</h1>
+   <p>Consultas, cirugías, vacunas, análisis clínicos y atención a domicilio en Florida. Te explicamos todo con paciencia y tratamos a tu perro o gato como si fuera nuestro.</p>
+   <div class="cta"><a href="#turno" class="btn b-pur">Pedir un turno</a><a href="#cachorros" class="btn b-ghost">Plan para cachorros y gatitos</a></div>
+   <div class="docs"><div class="av"><span>P</span><span>N</span></div><span><b>Dra. Paula y Dr. Nicolás</b><small><span class="stars">★★★★★</span> 4,8 · 208 reseñas en Google</small></span></div>
+  </div>
+  <div class="hp">
+   <div class="blob"><img src="https://images.unsplash.com/photo-1700665537650-1bf37979aae0?w=1100&h=1100&fit=crop&auto=format&q=75" alt="Veterinarios atendiendo a un perro" fetchpriority="high"></div>
+   <div class="card c1"><i>🐾</i>Perros y gatos de todas las edades</div>
+   <div class="card c2"><span><b>+200</b>familias nos recomiendan</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="servicios" style="padding-top:20px">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Todo lo que tu mascota necesita</h2><p>Tocá un servicio para pedir turno directo por WhatsApp.</p></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="plan paws" id="cachorros">
+ <div class="wrap pg">
+  <div class="rv">
+   <div class="sh" style="margin-bottom:0"><span class="kick">Cachorros y gatitos</span><h2>¿Llegó un nuevo integrante a casa?</h2><p>Contanos quién es y cuándo nació, y te mostramos cómo suele ser su primer año: controles, desparasitaciones y vacunas. En la primera consulta armamos su plan a medida.</p></div>
+   <div class="pbox" style="margin-top:24px">
+    <span class="lbl">¿Quién es?</span>
+    <div class="ops" id="pSp"><button class="op on" data-v="perro">🐶 Cachorro</button><button class="op" data-v="gato">🐱 Gatito</button></div>
+    <div class="row2" style="margin-top:6px">
+     <div><span class="lbl">Su nombre</span><input class="inp" id="pName" placeholder="Ej: Malvina"></div>
+     <div><span class="lbl">Fecha de nacimiento</span><input class="inp" id="pDate" type="date"></div>
+    </div>
+    <a class="btn b-pur" id="pSend" href="#" style="width:100%;margin-top:18px"><svg><use href="#wa"/></svg>Pedir su primera consulta</a>
+   </div>
+  </div>
+  <div class="pbox rv">
+   <h3 id="pT" style="font-size:28px">El primer año de tu cachorro</h3>
+   <div class="tl" id="pTl"></div>
+   <p class="note">Calendario orientativo. Las vacunas y fechas exactas las define la veterinaria según la salud, el peso y el estilo de vida de tu mascota.</p>
+  </div>
+ </div>
+</section>
+
+<section id="turno">
+ <div class="wrap">
+  <div class="book rv">
+   <div class="l">
+    <span class="kick">Turnos</span><h2 style="font-size:clamp(34px,4.4vw,52px)">Pedí tu turno sin llamar</h2>
+    <p style="margin-top:12px">Elegí motivo, día y franja, y te confirmamos por WhatsApp. Si tu mascota no puede venir, vamos a tu casa.</p>
+    <div class="hrs"><div>Lunes a viernes<span>9:30 a 13 h · 16 a 19:30 h</span></div><div>Sábados<span>9:30 a 13 h</span></div><div>Domingos<span>Cerrado</span></div></div>
+   </div>
+   <div class="r">
+    <span class="lbl">¿Quién viene?</span>
+    <div class="ops" id="bSp"><button class="op on" data-v="Perro">🐶 Perro</button><button class="op" data-v="Gato">🐱 Gato</button><button class="op" data-v="Otro">🐾 Otro</button></div>
+    <span class="lbl">Motivo</span>
+    <div class="ops" id="bWhy"><button class="op on" data-v="Consulta">Consulta</button><button class="op" data-v="Vacunas">Vacunas</button><button class="op" data-v="Control de cachorro / gatito">Control cachorro</button><button class="op" data-v="Consulta por cirugía">Cirugía</button><button class="op" data-v="Análisis clínicos">Análisis</button></div>
+    <span class="lbl">¿Dónde?</span>
+    <div class="ops" id="bWhere"><button class="op on" data-v="En la veterinaria">En la veterinaria</button><button class="op" data-v="A domicilio">A domicilio</button></div>
+    <span class="lbl">Día</span>
+    <div class="days" id="bDay"></div>
+    <span class="lbl">Franja</span>
+    <div class="ops" id="bSlot"><button class="op on" data-v="Mañana (9:30 a 13 h)">Mañana</button><button class="op" data-v="Tarde (16 a 19:30 h)">Tarde</button></div>
+    <div class="row2" style="margin-top:14px"><input class="inp" id="bPet" placeholder="Nombre de tu mascota"><input class="inp" id="bAdr" placeholder="Dirección (si es a domicilio)" style="display:none"></div>
+    <div class="sum" id="bSum"></div>
+    <a class="btn b-wa" id="bSend" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="docsec" id="equipo" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Quiénes te atienden</span><h2>Siempre los mismos veterinarios</h2><p>Sin cambiar de profesional en cada visita: Paula y Nicolás conocen la historia de cada paciente.</p></div>
+  <div class="dg">
+   <div class="dc rv"><div class="mono">P</div><h3>Dra. Paula</h3><p>Médica veterinaria. Clínica, vacunación y cirugía. En las reseñas destacan su paciencia, su formación y su dulzura con los animales.</p></div>
+   <div class="dc rv"><div class="mono c">N</div><h3>Dr. Nicolás</h3><p>Médico veterinario. Clínica y cirugía. Las familias lo recomiendan por su conocimiento y su trato cálido.</p></div>
+   <div class="clinic rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBm1WvJBpYFztWFdco9cuSBV55_LTdvqKjzrt6EorUost9D8Iie3T-a_6YsIPDRMJUf_p8p6RA0haBUj29Mzub5YwwWAWhUmK49qLXotrIOLfEf_iTV0tsKInYkwB1sTsWW83c=w1000-h800-k-no" alt="Paciente en el consultorio de Veterinaria Florida"><span>Un paciente en nuestro consultorio</span></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>Lo que cuentan las familias</h2></div><div class="score"><span class="n">4,8</span><span><span class="stars">★★★★★</span><br><span style="color:var(--mute)">208 reseñas en Google</span></span></div></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick">Visitanos</span>
+   <h3>Hipólito Yrigoyen 2773</h3>
+   <span style="color:var(--mute)">Florida, Vicente López</span><br>
+   <span class="pill" style="margin-top:12px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola Veterinaria Florida! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>11 2202-5605</a>
+    <a class="btn b-ghost b-sm" href="tel:+541147978364">Llamar 4797-8364</a>
+    <a class="btn b-ghost b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Veterinaria+Florida+Hip%C3%B3lito+Yrigoyen+2773+Florida" target="_blank" rel="noopener">Cómo llegar</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Veterinaria Florida" src="https://www.google.com/maps?q=Veterinaria%20Florida%2C%20Pdte.%20Hip%C3%B3lito%20Yrigoyen%202773%2C%20Florida&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="logo"><svg><use href="#lg"/></svg><span><b>Veterinaria Florida</b></span></div>
+  <p>Pdte. Hipólito Yrigoyen 2773, Florida · Lun a vie 9:30 a 13 y 16 a 19:30 h · Sáb 9:30 a 13 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Veterinaria Florida! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491122025605";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const U=(id,w,h)=>"https://images.unsplash.com/photo-"+id+"?w="+(w||800)+"&h="+(h||500)+"&fit=crop&auto=format&q=75";
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MF=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],MS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+
+/* servicios */
+const SV=[["Consultas clínicas","Controles, diagnóstico y seguimiento de perros y gatos, con tiempo para cada duda.","1654895716780-b4664497420d","Consulta"],["Cirugías","Castraciones y cirugías programadas, con prequirúrgico y seguimiento posterior.","1770836037793-95bdbf190f71","Consulta por cirugía"],["Vacunas","Planes de vacunación para cachorros, gatitos y refuerzos anuales.","1770836037275-38b44e4b101f","Vacunas"],["Análisis clínicos","Extracción y análisis para diagnósticos más precisos.","1733783506192-653df6185a7d","Análisis clínicos"],["Atención a domicilio","Si tu mascota no puede viajar, vamos nosotros a tu casa.","1596272875729-ed2ff7d6d9c5","A domicilio"],["Cachorros y gatitos","Primer control, desparasitación y plan de vacunas desde el primer día.","1760615302825-900295f63a2c","Control de cachorro / gatito"]];
+$("svc").innerHTML=SV.map((s,i)=>`<button class="sv rv" data-i="${i}"><div class="ph"><img loading="lazy" src="${U(s[2])}" alt="${s[0]}"></div><div class="bd"><h3>${s[0]}</h3><p>${s[1]}</p><span class="go">Pedir turno →</span></div></button>`).join("");
+
+/* turnos */
+const st={sp:"Perro",why:"Consulta",where:"En la veterinaria",slot:"Mañana (9:30 a 13 h)",day:null};
+const days=[];{const d=nowBA();d.setHours(12);let i=0;while(days.length<8&&i<14){const x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()!==0)days.push(x);i++}}
+st.day=days[0];const today=nowBA().getDate();
+$("bDay").innerHTML=days.map((d,i)=>`<button class="dy${i===0?" on":""}" data-i="${i}"><small>${d.getDate()===today?"Hoy":DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+function pick(id,key,f){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st[key]=f?f(b):b.dataset.v;upd()})}
+pick("bSp","sp");pick("bWhy","why");pick("bWhere","where");pick("bSlot","slot");pick("bDay","day",b=>days[+b.dataset.i]);
+["bPet","bAdr"].forEach(i=>$(i).addEventListener("input",upd));
+const dstr=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MF[d.getMonth()];
+function upd(){const dom=st.where==="A domicilio";$("bAdr").style.display=dom?"block":"none";
+ if(st.day.getDay()===6&&st.slot.startsWith("Tarde")){st.slot="Mañana (9:30 a 13 h)";$("bSlot").querySelectorAll("button").forEach((x,i)=>x.classList.toggle("on",i===0));toast("Los sábados atendemos solo a la mañana")}
+ const n=$("bPet").value.trim(),a=$("bAdr").value.trim();
+ $("bSum").innerHTML="<b>"+st.why+"</b> para "+(n?"<b>"+n.replace(/</g,"")+"</b>":"tu "+st.sp.toLowerCase())+" · "+dstr(st.day)+" · "+st.slot.split(" (")[0].toLowerCase()+" · "+st.where.toLowerCase();
+ $("bSend").href=waLink("Hola Veterinaria Florida! Quería pedir un turno:\n• Mascota: "+st.sp+(n?" ("+n+")":"")+"\n• Motivo: "+st.why+"\n• "+st.where+(dom?": "+(a||"(dirección)"):"")+"\n• Día: "+dstr(st.day)+"\n• Franja: "+st.slot+"\n¿Tienen lugar? Gracias!")}
+upd();
+$("svc").addEventListener("click",e=>{const b=e.target.closest(".sv");if(!b)return;const m=SV[+b.dataset.i][3];
+ if(m==="A domicilio"){st.where=m;$("bWhere").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v===m))}
+ else{st.why=m;$("bWhy").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v===m))}
+ upd();$("turno").scrollIntoView({behavior:"smooth"});toast("Elegiste: "+SV[+b.dataset.i][0])});
+
+/* plan primer año (semanas de vida) */
+const PL={perro:[[6,"🩺","Primera consulta","Revisión general y primera desparasitación"],[8,"💉","Primera vacuna","Inicio del plan de vacunas"],[11,"💉","Segunda vacuna","Refuerzo y nuevo control de peso"],[14,"💉","Tercera vacuna","Completa la serie inicial"],[16,"🛡️","Antirrábica","Vacuna obligatoria"],[26,"✂️","Consulta por castración","Evaluamos el mejor momento"],[52,"🎂","Primer refuerzo anual","Control completo de su primer año"]],
+ gato:[[8,"🩺","Primera consulta","Revisión general y primera desparasitación"],[9,"💉","Primera vacuna","Vacuna triple felina"],[12,"💉","Refuerzo","Segunda dosis de la triple felina"],[16,"🛡️","Antirrábica","Vacuna obligatoria"],[20,"✂️","Consulta por castración","Evaluamos el mejor momento"],[52,"🎂","Primer refuerzo anual","Control completo de su primer año"]]};
+let sp="perro";
+$("pSp").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;sp=b.dataset.v;$("pSp").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));plan()});
+["pName","pDate"].forEach(i=>$(i).addEventListener("input",plan));
+function plan(){const n=$("pName").value.trim().replace(/</g,""),v=$("pDate").value;const birth=v?new Date(v+"T12:00:00"):null;const now=nowBA();let nextDone=false,nextTxt="";
+ $("pT").textContent="El primer año de "+(n||(sp==="perro"?"tu cachorro":"tu gatito"));
+ $("pTl").innerHTML=PL[sp].map(p=>{let cls="",dt="Alrededor de las "+p[0]+" semanas";
+  if(birth){const d=new Date(birth);d.setDate(d.getDate()+p[0]*7);dt=d.getDate()+" "+MS[d.getMonth()]+" "+d.getFullYear();
+   if(d<now)cls="past";else if(!nextDone){cls="next";nextDone=true;nextTxt=p[2].toLowerCase()+" (alrededor del "+d.getDate()+" de "+MF[d.getMonth()]+")"}}
+  if(p[0]===52&&!birth)dt="Al cumplir un año";
+  return `<div class="st ${cls}"><span class="n">${p[1]}</span><span><b>${p[2]}</b><small>${p[3]}</small><br><span class="dt">${cls==="next"?"Próximo · ":""}${dt}</span></span></div>`}).join("");
+ $("pSend").href=waLink("Hola Veterinaria Florida! Tengo "+(sp==="perro"?"un cachorro":"un gatito")+(n?" que se llama "+n:"")+(birth?", nacido el "+birth.getDate()+" de "+MF[birth.getMonth()]:"")+". Quería pedir "+(nextTxt?"turno para su "+nextTxt:"su primera consulta")+". Gracias!")}
+plan();
+
+/* reseñas */
+const RV=[["Luciano S.","Cachorra adoptada","Llevó a su perrita de dos meses y medio a su primer control: la Dra. Paula le explicó todo punto por punto, con una paciencia increíble."],["Patricia C.","Perra mayor","Operaron a su perra ya mayor y salió todo muy bien. Destaca que son cuidadosos y meticulosos."],["Johanna A.","Sus gatas","Sus mejores experiencias de cirugía con sus gatas. Confía plenamente en Paula y en su vocación."],["Camila M.","Gatito rescatado","Fue con un gatito bebé que rescató y lo trataron súper bien. Siempre eligen a Paula y Nicolás."],["Nicolás R.","Tratamiento","Después de pasar por otras veterinarias sin solución, su mascota mejoró bastante con el tratamiento. Muy buenos precios."],["Laura F.","Rosita, caniche","Agradece el cariño con el que atienden a Rosita, su caniche diabética."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><span class="pet">${r[1]}</span><p>${r[2]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios */
+const H={1:[[9.5,13],[16,19.5]],2:[[9.5,13],[16,19.5]],3:[[9.5,13],[16,19.5]],4:[[9.5,13],[16,19.5]],5:[[9.5,13],[16,19.5]],6:[[9.5,13]],0:null};
+const fh=x=>Math.floor(x)+(x%1?":30":"")+" h";
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ const cur=h&&h.find(r=>t>=r[0]&&t<r[1]);
+ if(cur){on=true;txt="Abierto ahora · hasta las "+fh(cur[1])}
+ else{const nx=h&&h.find(r=>t<r[0]);if(nx)txt="Cerrado · abre hoy a las "+fh(nx[0]);else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+fh(H[k][0][0])}}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?H[i].map(r=>fh(r[0])+" a "+fh(r[1])).join(" · "):"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa);a.target="_blank";a.rel="noopener"});
+["bSend","pSend"].forEach(i=>{$(i).target="_blank";$(i).rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
