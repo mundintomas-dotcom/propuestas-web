@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movement Studio Olivos | Pilates Reformer, Circuito, Yoga y Stretching · Av. Maipú 2456</title>
+<meta name="description" content="Movement Studio, pilates en Av. Maipú 2456, Olivos. Grupos chicos y clases personalizadas de Reformer, Circuito, Pilates, Yoga y Stretching. Ideal para empezar, en el embarazo o con lesiones. 5 estrellas en Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Allura&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{--oat:#f3ede3;--oat2:#e8dfd0;--wood:#c8a77c;--olive:#5f6b45;--olive2:#47522f;--clay:#b8704e;--char:#2b2a26;--mute:#76705f;--line:#ddd3c2;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;background:var(--oat);color:var(--char);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.02;letter-spacing:-.015em}
+.scr{font-family:Allura,cursive;font-weight:400;color:var(--clay)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--char);color:#cfc6b5;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(243,237,227,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.logo b{font-weight:500;letter-spacing:.32em;font-size:17px;padding-left:.32em}
+.logo i{display:block;width:100%;height:1px;background:currentColor;margin:4px 0 0}
+.logo span{font-family:Allura,cursive;font-size:24px;margin-top:-2px}
+.menu{display:flex;gap:28px;font-size:14.5px;letter-spacing:.06em}
+.menu a:hover{color:var(--olive)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:15px 26px;font-weight:500;font-size:15px;letter-spacing:.04em;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-olive{background:var(--olive);color:#fff}
+.b-olive:hover{background:var(--olive2)}
+.b-clay{background:var(--clay);color:#fff}
+.b-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px -14px rgba(37,211,102,.9)}
+.b-line{border:1.5px solid var(--char)}
+.b-line:hover{background:var(--char);color:#fff}
+.b-sm{padding:10px 18px;font-size:14px}
+.hero{position:relative;padding:40px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center}
+.eye{font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--olive);font-weight:500}
+.hero h1{font-size:clamp(54px,7vw,104px);margin:16px 0 18px}
+.hero h1 .scr{font-size:1.25em;display:inline-block;line-height:.6}
+.hero p{font-size:18px;color:var(--mute);max-width:480px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14.5px}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.stars{color:#c9973b;letter-spacing:1px}
+.dot{width:9px;height:9px;border-radius:50%;background:#a59e8f;flex:none}
+.dot.on{background:#3fca7c;box-shadow:0 0 0 4px rgba(63,202,124,.2)}
+.hv{position:relative;height:620px}
+.hv img{position:absolute;object-fit:cover;border-radius:999px 999px 24px 24px}
+.hv .i1{right:0;top:0;width:66%;height:88%}
+.hv .i2{left:0;bottom:0;width:44%;height:52%;border-radius:24px;border:8px solid var(--oat)}
+.hv .note{position:absolute;left:4%;top:8%;background:#fff;border-radius:20px;padding:14px 18px;box-shadow:0 24px 50px -26px rgba(43,42,38,.5);max-width:200px}
+.hv .note b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:34px;line-height:1}
+.hv .note span{font-size:13px;color:var(--mute)}
+.band{background:var(--olive);color:#eef0e4;padding:22px 0}
+.band .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 40px;font-size:15px;letter-spacing:.08em}
+.band span:before{content:"✦";margin-right:10px;color:#d9c49f}
+section{padding:100px 0}
+.sh{max-width:680px;margin-bottom:42px}
+.kick{display:inline-block;font-size:12.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--olive);margin-bottom:12px}
+.sh h2{font-size:clamp(44px,5.6vw,74px)}
+.sh h2 .scr{font-size:1.2em}
+.sh p{color:var(--mute);font-size:17px;margin-top:14px}
+.forme{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.fm{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:20px 18px;text-align:left;display:flex;flex-direction:column;gap:6px;transition:all .2s}
+.fm i{font-style:normal;font-size:28px}
+.fm b{font-family:Fraunces,serif;font-weight:400;font-size:22px;line-height:1.1}
+.fm span{font-size:13.5px;color:var(--mute)}
+.fm.on{background:var(--char);border-color:var(--char);color:#fff}
+.fm.on span{color:#cfc6b5}
+.fres{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:0;background:#fff;border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.fres .tx{padding:34px}
+.fres h3{font-size:40px;margin-bottom:12px}
+.fres p{color:var(--mute);font-size:16.5px}
+.fres ul{list-style:none;margin:18px 0 24px;display:grid;gap:8px}
+.fres li{display:flex;gap:10px;font-size:15.5px}
+.fres li:before{content:"✦";color:var(--clay)}
+.fres blockquote{border-left:2px solid var(--wood);padding-left:14px;font-family:Fraunces,serif;font-style:italic;font-size:18px;color:var(--char);margin-bottom:22px}
+.fres blockquote small{display:block;font-family:Jost,sans-serif;font-style:normal;font-size:12.5px;color:var(--mute);margin-top:4px}
+.fres .ph{position:relative;min-height:320px}
+.fres .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clw{background:var(--oat2)}
+.cls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.cl{background:var(--oat);border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line)}
+.cl .n{font-family:Allura,cursive;font-size:34px;color:var(--clay);line-height:.8}
+.cl h3{font-size:26px}
+.cl p{font-size:14px;color:var(--mute)}
+.cl.ft{background:var(--char);color:#fff;border-color:var(--char)}
+.cl.ft p{color:#cfc6b5}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.facts div{border-top:1px solid var(--char);padding-top:14px}
+.facts b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:34px;line-height:1}
+.facts span{font-size:14px;color:var(--mute)}
+.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px}
+.pbox{background:#fff;border-radius:28px;padding:30px;border:1px solid var(--line)}
+.lbl{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:20px 0 10px}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:500;background:var(--oat);transition:all .15s}
+.op:hover{border-color:var(--olive)}
+.op.on{background:var(--olive);border-color:var(--olive);color:#fff}
+.wk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.wk .op{border-radius:14px;padding:10px 0;text-align:center}
+.pres{background:var(--char);color:#fff;border-radius:28px;padding:30px;display:flex;flex-direction:column}
+.pres .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#d9c49f}
+.pres h3{font-size:42px;margin:8px 0 16px}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-bottom:18px}
+.cal div{border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:8px 2px;text-align:center;font-size:12px;color:#a9a291}
+.cal div b{display:block;font-size:14px;color:#fff;font-weight:500}
+.cal div.on{background:var(--clay);border-color:var(--clay);color:#fde6d9}
+.pres p{color:#cfc6b5;font-size:15px}
+.pres .inp{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff;margin:18px 0 12px}
+.pres .inp::placeholder{color:#a9a291}
+.pres .btn{width:100%;margin-top:auto}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;outline:0;font-size:15px;background:var(--oat)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.gal .w{grid-column:span 2;aspect-ratio:16/11}
+.gal .t{aspect-ratio:3/4.2}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tm{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;text-align:center}
+.mono{width:84px;height:84px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:Allura,cursive;font-size:46px;background:var(--oat2);color:var(--clay);position:relative}
+.mono:after{content:"Foto";position:absolute;bottom:-4px;right:-4px;background:#fff;border:1px solid var(--line);border-radius:999px;font:600 9px Jost,sans-serif;padding:2px 7px;color:var(--mute)}
+.tm h3{font-size:30px}
+.tm small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin:4px 0 8px}
+.tm p{font-size:14.5px;color:var(--mute)}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:24px}
+.score{display:flex;align-items:center;gap:14px}
+.score b{font-family:Fraunces,serif;font-weight:300;font-size:96px;line-height:.8}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.rc p{font-family:Fraunces,serif;font-weight:300;font-size:19px;line-height:1.4}
+.rc .tg{align-self:flex-start;background:var(--oat2);color:var(--olive2);font-weight:600;font-size:11.5px;letter-spacing:.06em;padding:3px 10px;border-radius:999px}
+.rc .who{margin-top:auto;font-size:12.5px;color:var(--mute)}
+.rc .who b{color:var(--char);font-weight:600}
+.visit{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px}
+.hcard{background:var(--olive);color:#fff;border-radius:28px;padding:32px}
+.hcard h3{font-size:40px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;color:#e1e5d3}
+.hcard td:last-child{text-align:right;font-weight:600;color:#fff}
+.hcard tr.td td{color:#f3d9a6}
+.rowb{display:flex;flex-wrap:wrap;gap:8px}
+.b-wl{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.map{border-radius:28px;overflow:hidden;min-height:400px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+footer{background:var(--char);color:#a9a291;padding:56px 0 120px;text-align:center}
+footer .logo{color:#fff;margin-bottom:16px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:90px;transform:translate(-50%,-20px);background:var(--char);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hero .wrap,.fres,.plan,.visit{grid-template-columns:minmax(0,1fr)}
+ .forme{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cls{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cls .cl:last-child{grid-column:span 2}
+ .rg,.team{grid-template-columns:minmax(0,1fr)}
+ .hv{height:520px}
+}
+@media (max-width:620px){
+ section{padding:70px 0}
+ .wrap{width:min(1200px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{padding:24px 0 56px}
+ .cta .btn{flex:1 1 100%}
+ .hv{height:430px}
+ .hv .note{top:auto;bottom:-10px;left:auto;right:6px}
+ .fm{padding:16px 14px}
+ .fm b{font-size:19px}
+ .fres .tx,.pbox,.pres,.hcard{padding:22px}
+ .fres h3{font-size:32px}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .wk,.cal{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal .w{grid-column:span 2}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Movement Studio Olivos</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Movement Studio"><b>MOVEMENT</b><i></i><span>Studio</span></a>
+  <nav class="menu"><a href="#para-vos">¿Es para mí?</a><a href="#clases">Clases</a><a href="#semana">Tu semana</a><a href="#equipo">Profes</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Movement! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="eye">Pilates · Olivos</span>
+   <h1>Pilates a <span class="scr">tu ritmo</span>, en grupos chicos.</h1>
+   <p>Un estudio cálido y luminoso sobre Av. Maipú, donde las profes te conocen, corrigen cada movimiento y adaptan la clase a tu cuerpo: si nunca hiciste ejercicio, si estás embarazada o si tenés una lesión.</p>
+   <div class="cta"><a href="#semana" class="btn b-olive">Reservá tu clase de prueba</a><a href="#para-vos" class="btn b-line">¿Es para mí?</a></div>
+   <div class="meta"><span><span class="stars">★★★★★</span> 5,0 · 119 reseñas</span><span><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+  </div>
+  <div class="hv rv">
+   <img class="i1" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q61XwfE-6Mx0Ek8sdwTeDbB3liGW8gmjy0iTqJJ0HYOkuakyD4QR0seGfx_79_3BI7XlEs7TjQfN8UFXUusTeRMcgAlfKxFgP9IVKMQJ1CFQ8QbYh7PhdW235qjNOp6TgLG13tbmvKB0aa=w900-h1200-k-no" alt="Sala de reformers con lámpara de ratán" fetchpriority="high">
+   <img class="i2" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TWGGV1Va62VIHlxHuxiL7Teqgd18aPbY-JO_G5Y9amWtyJ67AHzcIOUb5rD5Yss7rjDU_BYB9nYxwTFDPtW8ELkWctqrgocjq2w7exQZV6_T8whL4okH4e0joaDqN8eaqM9Y-cuA=w700-h700-k-no" alt="Cartel de Movement Studio">
+   <div class="note"><b>45'</b><span>de clase dinámica, de principio a fin</span></div>
+  </div>
+ </div>
+</section>
+<div class="band"><div class="wrap"><span>Reformer</span><span>Circuito</span><span>Pilates</span><span>Yoga</span><span>Stretching</span><span>Reservas por app</span></div></div>
+
+<section id="para-vos">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">¿Es para mí?</span><h2>Sí. Contanos <span class="scr">desde dónde</span> arrancás</h2><p>Elegí la opción que más se parece a vos y te contamos cómo sería tu clase.</p></div>
+  <div class="forme rv" id="forme"></div>
+  <div class="fres rv">
+   <div class="tx"><h3 id="fN"></h3><p id="fD"></p><ul id="fL"></ul><blockquote id="fQ"></blockquote><a class="btn b-clay" id="fSend" href="#"><svg><use href="#wa"/></svg>Quiero probar una clase</a></div>
+   <div class="ph"><img id="fImg" loading="lazy" alt="" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpiJZK3eMaIP719u5wwoANe6s8Mw42Gg26nCdjybDkeyeB8ssQ0k1h3ezwVknOA12NcVS843gru2sUO2ABPOGK1BgkDcub8h2_-eFPkTnfwHRuHHBgKon7ilmqesym8zTglLYhC4NuXXel=w800-h900-k-no"></div>
+  </div>
+ </div>
+</section>
+
+<section class="clw" id="clases">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Clases</span><h2>Cada profe, <span class="scr">una propuesta</span></h2><p>Trabajo de piernas, brazos, abdomen y elongación en la misma clase, con ejercicios que van cambiando para que nunca sea rutina.</p></div>
+  <div class="cls">
+   <div class="cl ft rv"><span class="n">i.</span><h3>Reformer</h3><p>El clásico del estudio, con equipos nuevos y siempre mejorando.</p></div>
+   <div class="cl rv"><span class="n">ii.</span><h3>Circuito</h3><p>Pasás por distintos aparatos en una misma clase: más dinámica, más variedad.</p></div>
+   <div class="cl rv"><span class="n">iii.</span><h3>Pilates</h3><p>Pilates tradicional, con buen equilibrio entre trabajo muscular y elongación.</p></div>
+   <div class="cl rv"><span class="n">iv.</span><h3>Yoga</h3><p>Para sumar movilidad, respiración y calma a tu semana.</p></div>
+   <div class="cl rv"><span class="n">v.</span><h3>Stretching</h3><p>Elongación guiada para soltar tensiones y ganar flexibilidad.</p></div>
+  </div>
+  <div class="facts rv"><div><b>Grupos chicos</b><span>para que la profe esté atenta a cada una</span></div><div><b>45 minutos</b><span>de clase dinámica, sin parar</span></div><div><b>App de reservas</b><span>ves la grilla y reservás según tu agenda</span></div></div>
+ </div>
+</section>
+
+<section id="semana">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Tu semana</span><h2>Armá tu <span class="scr">plan</span></h2><p>Elegí cuántas veces, qué días y en qué momento, y te respondemos con los turnos disponibles y una clase de prueba.</p></div>
+  <div class="plan">
+   <div class="pbox rv">
+    <span class="lbl">¿Cuántas veces por semana?</span>
+    <div class="ops" id="pF"><button class="op" data-v="1">1 vez</button><button class="op on" data-v="2">2 veces</button><button class="op" data-v="3">3 veces</button><button class="op" data-v="0">Libre / no sé</button></div>
+    <span class="lbl">¿Qué días te quedan bien?</span>
+    <div class="ops wk" id="pD"></div>
+    <span class="lbl">Momento del día</span>
+    <div class="ops" id="pT"><button class="op on" data-v="Mañana (9 a 12 h)">Mañana</button><button class="op" data-v="Mediodía (12 a 16 h)">Mediodía</button><button class="op" data-v="Tarde (16 a 20 h)">Tarde</button></div>
+    <span class="lbl">Clase</span>
+    <div class="ops" id="pC"><button class="op on" data-v="Reformer">Reformer</button><button class="op" data-v="Circuito">Circuito</button><button class="op" data-v="Pilates">Pilates</button><button class="op" data-v="Yoga">Yoga</button><button class="op" data-v="Stretching">Stretching</button><button class="op" data-v="La que me recomienden">No sé</button></div>
+   </div>
+   <div class="pres rv">
+    <span class="k">Tu semana en Movement</span>
+    <h3 id="pN"></h3>
+    <div class="cal" id="pCal"></div>
+    <p id="pDsc"></p>
+    <input class="inp" id="pName" placeholder="Tu nombre">
+    <a class="btn b-wa" id="pSend" href="#"><svg><use href="#wa"/></svg>Consultar turnos y clase de prueba</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">El estudio</span><h2>Madera, luz <span class="scr">y calma</span></h2></div>
+  <div class="gal">
+   <img class="w rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpiJZK3eMaIP719u5wwoANe6s8Mw42Gg26nCdjybDkeyeB8ssQ0k1h3ezwVknOA12NcVS843gru2sUO2ABPOGK1BgkDcub8h2_-eFPkTnfwHRuHHBgKon7ilmqesym8zTglLYhC4NuXXel=w1200-h820-k-no" alt="Sala de reformers">
+   <img class="t rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Swg0DjxsWeC8HORZOjisoVZ1Vf2CsPS0colrWnWomdG4j5VrL5f6dJFRFEvhUPlRWOG5FKJSoY07ZpX2_CByGtm2Ktp8c4Kwj4fVrnMMVTHRdEsi2oeRURFLhFzfuF9FR0FS2kD-8Uja7l=w600-h840-k-no" alt="Sala de circuito con tragaluz">
+   <img class="t rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TS_cI9QvkqGe-GJEKzOursZ1gVnmANUU7Cm5Jf7OnDO-eSoPZBTiD_a6tLYYD50DOvy7abd1-jVL-MNYP-f7NDkPpfAAeicEAgCz1cU8grzQQ9npDV99RIa3D-gipysnJI32r5BCSgtHW2=w600-h840-k-no" alt="Sala de yoga con piso de madera">
+   <img class="t rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhkTaw5ML2DkSTW4u4H4fMj-dCTVpgTCfx89vGe7OyPBj7VBL-070MO9OnR0VnEYFJFESjDJ_GhzMwGHELjD-pkbKglV2cxCspQsiAZ_nuE18xQG8Mt-1pqyCA7mUcGlytLy2-EQ=w600-h840-k-no" alt="Reformers">
+   <img class="t rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QbTyt-3NcLxwq97K8ZAQE-dcSQ_B1cA_8gLu3Xa2PrPImqKS_pHNLjH-VHpAwiU3D-cg9P5xE0_3uZHhPI-SfDMzaXxwkuMPNlTWRYHZ6lfj7GMXO_6roiXnCXWW4-DcQ3qRoN=w600-h840-k-no" alt="Reformers y pelotas">
+   <img class="w rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q61XwfE-6Mx0Ek8sdwTeDbB3liGW8gmjy0iTqJJ0HYOkuakyD4QR0seGfx_79_3BI7XlEs7TjQfN8UFXUusTeRMcgAlfKxFgP9IVKMQJ1CFQ8QbYh7PhdW235qjNOp6TgLG13tbmvKB0aa=w1200-h820-k-no" alt="Reformer con plantas">
+  </div>
+ </div>
+</section>
+
+<section id="equipo" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Las profes</span><h2>Atentas a <span class="scr">cada detalle</span></h2><p>Las reseñas coinciden: te reciben siempre con la misma paciencia, te corrigen y hacen que mantener la constancia sea más fácil.</p></div>
+  <div class="team">
+   <div class="tm rv"><span class="mono">S</span><h3>Sol</h3><small>Fundadora · Profe</small><p>Está en los detalles de cada ejercicio y responde personalmente tus dudas antes de empezar.</p></div>
+   <div class="tm rv"><span class="mono">G</span><h3>Grace</h3><small>Profe</small><p>Indica muy bien las posturas y arma clases variadas: piernas, brazos, abdomen y elongación.</p></div>
+   <div class="tm rv"><span class="mono">M</span><h3>Mora</h3><small>Profe</small><p>Atenta y cuidadosa, te hace sentir cómoda y acompañada desde la primera clase.</p></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>119 reseñas, <span class="scr">5 estrellas</span></h2></div><div class="score"><b>5,0</b><span><span class="stars">★★★★★</span><br><span style="color:var(--mute);font-size:14px">en Google</span></span></div></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section style="padding-top:0" id="visitanos">
+ <div class="wrap visit">
+  <div class="hcard rv">
+   <span class="kick" style="color:#f3d9a6">Visitanos</span>
+   <h3>Av. Maipú 2456</h3>
+   <span style="color:#e1e5d3">Olivos</span><br>
+   <span style="display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;font-size:14px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+   <table id="ht"></table>
+   <div class="rowb">
+    <a class="btn b-wa b-sm" data-wa="Hola Movement! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg>11 2407-9492</a>
+    <a class="btn b-wl b-sm" href="https://www.instagram.com/movement.studio_/" target="_blank" rel="noopener">@movement.studio_</a>
+   </div>
+  </div>
+  <div class="map rv"><iframe loading="lazy" title="Mapa Movement Studio" src="https://www.google.com/maps?q=Movement%20Studio%20Olivos%2C%20Av.%20Maip%C3%BA%202456%2C%20Olivos&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span class="logo"><b>MOVEMENT</b><i></i><span>Studio</span></span>
+  <p>Av. Maipú 2456, Olivos · Lunes a viernes de 9 a 20 h · Sábados de 9 a 12 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Movement! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491124079492";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const esc=s=>s.replace(/[<>&"]/g,"");
+const G="https://lh3.googleusercontent.com/gps-cs-s/";
+const IM={a:"ANWiy9QpiJZK3eMaIP719u5wwoANe6s8Mw42Gg26nCdjybDkeyeB8ssQ0k1h3ezwVknOA12NcVS843gru2sUO2ABPOGK1BgkDcub8h2_-eFPkTnfwHRuHHBgKon7ilmqesym8zTglLYhC4NuXXel",b:"ANWiy9TS_cI9QvkqGe-GJEKzOursZ1gVnmANUU7Cm5Jf7OnDO-eSoPZBTiD_a6tLYYD50DOvy7abd1-jVL-MNYP-f7NDkPpfAAeicEAgCz1cU8grzQQ9npDV99RIa3D-gipysnJI32r5BCSgtHW2",c:"ANWiy9Swg0DjxsWeC8HORZOjisoVZ1Vf2CsPS0colrWnWomdG4j5VrL5f6dJFRFEvhUPlRWOG5FKJSoY07ZpX2_CByGtm2Ktp8c4Kwj4fVrnMMVTHRdEsi2oeRURFLhFzfuF9FR0FS2kD-8Uja7l",d:"ANWiy9Q61XwfE-6Mx0Ek8sdwTeDbB3liGW8gmjy0iTqJJ0HYOkuakyD4QR0seGfx_79_3BI7XlEs7TjQfN8UFXUusTeRMcgAlfKxFgP9IVKMQJ1CFQ8QbYh7PhdW235qjNOp6TgLG13tbmvKB0aa"};
+const DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+
+/* para vos */
+const FM=[
+ ["nunca","🌱","Nunca hice ejercicio","Empiezo de cero","Empezar de cero","Muchas alumnas llegaron sin haber hecho nunca actividad física. Las profes te enseñan cada ejercicio con paciencia y vas a tu ritmo.",["Grupos chicos: la profe te ve y te corrige","Exigencia a tu medida, sin presión","Reformer o Pilates para arrancar"],"Una alumna cuenta que hoy cumple un año yendo y que nunca antes había hecho actividad física.","Luisa D.","a"],
+ ["emb","🤰","Estoy embarazada","Quiero cuidarme","Pilates en el embarazo","Adaptan los ejercicios a cada etapa del embarazo para que te sigas moviendo con seguridad y acompañada.",["Ejercicios adaptados a cada etapa","Profes atentas a cómo te sentís","Un momento para vos, acompañada y cuidada"],"Una alumna destaca que la acompañaron y adaptaron las clases durante todo su embarazo.","Eugenia P.","b"],
+ ["lesion","🩹","Tengo dolor o una lesión","Necesito cuidado","Clases con cuidado","Si tenés una molestia o lesión, te dan variantes de cada ejercicio para que no pierdas la clase ni te lastimes.",["Ejercicios diferenciados según tu molestia","Control de cada movimiento","Te recomendamos avisar en la primera clase"],"Valoran la paciencia y la preocupación de las profes cuando una está con una lesión o molestia.","Iva D.","c"],
+ ["entreno","💪","Ya entreno","Quiero más","Para las que van por más","Clases dinámicas de 45 minutos que trabajan varios grupos musculares y flexibilidad, con propuestas que cambian cada semana.",["Circuito para más intensidad y variedad","Combiná Reformer con Yoga o Stretching","Resultados con constancia"],"Con dos clases por semana durante tres meses, una alumna ya empezó a ver resultados.","Paula H. S.","d"]];
+let fi=0;
+$("forme").innerHTML=FM.map((f,i)=>`<button class="fm${i===fi?" on":""}" data-i="${i}"><i>${f[1]}</i><b>${f[2]}</b><span>${f[3]}</span></button>`).join("");
+function forme(){const f=FM[fi];$("fN").textContent=f[4];$("fD").textContent=f[5];$("fL").innerHTML=f[6].map(x=>"<li>"+x+"</li>").join("");
+ $("fQ").innerHTML=f[7]+"<small>"+f[8]+" · Resumen de reseña de Google</small>";
+ const im=$("fImg"),src=G+IM[f[9]]+"=w800-h900-k-no";if(im.getAttribute("src")!==src)im.src=src;
+ $("fSend").href=waLink("Hola Movement! "+({nunca:"Nunca hice ejercicio y quería empezar pilates.",emb:"Estoy embarazada y quería hacer pilates.",lesion:"Tengo una molestia/lesión y quería hacer pilates con cuidado.",entreno:"Ya entreno y quería sumar pilates."})[f[0]]+" ¿Puedo probar una clase?")}
+$("forme").addEventListener("click",e=>{const b=e.target.closest(".fm");if(!b)return;fi=+b.dataset.i;$("forme").querySelectorAll(".fm").forEach(x=>x.classList.toggle("on",x===b));forme()});
+forme();
+
+/* plan semanal */
+const WD=["Lun","Mar","Mié","Jue","Vie","Sáb"],WF=["lunes","martes","miércoles","jueves","viernes","sábado"];
+const ps={f:"2",d:new Set([0,3]),t:"Mañana (9 a 12 h)",c:"Reformer"};
+$("pD").innerHTML=WD.map((d,i)=>`<button class="op${ps.d.has(i)?" on":""}" data-i="${i}">${d}</button>`).join("");
+$("pD").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;
+ if(i===5&&ps.t!=="Mañana (9 a 12 h)"&&!ps.d.has(5)){toast("Los sábados hay clases solo de 9 a 12 h")}
+ ps.d.has(i)?ps.d.delete(i):ps.d.add(i);b.classList.toggle("on",ps.d.has(i));plan()});
+function pick(id,key){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));ps[key]=b.dataset.v;plan()})}
+pick("pF","f");pick("pT","t");pick("pC","c");$("pName").addEventListener("input",plan);
+function plan(){const n=+ps.f,days=[...ps.d].sort();
+ $("pN").textContent=n?n+(n===1?" clase":" clases")+" por semana":"Plan libre";
+ $("pCal").innerHTML=WD.map((d,i)=>`<div class="${ps.d.has(i)?"on":""}"><b>${d}</b>${ps.d.has(i)?ps.c.split(" ")[0]:"·"}</div>`).join("");
+ let msg="";if(n&&days.length&&days.length<n)msg="Elegiste "+days.length+(days.length===1?" día":" días")+" para "+n+" clases: sumá alguno más o te ofrecemos opciones.";
+ else if(n&&days.length>n)msg="Marcaste más días de los necesarios: te proponemos los que tengan lugar.";
+ else msg="Te pasamos los turnos con lugar en tu horario y coordinamos tu clase de prueba.";
+ if(ps.d.has(5)&&ps.t!=="Mañana (9 a 12 h)")msg+=" Ojo: los sábados son solo de 9 a 12 h.";
+ $("pDsc").textContent=msg;
+ const nm=esc($("pName").value.trim());
+ $("pSend").href=waLink("Hola Movement! "+(nm?"Soy "+nm+". ":"")+"Quería empezar pilates:\n• Frecuencia: "+(n?n+" por semana":"libre")+"\n• Días: "+(days.length?days.map(i=>WF[i]).join(", "):"a coordinar")+"\n• Horario: "+ps.t+"\n• Clase: "+ps.c+"\n¿Qué turnos tienen y puedo hacer una clase de prueba?")}
+plan();
+
+/* reseñas */
+const RV=[["Irma P.","Grupos chicos","Antes había ido a centros grandes donde no cuidaban al alumno. Acá le pasó lo contrario: pocos alumnos por turno y control de cada movimiento."],["Magdalena R.","Circuito y Reformer","Probó en varios lugares y en ninguno fueron tan atentas: están en los detalles de cada ejercicio. Y tienen una app para ver y reservar clases."],["Paola F. D. L.","Para mamás","Le gustó poder hablar con una persona: Sol le respondió todo. En su horario son todas mamás regalándose un momento."],["Lucía P.","Casi 2 años","Las profes la reciben siempre con la misma paciencia del primer día, y eso hace que mantener la constancia sea mucho más fácil."],["Daniela C.","Tres profes","Cada profe tiene una propuesta distinta, lo que ayuda a trabajar cosas diferentes y que la actividad sea menos rutinaria."],["Ornella C.","De sedentaria a fan","Siempre fue sedentaria y encontró en el pilates una conexión mente y cuerpo: sale con las piernas temblando y la mente en calma."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><span class="tg">${r[1]}</span><p>${r[2]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* horarios */
+const H={1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,12],0:null};
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+h[1]+" h"}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+h[0]+" h";
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+H[k][0]+" h"}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?H[i][0]+" a "+H[i][1]+" h":"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa)});
+document.querySelectorAll("[data-wa],#fSend,#pSend").forEach(a=>{a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
