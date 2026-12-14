@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernst Peluquería | Roberto Bernst · Corte, rulos, color y manicuría · Florida</title>
+<meta name="description" content="Bernst, la peluquería de Roberto Bernst en Gral. Julio A. Roca 1560, Florida. Cortes, especialistas en rulos, color, peinados, manicuría y barbería. 4,9 en Google. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f5f0e7;--paper:#ebe3d5;--ink:#141312;--ink2:#2a2724;--mute:#6f675e;--line:#ddd3c3;--brass:#b08d57;--brass2:#8f6f3e;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h1 i,h2 i{color:var(--brass2)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.checker{height:22px;background:conic-gradient(var(--ink) 25%,var(--ivory) 0 50%,var(--ink) 0 75%,var(--ivory) 0) 0 0/22px 22px}
+.checker.sm{height:12px;background-size:12px 12px}
+.demobar{background:var(--ink);color:#cbbfa9;font-size:12.5px;text-align:center;padding:8px 14px}
+.demobar b{color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(245,240,231,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:"Bodoni Moda",serif;font-weight:700;font-size:30px;letter-spacing:.06em}
+.logo small{font-size:9.5px;font-weight:600;letter-spacing:.34em;color:var(--brass2);margin-top:3px}
+.menu{display:flex;gap:26px;font-weight:500;font-size:14.5px;letter-spacing:.03em}
+.menu a:hover{color:var(--brass2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:2px;padding:15px 26px;font-weight:600;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:19px;height:19px;flex:none}
+.b-ink{background:var(--ink);color:#fff}
+.b-ink:hover{background:var(--brass2)}
+.b-brass{background:var(--brass);color:#fff}
+.b-brass:hover{background:var(--brass2)}
+.b-wa{background:var(--wa);color:#fff}
+.b-line{border:1.5px solid currentColor}
+.b-sm{padding:10px 16px;font-size:12px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100svh - 110px)}
+.hcopy{padding:70px 56px 60px max(20px,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center}
+.eye{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--brass2)}
+.eye:before{content:"";width:34px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(54px,7vw,104px);margin:18px 0 22px}
+.hero p{font-size:17.5px;color:var(--mute);max-width:470px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 30px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;font-size:14px;font-weight:500}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.stars{color:var(--brass);letter-spacing:2px}
+.dot{width:9px;height:9px;border-radius:50%;background:#aaa196;flex:none}
+.dot.on{background:#3fca7c;box-shadow:0 0 0 4px rgba(63,202,124,.2)}
+.himg{position:relative;background:var(--ink);overflow:hidden}
+.himg img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.himg .tag{position:absolute;left:24px;bottom:24px;background:var(--ivory);padding:16px 20px;max-width:270px}
+.himg .tag b{display:block;font-family:"Bodoni Moda",serif;font-size:40px;line-height:1;font-weight:500}
+.himg .tag span{font-size:13.5px;color:var(--mute)}
+section{padding:100px 0}
+.sh{max-width:680px;margin-bottom:42px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--brass2);margin-bottom:14px}
+.sh h2{font-size:clamp(42px,5.4vw,72px)}
+.sh p{color:var(--mute);font-size:17px;margin-top:14px}
+.quote{background:var(--ink);color:var(--ivory);text-align:center;padding:90px 0}
+.quote p{font-family:"Bodoni Moda",serif;font-style:italic;font-size:clamp(30px,4.4vw,56px);line-height:1.15;max-width:900px;margin:0 auto}
+.quote small{display:block;margin-top:22px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #3a3631;margin-top:60px}
+.stats div{padding:26px 10px 0}
+.stats div+div{border-left:1px solid #3a3631}
+.stats b{display:block;font-family:"Bodoni Moda",serif;font-size:clamp(40px,5vw,64px);font-weight:500;line-height:1;color:var(--brass)}
+.stats span{font-size:13.5px;color:#b5ab9b;letter-spacing:.04em}
+.rul{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.rimg{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--paper)}
+.rimg img{width:100%;height:100%;object-fit:cover}
+.rimg:after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.6);pointer-events:none}
+.curls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 18px}
+.curl{border:1.5px solid var(--line);background:#fff;padding:12px 6px 10px;text-align:center;transition:all .15s}
+.curl svg{width:100%;height:44px;color:var(--ink)}
+.curl b{display:block;font-size:13px;font-weight:600;margin-top:4px}
+.curl.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.curl.on svg{color:var(--brass)}
+.cres{border-left:3px solid var(--brass);background:#fff;padding:20px 22px;margin-bottom:22px}
+.cres h3{font-size:30px}
+.cres p{color:var(--mute);margin-top:6px;font-size:15.5px}
+.cres ul{list-style:none;margin-top:12px;display:grid;gap:6px}
+.cres li{font-size:14.5px;padding-left:20px;position:relative}
+.cres li:before{content:"";position:absolute;left:0;top:10px;width:10px;height:1px;background:var(--brass2)}
+.svw{background:var(--paper)}
+.svg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.sv{padding:28px 26px 30px;border-bottom:1px solid var(--ink);display:flex;flex-direction:column;gap:8px}
+.sv:not(:nth-child(3n)){border-right:1px solid var(--line)}
+.sv .n{font-family:"Bodoni Moda",serif;font-style:italic;color:var(--brass2);font-size:18px}
+.sv h3{font-size:32px}
+.sv p{color:var(--mute);font-size:15px}
+.sv ul{list-style:none;margin-top:6px;font-size:14.5px;display:grid;gap:4px}
+.sv li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted #c8bca7;padding-bottom:4px}
+.sv li span{color:var(--mute);font-size:13px;white-space:nowrap}
+.sv .who{margin-top:auto;padding-top:10px;font-size:13px;letter-spacing:.06em;color:var(--brass2);font-weight:600}
+.team{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px}
+.tbig{position:relative;background:var(--ink);color:#fff;padding:40px;display:flex;flex-direction:column;justify-content:flex-end;min-height:440px;overflow:hidden}
+.tbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;filter:grayscale(1)}
+.tbig>*{position:relative}
+.tbig .r{font-family:"Bodoni Moda",serif;font-size:clamp(46px,5vw,70px);line-height:.95}
+.tbig .r i{color:var(--brass)}
+.tbig p{color:#d6cdbf;max-width:460px;margin-top:14px}
+.tbig .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tbig .chips span{border:1px solid rgba(255,255,255,.35);padding:5px 12px;font-size:12.5px;letter-spacing:.06em}
+.tcol{display:grid;gap:22px}
+.tm{background:#fff;border:1px solid var(--line);padding:26px;display:flex;gap:18px;align-items:center}
+.mono{width:64px;height:64px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-family:"Bodoni Moda",serif;font-size:28px;flex:none;position:relative;border:1px solid var(--brass)}
+.mono.x{font-size:26px}.mono.x:after{display:none}
+.mono:after{content:"Foto";position:absolute;bottom:-6px;right:-8px;background:var(--ink);color:#fff;border-radius:999px;font:600 9px Jost,sans-serif;padding:2px 6px}
+.tm h3{font-size:28px}
+.tm p{color:var(--mute);font-size:14.5px}
+.salon{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.salon img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.rc{padding:28px 26px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.rc:not(:nth-child(3n)){border-right:1px solid var(--line)}
+.rc p{font-family:"Bodoni Moda",serif;font-size:21px;line-height:1.35}
+.rc .who{margin-top:auto;font-size:13px;color:var(--mute)}
+.rc .who b{color:var(--ink);font-weight:600}
+.revtop{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.score{display:flex;align-items:center;gap:16px}
+.score b{font-family:"Bodoni Moda",serif;font-size:96px;line-height:.8;font-weight:500}
+.book{background:var(--ink);color:var(--ivory)}
+.book .sh p{color:#b5ab9b}
+.bk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px}
+.bform{background:#1f1d1b;border:1px solid #3a3631;padding:32px}
+.lbl{display:block;font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#a99e8c;margin:20px 0 10px}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #4a453e;padding:9px 15px;font-weight:500;font-size:14px;color:#e8e0d2;transition:all .15s}
+.op:hover{border-color:var(--brass)}
+.op.on{background:var(--brass);border-color:var(--brass);color:#fff}
+.days{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dy{flex:none;width:60px;border:1.5px solid #4a453e;padding:8px 0;text-align:center;color:#e8e0d2}
+.dy small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#a99e8c}
+.dy b{font-family:"Bodoni Moda",serif;font-size:26px;font-weight:500;line-height:1.1}
+.dy.on{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.dy.on small{color:var(--brass2)}
+.inp{width:100%;border:1.5px solid #4a453e;background:transparent;padding:12px 14px;outline:0;font-size:15px;color:#fff}
+.inp::placeholder{color:#857b6c}
+.inp:focus{border-color:var(--brass)}
+select.inp option{color:#000}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{margin:18px 0 14px;border-top:1px solid #3a3631;padding-top:14px;font-size:14.5px;color:#d6cdbf}
+.sum b{color:#fff}
+.bform .btn{width:100%}
+.hcard{background:var(--ivory);color:var(--ink);padding:32px;display:flex;flex-direction:column}
+.hcard h3{font-size:36px}
+.hcard table{width:100%;border-collapse:collapse;margin:16px 0 20px}
+.hcard td{padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.hcard td:last-child{text-align:right;font-weight:600}
+.hcard tr.td td{color:var(--brass2);font-weight:700}
+.map{flex:1;min-height:200px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:220px;border:0;display:block}
+.rowb{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+footer{background:var(--ink);color:#a99e8c;padding:0 0 120px;text-align:center}
+footer .in{padding-top:50px}
+footer .logo{align-items:center;color:#fff;margin-bottom:14px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.toast{position:fixed;left:50%;top:90px;transform:translate(-50%,-20px);background:var(--ink);color:#fff;font-weight:500;padding:11px 18px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .hero{grid-template-columns:minmax(0,1fr);min-height:auto}
+ .hcopy{padding:50px 20px}
+ .himg{height:460px}
+ .rul,.team,.bk{grid-template-columns:minmax(0,1fr)}
+ .svg,.revs{grid-template-columns:minmax(0,1fr)}
+ .sv,.rc{border-right:0!important}
+ .salon{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rimg{max-height:520px}
+}
+@media (max-width:620px){
+ section{padding:70px 0}
+ .wrap{width:min(1180px,100% - 32px)}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hcopy{padding:40px 16px 46px}
+ .himg{height:400px}
+ .cta .btn{flex:1 1 100%}
+ .stats b{font-size:36px}
+ .stats span{font-size:12px}
+ .curls{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sv{padding:24px 4px}
+ .rc{padding:24px 4px}
+ .tbig{padding:26px;min-height:400px}
+ .tm{padding:20px}
+ .bform,.hcard{padding:22px}
+ .row2{grid-template-columns:minmax(0,1fr)}
+ .quote{padding:70px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Bernst Peluquería</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Bernst"><b>BERNST</b><small>PELUQUERÍA · FLORIDA</small></a>
+  <nav class="menu"><a href="#rulos">Rulos</a><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#resenas">Reseñas</a><a href="#turnos">Turnos</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Roberto! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Escribinos</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <div class="hcopy">
+  <span class="eye">Peluquería · Florida</span>
+  <h1>El corte que <i>te escucha.</i></h1>
+  <p>Roberto Bernst y su equipo cortan, colorean y peinan en Florida desde hace más de treinta años. Se toman su tiempo, te preguntan qué querés y le dan forma al pelo, no solo le sacan largo.</p>
+  <div class="cta"><a href="#turnos" class="btn b-ink">Pedir turno</a><a href="#rulos" class="btn b-line">¿Tenés rulos?</a></div>
+  <div class="meta"><span><span class="stars">★★★★★</span> 4,9 · 149 reseñas</span><span><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+ <div class="himg">
+  <img src="https://images.unsplash.com/photo-1700760934268-8aa0ef52ce0a?w=1100&h=1300&fit=crop&auto=format&q=75" alt="Peluquero cortando el pelo" fetchpriority="high">
+  <div class="tag"><b>+30 años</b><span>cortando en la zona, con clientas que vienen hace más de 15</span></div>
+ </div>
+</section>
+<div class="checker"></div>
+
+<section class="quote">
+ <div class="wrap">
+  <p>“Roberto, el mago de las tijeras.”</p>
+  <small>Así lo describe una clienta en Google</small>
+  <div class="stats"><div><b>4,9★</b><span>149 reseñas</span></div><div><b>+30</b><span>años en la zona</span></div><div><b>+15</b><span>años con las mismas clientas</span></div></div>
+ </div>
+</section>
+
+<section id="rulos">
+ <div class="wrap rul">
+  <div class="rimg rv"><img loading="lazy" src="https://images.unsplash.com/photo-1613498382159-0972b7b4c9f1?w=900&h=1125&fit=crop&auto=format&q=75" alt="Mujer con pelo rulado"></div>
+  <div class="rv">
+   <span class="kick">Especialistas en rulos</span>
+   <h2 style="font-size:clamp(42px,5.2vw,68px)">Cortes para <i>rulos</i>, de verdad</h2>
+   <p style="color:var(--mute);font-size:17px;margin-top:14px">Varias reseñas lo destacan: quienes tienen rulos encontraron en Bernst su lugar. Elegí cómo es tu pelo y contanos qué te pasa.</p>
+   <div class="curls" id="curls"></div>
+   <div class="cres"><h3 id="cN"></h3><p id="cD"></p><ul id="cL"></ul></div>
+   <a class="btn b-ink" id="cSend" href="#"><svg><use href="#wa"/></svg>Consultar por mis rulos</a>
+  </div>
+ </div>
+</section>
+
+<div class="checker sm"></div>
+<section class="svw" id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Corte, color <i>y mucho más</i></h2><p>Todo en el mismo salón, con el profesional indicado para cada cosa. Consultá precios por WhatsApp.</p></div>
+  <div class="svg" id="svg"></div>
+ </div>
+</section>
+
+<section id="equipo">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">El equipo</span><h2>Roberto <i>y sus chicas</i></h2><p>Así lo dicen las clientas: un equipo cálido, que no te hace preguntas incómodas y te hace sentir como en casa.</p></div>
+  <div class="team">
+   <div class="tbig rv">
+    <img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7HqvUm8BJdWUr6qXLFxM4Vd08HLOiHgkTUHROrKJmw77uSwousaWt4rYTm8ax7imYZejje2LxL6L3brloYPV6otq8j-M_hSUsA3-40QBcsuFSs4NZ9s1qFJO8BpL7AKvcNJk4g=w900-h1200-k-no" alt="El salón de Bernst">
+    <span class="kick" style="color:var(--brass)">Estilista · Fundador</span>
+    <div class="r">Roberto <i>Bernst</i></div>
+    <p>Creativo, detallista y con años de formación. Te sugiere el corte que sabe que te va a quedar bien y le corta igual de bien a tu hijo adolescente.</p>
+    <div class="chips"><span>Corte de autor</span><span>Rulos</span><span>Peinados</span></div>
+   </div>
+   <div class="tcol">
+    <div class="tm rv"><span class="mono">A</span><div><h3>Andrea</h3><p>Colorista. Las clientas destacan que interpreta el color que querés y lo deja impecable.</p></div></div>
+    <div class="tm rv"><span class="mono x">💅</span><div><h3>Manicuría</h3><p>Manos prolijas mientras esperás o en un turno propio.</p></div></div>
+    <div class="tm rv"><span class="mono x">✂️</span><div><h3>Barbería</h3><p>Corte y barba para hombres y chicos, con la misma dedicación.</p></div></div>
+   </div>
+  </div>
+  <div class="salon">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5rnUP6yWeSSU90mxzGidfyuMW0pIHsoHGvXlGC0YLyzRGDSVQeOphJ26TRwgtIZ1o_dX_-qlh5xqun2k_6y2wS2-vQUGpXuhhSXVQ_eVLV-Cvfh4gygVL5A6BKcf4GQQH4OqaVFg=w600-h800-k-no" alt="Interior del salón">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5SHfBlXW2MDuHNckN4l0gwsm9olcnihtVkhvEkeilrZnXtAAALZvfvVdtFdpanOCsM-IeJHfOBx-G150T_OBxpXrD8AJUUolmDe67iyhzSkVmCTr6a4gf120cWSgnW2A5qATXJHykrWUI=w600-h800-k-no" alt="El salón con clientes">
+   <img class="rv" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6l2lDpj3PkPbxOFVpo-ACrQRijZr0wHgAMi-aexgzKfJO4OizhZgyFQSrwnKyYTCWrehAyY18sPBGsPufyR32vZjGKM2rgVckzFO66PkQwr0wApe3q4lw4lBbaC1wZOMHuyhan=w600-h800-k-no" alt="Resultado de color y brillo">
+   <img class="rv" loading="lazy" src="https://images.unsplash.com/photo-1605980625600-88b46abafa8d?w=600&h=800&fit=crop&auto=format&q=75" alt="Color balayage">
+  </div>
+ </div>
+</section>
+
+<section id="resenas" style="padding-top:0">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>Clientas <i>de toda la vida</i></h2></div><div class="score"><b>4,9</b><span><span class="stars">★★★★★</span><br><span style="color:var(--mute);font-size:14px">149 reseñas en Google</span></span></div></div>
+  <div class="revs" id="revs"></div>
+ </div>
+</section>
+
+<div class="checker"></div>
+<section class="book" id="turnos">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick" style="color:var(--brass)">Turnos</span><h2 style="color:#fff">Reservá <i style="color:var(--brass)">tu lugar</i></h2><p>Te confirmamos por WhatsApp. Atendemos de martes a sábados de 10 a 18 h.</p></div>
+  <div class="bk">
+   <div class="bform rv">
+    <span class="lbl">¿Qué te querés hacer?</span>
+    <div class="ops" id="bS"></div>
+    <span class="lbl">¿Con quién?</span>
+    <div class="ops" id="bW"><button class="op on" data-v="Roberto">Roberto</button><button class="op" data-v="Andrea">Andrea (color)</button><button class="op" data-v="Quien esté disponible">Quien esté</button></div>
+    <span class="lbl">Día</span>
+    <div class="days" id="bDay"></div>
+    <span class="lbl">Horario</span>
+    <div class="ops" id="bSlot"><button class="op on" data-v="Mañana (10 a 13 h)">Mañana</button><button class="op" data-v="Tarde (13 a 18 h)">Tarde</button></div>
+    <div class="row2" style="margin-top:16px"><input class="inp" id="bName" placeholder="Tu nombre"><select class="inp" id="bFirst"><option value="">¿Ya viniste?</option><option>Es mi primera vez</option><option>Ya soy clienta/e</option></select></div>
+    <div class="sum" id="bSum"></div>
+    <a class="btn b-wa" id="bSend" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+   </div>
+   <div class="hcard rv">
+    <h3>Gral. Julio A. Roca 1560</h3>
+    <span style="color:var(--mute);font-size:14.5px">Florida, Vicente López</span>
+    <span style="display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;font-size:14px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+    <table id="ht"></table>
+    <div class="rowb">
+     <a class="btn b-line b-sm" data-wa="Hola Roberto! Quería hacer una consulta." href="#">11 3293-9758</a>
+     <a class="btn b-line b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Bernst+Gral.+Julio+A.+Roca+1560+Florida" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Mapa Bernst" src="https://www.google.com/maps?q=Bernst%2C%20Gral.%20Julio%20A.%20Roca%201560%2C%20Florida&output=embed"></iframe></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="checker sm"></div>
+ <div class="wrap in">
+  <span class="logo"><b>BERNST</b><small>PELUQUERÍA · FLORIDA</small></span>
+  <p>Gral. Julio A. Roca 1560, Florida · Martes a sábados de 10 a 18 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Roberto! Quería hacer una consulta." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491132939758";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const esc=s=>s.replace(/[<>&"]/g,"");
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MF=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+
+/* rulos */
+const CU=[
+ ["ondas","Ondas","M2 26 Q12 14 22 26 T42 26 T62 26 T82 26 T98 26","Ondas sueltas","Suelen quedar aplastadas arriba y esponjosas abajo. Un buen corte en capas les da movimiento sin perder largo.",["Capas que liberan la onda","Peinado con los dedos, sin cepillo","Productos livianos que no apelmazan"]],
+ ["rulos","Rulos","M4 34 C4 10 28 10 28 26 C28 40 12 40 14 26 C16 12 40 12 40 28 C40 42 24 42 26 28 C28 14 52 14 52 30 C52 44 36 44 38 30 C40 16 64 16 64 32 C64 46 48 46 50 32 C52 18 76 18 76 34 C76 48 60 48 62 34 C64 20 88 20 88 34","Rulos definidos","El corte tiene que respetar cómo cae cada rulo. Si se corta como pelo lacio, el resultado se ve recién cuando se seca.",["Corte que respeta la forma del rulo","Volumen bien repartido, sin triángulo","Rutina de definición para tu casa"]],
+ ["apretados","Rulos chicos","M6 32 c0-10 10-10 10 0 c0 8-8 8-6 0 c2-10 12-10 12 0 c0 8-8 8-6 0 c2-10 12-10 12 0 c0 8-8 8-6 0 c2-10 12-10 12 0 c0 8-8 8-6 0 c2-10 12-10 12 0 c0 8-8 8-6 0 c2-10 12-10 12 0","Rulos apretados","Necesitan hidratación y un corte que acompañe el volumen natural, sin quitarle forma.",["Forma pensada para el volumen","Hidratación profunda","Cuidado del frizz sin alisar"]],
+ ["frizz","Frizz","M4 30 l4-8 l3 10 l4-12 l3 9 l4-11 l3 12 l4-9 l3 10 l4-12 l3 8 l4-10 l3 12 l4-9 l3 10 l4-11 l3 9 l4-12 l3 10 l4-8 l3 9","No sé / frizz","Muchas veces el frizz es un rulo que nunca se cortó ni se cuidó como tal. Lo evaluamos y te decimos qué hay detrás.",["Evaluación de tu tipo de pelo","Corte que ordena el frizz","Recomendaciones de productos"]]];
+let cu=1;
+$("curls").innerHTML=CU.map((c,i)=>`<button class="curl${i===cu?" on":""}" data-i="${i}"><svg viewBox="0 0 100 50" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="${c[2]}"/></svg><b>${c[1]}</b></button>`).join("");
+function curl(){const c=CU[cu];$("cN").textContent=c[3];$("cD").textContent=c[4];$("cL").innerHTML=c[5].map(x=>"<li>"+x+"</li>").join("");
+ $("cSend").href=waLink("Hola Roberto! Tengo el pelo con "+c[3].toLowerCase()+" y quería un turno para un corte que respete mis rulos. ¿Qué días tenés?")}
+$("curls").addEventListener("click",e=>{const b=e.target.closest(".curl");if(!b)return;cu=+b.dataset.i;$("curls").querySelectorAll(".curl").forEach(x=>x.classList.toggle("on",x===b));curl()});
+curl();
+
+/* servicios */
+const SV=[
+ ["Corte","Mujer, hombre y chicos. Escuchamos qué querés y le damos forma.",[["Corte mujer","Roberto"],["Corte hombre","Roberto"],["Chicos y adolescentes","Roberto"],["Corte para rulos","Roberto"]],"Con Roberto"],
+ ["Color","Desde cubrir canas hasta un cambio total, con colorista.",[["Tintura y retoque de raíz",""],["Mechas y reflejos",""],["Balayage",""],["Corrección de color",""]],"Con Andrea"],
+ ["Peinados","Para eventos, fiestas o simplemente salir divina.",[["Brushing",""],["Ondas y recogidos",""],["Peinado de fiesta",""]],"Con el equipo"],
+ ["Tratamientos","Para pelo seco, dañado o con frizz.",[["Hidratación profunda",""],["Nutrición",""],["Tratamiento para rulos",""]],"Con el equipo"],
+ ["Manicuría","Manos prolijas, en un turno propio o mientras te hacés el color.",[["Manicuría clásica",""],["Esmaltado",""]],"Con el equipo"],
+ ["Barbería","Corte y barba para hombres de todas las edades.",[["Corte clásico",""],["Arreglo de barba",""]],"Con el equipo"]];
+$("svg").innerHTML=SV.map((s,i)=>`<div class="sv rv"><span class="n">0${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x[0]}<span>consultar</span></li>`).join("")}</ul><span class="who">${s[3]}</span></div>`).join("");
+
+/* reseñas */
+const RV=[["Mónica Lorena D.","Escucha lo que la clienta pide, se toma su tiempo para cortar y también le cortó muy bien a su hijo de 13 años. Destaca que trabaja en la zona hace unos 30 años."],["Gabriela D.","Muy cordiales y nada invasivos. Valora que realmente sepan darle forma al pelo y no solo acortar el largo."],["Patricia A.","Para ella, Roberto es único cortando rulos."],["Roxana P.","Le mejoraron un balayage que tenía mal hecho, con mucha dedicación, y quedó encantada con el resultado."],["Silvana S.","Recomienda todos los servicios: el corte de Roberto, la colorista que interpreta lo que querés y también la manicuría."],["Alicia R.","Hace más de 15 años que se atiende en Bernst y elogia los productos y a los profesionales."]];
+$("revs").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* turnos */
+const BS=["Corte","Corte para rulos","Color","Corte + color","Peinado","Tratamiento","Manicuría","Barbería"];
+const st={s:"Corte",w:"Roberto",slot:"Mañana (10 a 13 h)",day:null};
+$("bS").innerHTML=BS.map((x,i)=>`<button class="op${i===0?" on":""}" data-v="${x}">${x}</button>`).join("");
+const days=[];{const d=nowBA();d.setHours(12);let i=0;while(days.length<9&&i<16){const x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()!==0&&x.getDay()!==1)days.push(x);i++}}
+st.day=days[0];const today=nowBA().getDate();
+$("bDay").innerHTML=days.map((d,i)=>`<button class="dy${i===0?" on":""}" data-i="${i}"><small>${d.getDate()===today?"Hoy":DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+function setOn(id,v){$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v===v))}
+function pick(id,key,f){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st[key]=f?f(b):b.dataset.v;
+ if(key==="s"){if(/Color/.test(st.s)&&st.w==="Roberto"&&st.s==="Color"){st.w="Andrea";setOn("bW","Andrea");toast("El color lo hace Andrea")}else if(/Corte/.test(st.s)&&st.w==="Andrea"){st.w="Roberto";setOn("bW","Roberto")}}
+ upd()})}
+pick("bS","s");pick("bW","w");pick("bSlot","slot");pick("bDay","day",b=>days[+b.dataset.i]);
+["bName","bFirst"].forEach(i=>$(i).addEventListener("input",upd));
+const dstr=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MF[d.getMonth()];
+function upd(){const n=esc($("bName").value.trim()),f=$("bFirst").value;
+ $("bSum").innerHTML="<b>"+st.s+"</b> con "+st.w.toLowerCase().replace("roberto","Roberto").replace("andrea","Andrea")+" · "+dstr(st.day)+" · "+st.slot.split(" (")[0].toLowerCase();
+ $("bSend").href=waLink("Hola! "+(n?"Soy "+n+". ":"")+"Quería pedir un turno en Bernst:\n• Servicio: "+st.s+"\n• Con: "+st.w+"\n• Día: "+dstr(st.day)+"\n• Horario: "+st.slot+(f?"\n• "+f:"")+"\n¿Tienen lugar? Gracias!")}
+upd();
+
+/* horarios */
+const H={2:[10,18],3:[10,18],4:[10,18],5:[10,18],6:[10,18],0:null,1:null};
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+h[1]+" h"}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+h[0]+" h";
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+H[k][0]+" h"}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?H[i][0]+" a "+H[i][1]+" h":"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa)});
+document.querySelectorAll("[data-wa],#cSend,#bSend").forEach(a=>{a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
