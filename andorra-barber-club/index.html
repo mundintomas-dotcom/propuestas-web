@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andorra Barber Club | Cortes, fades, barba y cortes para chicos · Av. Maipú 1352, Vicente López</title>
+<meta name="description" content="Andorra Barber Club en Av. Maipú 1352, Vicente López. Fades, cortes clásicos, barba con navaja y cortes para chicos. 4,9 en Google con 115 reseñas. Lunes a sábados de 10 a 20 h. Turnos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0c0c0c;--bk2:#161514;--bk3:#211f1c;--gold:#cda55a;--gold2:#e3c27f;--cream:#f4efe6;--mute:#9b948a;--line:#2e2b27;--red:#b3261e;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bk);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.gd{color:var(--gold)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.demobar{background:var(--gold);color:var(--bk);font-size:12.5px;text-align:center;padding:8px 14px;font-weight:500}
+.pole{height:10px;background:repeating-linear-gradient(-45deg,var(--red) 0 12px,var(--cream) 12px 24px,#1c3f8c 24px 36px,var(--cream) 36px 48px)}
+header{position:sticky;top:0;z-index:50;background:rgba(12,12,12,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo img{height:44px;width:auto}
+.menu{display:flex;gap:28px;font-family:Oswald,sans-serif;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#cfc8bc}
+.menu a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:4px;padding:15px 26px;font-family:Oswald,sans-serif;font-weight:500;font-size:16px;letter-spacing:.1em;text-transform:uppercase;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.b-gold{background:var(--gold);color:var(--bk)}
+.b-gold:hover{background:var(--gold2)}
+.b-wa{background:var(--wa);color:#fff}
+.b-line{border:1.5px solid var(--gold);color:var(--gold)}
+.b-line:hover{background:var(--gold);color:var(--bk)}
+.b-sm{padding:10px 16px;font-size:14px}
+.hero{position:relative;min-height:calc(100svh - 120px);display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,12,.95) 0%,rgba(12,12,12,.7) 45%,rgba(12,12,12,.2)),linear-gradient(0deg,rgba(12,12,12,.9),transparent 45%)}
+.hero .wrap{position:relative;z-index:2;padding:90px 0 64px}
+.eye{display:inline-flex;align-items:center;gap:12px;font-family:Oswald,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--gold)}
+.eye:before{content:"";width:36px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(58px,9vw,138px);margin:16px 0 18px;max-width:900px;line-height:.92}
+.hero p{font-size:18px;color:#d2cbbf;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 28px}
+.meta{display:flex;flex-wrap:wrap;gap:12px 26px;font-size:14.5px;color:#d2cbbf}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.stars{color:var(--gold);letter-spacing:2px}
+.dot{width:9px;height:9px;border-radius:50%;background:#6b655c;flex:none}
+.dot.on{background:#3fca7c;box-shadow:0 0 0 4px rgba(63,202,124,.22)}
+.quote{background:var(--bk2);border-block:1px solid var(--line);padding:56px 0;text-align:center}
+.quote p{font-family:Oswald,sans-serif;font-size:clamp(28px,4vw,52px);text-transform:uppercase;line-height:1.1;max-width:960px;margin:0 auto}
+.quote small{display:block;margin-top:14px;color:var(--mute);font-size:13.5px;letter-spacing:.1em}
+section{padding:96px 0}
+.sh{max-width:720px;margin-bottom:40px}
+.kick{display:inline-block;font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.sh h2{font-size:clamp(44px,6vw,84px)}
+.sh p{color:var(--mute);font-size:17px;margin-top:14px}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.f{border:1.5px solid var(--line);border-radius:4px;padding:9px 16px;font-family:Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:#cfc8bc}
+.f.on{background:var(--gold);border-color:var(--gold);color:var(--bk)}
+.cuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cut{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:6px;background:var(--bk3);cursor:pointer}
+.cut img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .3s;filter:grayscale(.25)}
+.cut:hover img{transform:scale(1.05);filter:none}
+.cut:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 50%)}
+.cut .lb{position:absolute;left:14px;bottom:12px;right:14px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.cut .lb b{font-family:Oswald,sans-serif;font-size:22px;text-transform:uppercase;line-height:1}
+.cut .lb span{font-size:12px;color:var(--gold);font-weight:600;letter-spacing:.06em;white-space:nowrap}
+.cut.hide{display:none}
+.svw{background:var(--bk2)}
+.svg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.sv{background:var(--bk2);padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.sv i{font-style:normal;font-size:30px}
+.sv h3{font-size:30px}
+.sv p{color:var(--mute);font-size:15px}
+.sv .pr{margin-top:auto;font-family:Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--gold)}
+.kids{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:center}
+.kimg{position:relative}
+.kimg img{border-radius:6px;width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.kimg .tag{position:absolute;right:-12px;bottom:28px;background:var(--gold);color:var(--bk);padding:14px 18px;font-family:Oswald,sans-serif;text-transform:uppercase;font-size:22px;line-height:1;transform:rotate(-3deg)}
+.kimg .tag small{display:block;font-family:Inter,sans-serif;text-transform:none;font-size:13px;margin-top:4px}
+.ticks{list-style:none;display:grid;gap:10px;margin:22px 0 28px}
+.ticks li{display:flex;gap:12px;font-size:16px;color:#d2cbbf}
+.ticks li:before{content:"✂";color:var(--gold)}
+.team{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px}
+.tbig{position:relative;border-radius:6px;overflow:hidden;min-height:420px}
+.tbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tbig:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 55%)}
+.tbig div{position:absolute;left:24px;bottom:22px;right:24px;z-index:2}
+.tbig h3{font-size:40px}
+.tbig p{color:#d2cbbf}
+.tcol{display:grid;gap:14px}
+.tm{background:var(--bk2);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;gap:16px;align-items:center}
+.mono{width:60px;height:60px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:Oswald,sans-serif;font-size:26px;color:var(--gold);flex:none;position:relative}
+.mono:after{content:"Foto";position:absolute;bottom:-6px;right:-8px;background:var(--gold);color:var(--bk);border-radius:999px;font:700 9px Inter,sans-serif;padding:2px 6px}
+.tm h3{font-size:26px}
+.tm p{color:var(--mute);font-size:14.5px}
+.revtop{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:26px}
+.score{display:flex;align-items:center;gap:14px}
+.score b{font-family:Oswald,sans-serif;font-size:96px;line-height:.8;color:var(--gold)}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rc{background:var(--bk2);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.rc p{font-size:16.5px;color:#e6dfd3}
+.rc .who{margin-top:auto;font-size:12.5px;color:var(--mute)}
+.rc .who b{color:var(--cream)}
+.book{background:linear-gradient(180deg,var(--bk2),var(--bk))}
+.bk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px}
+.bform{background:var(--bk3);border:1px solid var(--line);border-radius:6px;padding:30px}
+.lbl{display:block;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);margin:20px 0 10px}
+.lbl:first-child{margin-top:0}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #3a3631;border-radius:4px;padding:9px 14px;font-weight:600;font-size:14px;color:#e6dfd3;transition:all .15s}
+.op:hover{border-color:var(--gold)}
+.op.on{background:var(--gold);border-color:var(--gold);color:var(--bk)}
+.op:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+.days{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dy{flex:none;width:60px;border:1.5px solid #3a3631;border-radius:4px;padding:8px 0;text-align:center}
+.dy small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.dy b{font-family:Oswald,sans-serif;font-size:26px;font-weight:500;line-height:1.1}
+.dy.on{background:var(--cream);border-color:var(--cream);color:var(--bk)}
+.dy.on small{color:#6b655c}
+.hrs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.hrs .op{padding:9px 0;text-align:center}
+.inp{width:100%;border:1.5px solid #3a3631;border-radius:4px;padding:12px 14px;outline:0;font-size:15px;background:transparent;color:#fff}
+.inp::placeholder{color:#6b655c}
+.inp:focus{border-color:var(--gold)}
+.sum{margin:18px 0 12px;border-top:1px solid #3a3631;padding-top:14px;font-size:15px;color:#d2cbbf}
+.sum b{color:#fff}
+.bform .btn{width:100%}
+.bform small{display:block;color:var(--mute);font-size:12.5px;margin-top:10px;text-align:center}
+.hcard{background:var(--bk2);border:1px solid var(--line);border-radius:6px;padding:28px;display:flex;flex-direction:column}
+.hcard img.front{border-radius:6px;aspect-ratio:16/10;object-fit:cover;object-position:center 22%;margin-bottom:18px}
+.hcard h3{font-size:34px}
+.hcard table{width:100%;border-collapse:collapse;margin:14px 0 18px}
+.hcard td{padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:#cfc8bc}
+.hcard td:last-child{text-align:right;font-weight:600;color:#fff}
+.hcard tr.td td{color:var(--gold)}
+.rowb{display:flex;flex-wrap:wrap;gap:8px}
+footer{background:#000;color:var(--mute);padding:50px 0 120px;text-align:center}
+footer img{height:56px;width:auto;margin:0 auto 16px}
+footer .credit{margin-top:14px;font-size:13px}
+footer .credit b{color:#fff}
+.fab{position:fixed;right:18px;bottom:18px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.8)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.fab:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.5);opacity:0}}
+.lbx{position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.94);display:none;place-items:center;padding:20px}
+.lbx.on{display:grid}
+.lbx img{max-height:84vh;max-width:100%;border-radius:6px}
+.lbx p{text-align:center;margin-top:12px;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.lbx .x{position:absolute;top:14px;right:20px;font-size:36px;color:#fff}
+.toast{position:fixed;left:50%;top:90px;transform:translate(-50%,-20px);background:var(--gold);color:var(--bk);font-weight:700;padding:11px 18px;border-radius:4px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:90;max-width:calc(100% - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:1000px){
+ .menu{display:none}
+ .cuts{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .svg{grid-template-columns:minmax(0,1fr)}
+ .kids,.team,.bk{grid-template-columns:minmax(0,1fr)}
+ .rg{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:620px){
+ section{padding:70px 0}
+ .wrap{width:min(1200px,100% - 32px)}
+ .logo img{height:36px}
+ .nav .b-wa span{display:none}.nav .b-wa{padding:11px}
+ .hero{min-height:auto}
+ .hero .wrap{padding:200px 0 46px}
+ .hero:after{background:linear-gradient(0deg,rgba(12,12,12,.97) 0%,rgba(12,12,12,.75) 55%,rgba(12,12,12,.3))}
+ .cta .btn{flex:1 1 100%}
+ .cuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cut .lb b{font-size:18px}
+ .cut .lb{flex-direction:column;align-items:flex-start;gap:2px}
+ .kimg .tag{right:8px}
+ .bform,.hcard{padding:20px}
+ .hrs{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tbig{min-height:360px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+
+<div class="demobar">Vista previa · <b>Demo de sitio web</b> para Andorra Barber Club</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo" aria-label="Andorra Barber Club"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6inKM1FjXUAgSOS1mLgUuXj827TnJFBPxJtfiQ-7zkUySWIcKaZuICv5JH5_y3FFxwdLt0ByKSiNUay7LslziboEdVmNNeQOxujgcFBTPpLxtJUDUT_VZLT1mZ27-8vQsFk5u3=w600-h180-k-no" alt="Andorra Barber Club"></a>
+  <nav class="menu"><a href="#cortes">Cortes</a><a href="#servicios">Servicios</a><a href="#chicos">Chicos</a><a href="#equipo">Equipo</a><a href="#turno">Turnos</a></nav>
+  <a class="btn b-wa b-sm" data-wa="Hola Andorra! Quería hacer una consulta." href="#"><svg><use href="#wa"/></svg><span>Turno</span></a>
+ </div>
+</header>
+<div class="pole"></div>
+
+<main>
+<section class="hero" style="padding:0">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb40Z4u9DcaJKKsW1PceMNO-tgPiQixrxg0Js2xe6YnO6phimlkZ-wlluiEG_fQa4csJeOLTlRuiM-7l36p84dM9mYdb6H1zvBlcsf43bvWbDKU7Q_hllwsfV5dqVUWXJRb4QRfi=w1800-h1400-k-no" alt="Barbero trabajando en Andorra Barber Club" fetchpriority="high">
+ <div class="wrap">
+  <span class="eye">Barbería · Vicente López</span>
+  <h1>La barbería de antes, <span class="gd">con sangre nueva.</span></h1>
+  <p>Fades, cortes clásicos, barba y cortes para chicos en Av. Maipú. Cortamos como nos pedís, cuidamos cada detalle y te vas con buena onda.</p>
+  <div class="cta"><a href="#turno" class="btn b-gold">Sacá tu turno</a><a href="#cortes" class="btn b-line">Ver cortes</a></div>
+  <div class="meta"><span><span class="stars">★★★★★</span> 4,9 · 115 reseñas</span><span><span class="dot" id="hdot"></span><span id="hst">Horarios</span></span></div>
+ </div>
+</section>
+
+<div class="quote">
+ <div class="wrap">
+  <p>“El corte más feo es un <span class="gd">9 de 10</span>. No dejan pasar ni un detalle.”</p>
+  <small>Gonzalo A. C. · Reseña de Google</small>
+ </div>
+</div>
+
+<section id="cortes">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Trabajos reales</span><h2>Elegí <span class="gd">tu corte</span></h2><p>Fotos de cortes hechos en Andorra. Tocá uno para verlo grande y pedir el mismo.</p></div>
+  <div class="flt rv" id="flt"><button class="f on" data-v="all">Todos</button><button class="f" data-v="fade">Fades</button><button class="f" data-v="clasico">Clásicos</button><button class="f" data-v="kids">Chicos</button><button class="f" data-v="barba">Barba</button></div>
+  <div class="cuts" id="cuts"></div>
+ </div>
+</section>
+
+<section class="svw" id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Servicios</span><h2>Lo que <span class="gd">hacemos</span></h2><p>Buenos cortes a buen precio: es de lo más repetido en las reseñas. Consultá el valor de cada servicio por WhatsApp.</p></div>
+  <div class="svg">
+   <div class="sv rv"><i>💈</i><h3>Fade y degradé</h3><p>Bajos, medios o altos, prolijos en cada transición. Cortamos como nos pedís y después crece parejo.</p><span class="pr">Consultar valor</span></div>
+   <div class="sv rv"><i>✂️</i><h3>Corte clásico</h3><p>Con tijera, para los que buscan un corte de siempre bien hecho.</p><span class="pr">Consultar valor</span></div>
+   <div class="sv rv"><i>⚡</i><h3>Corte a máquina</h3><p>Rápido, prolijo y dedicado, como cuentan las reseñas.</p><span class="pr">Consultar valor</span></div>
+   <div class="sv rv"><i>🪒</i><h3>Barba</h3><p>Perfilado y arreglo con navaja. Prolijidad en cada línea.</p><span class="pr">Consultar valor</span></div>
+   <div class="sv rv"><i>🧔</i><h3>Corte + barba</h3><p>El combo completo para salir impecable.</p><span class="pr">Consultar valor</span></div>
+   <div class="sv rv"><i>🧒</i><h3>Corte para chicos</h3><p>Con paciencia y buena onda. Hay chicos que ya piden venir.</p><span class="pr">Consultar valor</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="chicos">
+ <div class="wrap kids">
+  <div class="kimg rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5G4p-SbM6ad3UGmoVamLwh5wFFiaNLv5xnLF4OFvxy50rjhOyn5Dw1x9amhYhcQ1FN88EvHffFamniBxppxuT5ZkxU-nVjTHMgFiQKMKir6m9FuleA9ziUYmkSaDGpl-2vI9A=w900-h1040-k-no" alt="Nene cortándose el pelo en Andorra"><span class="tag">Kids welcome<small>con paciencia y buena onda</small></span></div>
+  <div class="rv">
+   <span class="kick">Chicos</span>
+   <h2 style="font-size:clamp(44px,5.6vw,76px)">El primer corte <span class="gd">de barbería</span></h2>
+   <p style="color:var(--mute);font-size:17px;margin-top:14px">Muchas familias cuentan en las reseñas que sus hijos salieron encantados. Los chicos de Andorra tienen paciencia, hacen que el momento sea divertido y le dejan el corte que quiere.</p>
+   <ul class="ticks"><li>Trato cálido y mucha paciencia con los más chicos</li><li>Cortes de moda o clásicos, como lo pidan</li><li>Pedí turno para vos y para él por WhatsApp</li></ul>
+   <a class="btn b-gold" data-wa="Hola Andorra! Quería un turno para cortarle el pelo a mi hijo. ¿Qué días tienen?" href="#"><svg><use href="#wa"/></svg>Turno para mi hijo</a>
+  </div>
+ </div>
+</section>
+
+<section id="equipo" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">El equipo</span><h2>Los <span class="gd">pibes</span> de Andorra</h2><p>Dueños presentes, barberos prolijos y buena onda de principio a fin.</p></div>
+  <div class="team">
+   <div class="tbig rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4wotZ-fHI05bNelU5qbLo5wzbpBQXXoAhicu3ipFyIiWX6wJv7DHgG3w35Yc1YvMiq59wLME--ggdM_i0qM2f1y-G0eNu3tpBis61W_a6BlF2Hi1rknYrVnr7EQ1oYrvorHUHeGg=w1000-h900-k-no" alt="Barbero de Andorra trabajando"><div><h3>Barberos <span class="gd">precisos</span></h3><p>“Cortan como les pedís y después crece parejo”, dice un cliente.</p></div></div>
+   <div class="tcol">
+    <div class="tm rv"><span class="mono">A</span><div><h3>Agustín</h3><p>Barbero. “Un crack”, según las reseñas.</p></div></div>
+    <div class="tm rv"><span class="mono">G</span><div><h3>Gonza</h3><p>Barbero, “el de anteojos”. Lo nombran por su atención.</p></div></div>
+    <div class="tm rv"><span class="mono">+</span><div><h3>Y el equipo</h3><p>Los dueños y el chico que te recibe, todos con la misma buena onda.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="revtop rv"><div class="sh" style="margin:0"><span class="kick">Reseñas</span><h2>“La mejor barber <span class="gd">de Vicente López</span>”</h2></div><div class="score"><b>4,9</b><span><span class="stars">★★★★★</span><br><span style="color:var(--mute);font-size:14px">115 reseñas en Google</span></span></div></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+
+<section class="book" id="turno">
+ <div class="wrap">
+  <div class="sh rv"><span class="kick">Turnos</span><h2>Reservá <span class="gd">tu silla</span></h2><p>Elegí servicio, barbero, día y hora. Te confirmamos por WhatsApp.</p></div>
+  <div class="bk">
+   <div class="bform rv">
+    <span class="lbl">Servicio</span>
+    <div class="ops" id="bS"><button class="op on" data-v="Corte">Corte</button><button class="op" data-v="Corte + barba">Corte + barba</button><button class="op" data-v="Barba">Barba</button><button class="op" data-v="Corte para chico">Corte para chico</button></div>
+    <span class="lbl">Barbero</span>
+    <div class="ops" id="bB"><button class="op on" data-v="El primero disponible">El que esté</button><button class="op" data-v="Agustín">Agustín</button><button class="op" data-v="Gonza">Gonza</button></div>
+    <span class="lbl">Día</span>
+    <div class="days" id="bDay"></div>
+    <span class="lbl">Hora</span>
+    <div class="hrs" id="bH"></div>
+    <div style="margin-top:16px"><input class="inp" id="bName" placeholder="Tu nombre"></div>
+    <div class="sum" id="bSum"></div>
+    <a class="btn b-wa" id="bSend" href="#"><svg><use href="#wa"/></svg>Pedir turno por WhatsApp</a>
+    <small>El horario queda sujeto a confirmación.</small>
+   </div>
+   <div class="hcard rv">
+    <img class="front" loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5mnoMcroJ--TxHspIFfmAA5lUL7jqHUJ1ZFOWv3uDOXrqgrk3t69toqbjMmXUwSz9O6jV_5ZyIOmRsh9NzVbbr-ZloVEgr_vbmWcWAXBHehdoIp-xwNkgR89JiTO_AffN00xP28w=w900-h560-k-no" alt="Fachada de Andorra Barber Club">
+    <h3>Av. Maipú 1352</h3>
+    <span style="color:var(--mute);font-size:14.5px">Vicente López</span>
+    <span style="display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;font-size:14px"><span class="dot" id="hdot2"></span><span id="hst2">Horarios</span></span>
+    <table id="ht"></table>
+    <div class="rowb">
+     <a class="btn b-line b-sm" href="https://www.instagram.com/andorra.barberclub/" target="_blank" rel="noopener">@andorra.barberclub</a>
+     <a class="btn b-line b-sm" href="https://www.google.com/maps/dir/?api=1&destination=Andorra+Barber+Club+Av.+Maip%C3%BA+1352+Vicente+L%C3%B3pez" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="pole" style="margin-bottom:46px"></div>
+ <div class="wrap">
+  <img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6inKM1FjXUAgSOS1mLgUuXj827TnJFBPxJtfiQ-7zkUySWIcKaZuICv5JH5_y3FFxwdLt0ByKSiNUay7LslziboEdVmNNeQOxujgcFBTPpLxtJUDUT_VZLT1mZ27-8vQsFk5u3=w600-h180-k-no" alt="Andorra Barber Club">
+  <p>Av. Maipú 1352, Vicente López · Lunes a sábados de 10 a 20 h</p>
+  <p class="credit">Demo diseñada por <b>[Tu nombre]</b></p>
+ </div>
+</footer>
+
+<a class="fab" data-wa="Hola Andorra! Quería sacar un turno." href="#" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="lbx" id="lbx"><button class="x" aria-label="Cerrar">×</button><div><img id="lbI" alt=""><p id="lbT"></p><div style="text-align:center;margin-top:12px"><a class="btn b-gold b-sm" id="lbS" href="#">Quiero este corte</a></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const WA="5491171565444";
+const $=id=>document.getElementById(id);
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1900)};
+const nowBA=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));
+const esc=s=>s.replace(/[<>&"]/g,"");
+const G="https://lh3.googleusercontent.com/gps-cs-s/";
+const DN=["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"],DL=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],MF=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+
+/* cortes */
+const CU=[
+ ["ALf8eb7hecePI6GouOZ8EkoLuIykM8YufoYbie5N60nxrAAWDU-QCqcmBnByyIFoq7gI30Yo7URbrKNOahWZ3mnxc4DjPFCE-Eok8VYWJIAShepoHFWy15zQx6IQ3ZR8FzUTXRM0n8qN","Mid fade texturizado","fade","Fade"],
+ ["ALf8eb59KVei2miuE4uOvqFTYTgsZpuj8oQK3uCh-PVpnJBTJpJS9JdnO6Eel0XgH5FnPV41P0vSzhH_1-OzT4uab-Pp90OQgJXg8r__iZuE2zGVhJrgO19m2FDJizs1xJyi6WQbz_aaDg","Crop con fade","fade","Fade"],
+ ["ALf8eb4E24_CYFi9WzuV2vw91EHr7m5NM1VuPpWfn3zGOqV2Qql4u4RjCUB5KAPqKLW2PegfXXERC7buWbYJQHyQShqwPn_T09xXPQduNjPR2IQJDl-DRFkcWUa0Rypel19p_vIni4A","Low fade corto","fade","Fade"],
+ ["ALf8eb5OpYId5t-OXc7wVho9dAXWKIPsva77UMWiT3VdCPCGhvye2LkUGffk79lJFFtBfjlMVuCjJ6cbHYgJQK3OPKfVKjoQcO-pKYIYULC2EjzNAoHoIUV4uE_Ngy6qNBiMYjoLwrQ","Rodete con degradé","kids","Chicos"],
+ ["ALf8eb5G4p-SbM6ad3UGmoVamLwh5wFFiaNLv5xnLF4OFvxy50rjhOyn5Dw1x9amhYhcQ1FN88EvHffFamniBxppxuT5ZkxU-nVjTHMgFiQKMKir6m9FuleA9ziUYmkSaDGpl-2vI9A","Corte para chicos","kids","Chicos"],
+ ["ALf8eb40Z4u9DcaJKKsW1PceMNO-tgPiQixrxg0Js2xe6YnO6phimlkZ-wlluiEG_fQa4csJeOLTlRuiM-7l36p84dM9mYdb6H1zvBlcsf43bvWbDKU7Q_hllwsfV5dqVUWXJRb4QRfi","Clásico con tijera","clasico","Clásico"],
+ ["ALf8eb5ds3mcMD4LCYY4LkIx6zDDtayu1i0oMdZ9J7kpugbseHe6PMppQaQultvaFJdaggkvzpJowdBFCy9z96sk1Gy9NHFP7mJAlHD6th5AKG4I1AJiLqZ_LMowjiqkExmxALn3XPai","Nuca prolija","clasico","Clásico"],
+ ["ALf8eb5-89ydQj3H3eK6fTOSG0jr12z5uJt0LbpORa9YoyxBAfvdao7TmAnu43L1zp975LvTr7_KqXWflWz8jr4eyw4hUMvIwSRJhavHWDX8K8BIm79QaazxLlZcNasomuhC1eMcSYF85w","Perfilado con navaja","barba","Barba"],
+ ["ALf8eb7GdnRz_JPfsyCGYgQejhuCBN0l5XU-L5UF357sCwzbaiYISy8VKJFl9V4oDPZHpsYoYBnGIHyKPqryxQheyaF--L5n5az_s4EMgj6iI5yImR6bLoRanJ-M2ciSDI6x51iGXIsf","Fade en proceso","fade","Fade"],
+ ["ALf8eb43dsm6PpMzPZzqDBBXJMUsg3CP5xqyouMxexBfQC5_KK12D-jSRZR2eJQZNdsD8IEq-cUpeBKk9OLY-1n9NkHmk3L_nr5ustUZOWIt4BPsew42yLRTy6Qwg6kiWiBX4S7wRO8h","Las herramientas","barba","Barba"],
+ ["ALf8eb5m6X6KkICWXKssp6Ffjt88HCCvv2USW0GCUhU08UL6dKFRETjhHw11AjLHGIVsSAKczqGQp3lG61UDB4esAdNSqO15G4oZKDCfsqZPYoSinZynD8oLeXBYyWrPdstJnNMbqjme","El ambiente","clasico","Clásico"],
+ ["ALf8eb762SOUUrxrvpO9QeMHmtvl3BoEiYNH13rHgIvijCMLrI9fEdghpaltGbExuwYuaRTv_4Go4UZRPd-PpRT0NDLI8uC2kQfhUBnDZbuMwTfpCf6wPrY1yyMCCvAvSeHi9s_2BLYr9g","El puesto","barba","Barba"]];
+$("cuts").innerHTML=CU.map((c,i)=>`<div class="cut rv" data-i="${i}" data-t="${c[2]}"><img loading="lazy" src="${G+c[0]}=w600-h800-k-no" alt="${c[1]}"><div class="lb"><b>${c[1]}</b><span>${c[3]}</span></div></div>`).join("");
+$("flt").addEventListener("click",e=>{const b=e.target.closest(".f");if(!b)return;$("flt").querySelectorAll(".f").forEach(x=>x.classList.toggle("on",x===b));const v=b.dataset.v;document.querySelectorAll(".cut").forEach(c=>c.classList.toggle("hide",v!=="all"&&c.dataset.t!==v))});
+let cur=0;
+$("cuts").addEventListener("click",e=>{const c=e.target.closest(".cut");if(!c)return;cur=+c.dataset.i;const x=CU[cur];$("lbI").src=G+x[0]+"=w1200-h1600-k-no";$("lbT").textContent=x[1];
+ $("lbS").href=waLink("Hola Andorra! Vi en la web el corte \""+x[1]+"\" y quería uno igual. ¿Qué turnos tienen?");$("lbS").target="_blank";$("lbx").classList.add("on")});
+$("lbx").addEventListener("click",e=>{if(e.target.id==="lbx"||e.target.classList.contains("x"))$("lbx").classList.remove("on")});
+
+/* reseñas */
+const RV=[["Gonzalo A. C.","De lo mejor de la zona: barberos y dueños trabajan de 10, son muy copados y no dejan pasar ni un detalle."],["Emilio","La esencia de la barbería de antes con sangre nueva. Recomendado para los que necesitamos barbero y peluquero."],["Belén J.","Llevó a su nene a cortarse el pelo y los chicos tuvieron muchísima paciencia."],["Nicolás T.","Todos genios, los que cortan y el que atiende. Cracks en lo que hacen y a un precio acorde; duda en cortarse en otro lado."],["Javier H.","Buena onda y atentos: cortan como les pedís y después crece parejo."],["Hernán R.","Encontró un lugar donde le entienden lo que se quiere hacer en el pelo."]];
+$("rg").innerHTML=RV.map(r=>`<article class="rc rv"><span class="stars">★★★★★</span><p>${r[1]}</p><div class="who"><b>${r[0]}</b> · Resumen de reseña de Google</div></article>`).join("");
+
+/* turnos */
+const st={s:"Corte",b:"El primero disponible",h:null,day:null};
+const days=[];{const d=nowBA();d.setHours(12);let i=0;while(days.length<9&&i<14){const x=new Date(d);x.setDate(d.getDate()+i);if(x.getDay()!==0)days.push(x);i++}}
+st.day=days[0];const now=nowBA(),today=now.getDate();
+$("bDay").innerHTML=days.map((d,i)=>`<button class="dy${i===0?" on":""}" data-i="${i}"><small>${d.getDate()===today?"Hoy":DN[d.getDay()]}</small><b>${d.getDate()}</b></button>`).join("");
+function hours(){const isToday=st.day.getDate()===today;const nh=now.getHours()+now.getMinutes()/60;const hs=[];for(let h=10;h<20;h++){hs.push([h,isToday&&h<=nh])}
+ if(!st.h||hs.find(x=>x[0]===st.h)[1]){const f=hs.find(x=>!x[1]);st.h=f?f[0]:null}
+ $("bH").innerHTML=hs.map(x=>`<button class="op${x[0]===st.h?" on":""}" data-h="${x[0]}" ${x[1]?"disabled":""}>${x[0]}:00</button>`).join("")}
+function pick(id,key){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$(id).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st[key]=b.dataset.v;upd()})}
+pick("bS","s");pick("bB","b");
+$("bDay").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("bDay").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));st.day=days[+b.dataset.i];hours();upd()});
+$("bH").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;st.h=+b.dataset.h;hours();upd()});
+$("bName").addEventListener("input",upd);
+const dstr=d=>DL[d.getDay()]+" "+d.getDate()+" de "+MF[d.getMonth()];
+function upd(){const n=esc($("bName").value.trim());const hh=st.h?st.h+":00 h":"(sin horarios hoy, elegí otro día)";
+ $("bSum").innerHTML="<b>"+st.s+"</b> · "+(st.b==="El primero disponible"?"con el que esté":"con "+st.b)+" · "+dstr(st.day)+" · "+hh;
+ $("bSend").href=waLink("Hola Andorra! "+(n?"Soy "+n+". ":"")+"Quería un turno:\n• Servicio: "+st.s+"\n• Barbero: "+st.b+"\n• Día: "+dstr(st.day)+"\n• Hora: "+hh+"\n¿Está libre? Gracias!")}
+hours();upd();
+
+/* horarios */
+const H={1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,20],6:[10,20],0:null};
+function status(){const n=nowBA(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,h=H[d];let txt,on=false;
+ if(h&&t>=h[0]&&t<h[1]){on=true;txt="Abierto ahora · hasta las "+h[1]+" h"}
+ else if(h&&t<h[0])txt="Cerrado · abre hoy a las "+h[0]+" h";
+ else{let k=(d+1)%7,c=1;while(!H[k]){k=(k+1)%7;c++}txt="Cerrado · abre "+(c===1?"mañana":"el "+DL[k].toLowerCase())+" a las "+H[k][0]+" h"}
+ ["hst","hst2"].forEach(i=>$(i).textContent=txt);["hdot","hdot2"].forEach(i=>$(i).classList.toggle("on",on))}
+status();setInterval(status,60000);
+const td=nowBA().getDay();$("ht").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===td?"td":""}"><td>${DL[i]}</td><td>${H[i]?H[i][0]+" a "+H[i][1]+" h":"Cerrado"}</td></tr>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink(a.dataset.wa)});
+document.querySelectorAll("[data-wa],#bSend").forEach(a=>{a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
